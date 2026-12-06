@@ -1,0 +1,364 @@
+{
+  "id": "recuperacion-culto-empresa-influencers",
+  "campaign": "principal",
+  "base_revision": "universo-principal; campaña principal sin afirmaciones; 2026-12-05",
+  "problem": "La campaña no conserva el culto histórico. Hay dos versiones creativas, y la más reciente está rotulada gm-suggestion. Se propone dejar ambas trazables como registros pendientes para que Iván elija continuidad y alcance.",
+  "evidence": [
+    "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+    "archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+    "archivo/rol-markdown/modules/coro-ultima-escena/npcs/mara-vesper.md",
+    "archivo/rol-markdown/modules/habitacion-311/overview/metatrama.md",
+    "manifiesto-recuperacion.json"
+  ],
+  "before": "Sin identidad de culto confirmada en la campaña; no hay sesiones registradas.",
+  "after": "Dos líneas creativas propuestas y separadas: Selene/GlamourSphere (2023) y Coro/Mara/Liminalia (2026). Ninguna se declara ocurrida; la relación entre ellas sigue pendiente.",
+  "affected_scenes": [],
+  "affected_entities": [
+    "culto-empresa-influencers-2023",
+    "npc-selene-narrow",
+    "org-glamoursphere-2023",
+    "faction-coro-ultima-escena",
+    "npc-mara-vesper",
+    "org-liminalia-experiencias"
+  ],
+  "mechanical_impact": "unreviewed",
+  "narrative_consequences": [
+    "La adopción de cualquiera de las versiones permitiría relacionar aventuras futuras con sus motivaciones.",
+    "El encargo del Sillón del Diablo y el vínculo con Habitación 311 permanecen como planes/adaptaciones; no se registra ningún resultado."
+  ],
+  "alternatives": [
+    "Adoptar solo la versión de Selene/GlamourSphere.",
+    "Adoptar solo El Coro/Mara/Liminalia.",
+    "Tratar ambas como conceptos distintos.",
+    "Definir una transición entre ambas tras revisar identidad, historia y aprobación.",
+    "Mantener ambas fuera del canon de campaña por ahora."
+  ],
+  "approval": null,
+  "requires_approval": true,
+  "claims": [
+    {
+      "id": "rec-culto-001-selene",
+      "subject": "culto-empresa-influencers-2023",
+      "predicate": "figura_central_propuesta",
+      "object": "npc-selene-narrow",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Introducción creativa propuesta por Iván; no hay sesión localizada.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+          "thread_id": "147fb79e-2374-4c28-b371-ae8e6076291a",
+          "message_id": "aaa2f748-b1d6-47e5-a54c-1682f28ac486"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-002-identidad-selene",
+      "subject": "npc-selene-narrow",
+      "predicate": "identidad_publica_propuesta",
+      "object": "Selene Narrow, conocida como GlamourWave; la mención anterior de Seraphina fue corregida como error de nombre, no una segunda persona.",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Corrección explícita de Iván en la conversación original; la identidad no se ha adoptado aún como canon de campaña.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+          "thread_id": "147fb79e-2374-4c28-b371-ae8e6076291a",
+          "message_ids": [
+            "aaa27f6a-90df-400a-84ee-73f16b282668",
+            "aaa2e1f2-495b-42a3-85cc-27456371d373"
+          ]
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-003-glamoursphere",
+      "subject": "npc-selene-narrow",
+      "predicate": "crea_empresa_propuesta",
+      "object": "org-glamoursphere-2023",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Introducción creativa propuesta por Iván; no hay sesión localizada.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+          "thread_id": "147fb79e-2374-4c28-b371-ae8e6076291a",
+          "message_id": "aaa2f748-b1d6-47e5-a54c-1682f28ac486"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-004-meta-selene",
+      "subject": "culto-empresa-influencers-2023",
+      "predicate": "objetivo_extremo_propuesto",
+      "object": "Extender la desesperación mediante personas influyentes; el fin extremo atribuido a Selene es la destrucción mundial desde la desesperación.",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "intention",
+      "occurrence_status": "planned",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Objetivo descrito en la introducción de Iván; intención de personaje, no hecho ocurrido.",
+      "known_by": [
+        "npc-selene-narrow"
+      ],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+          "thread_id": "147fb79e-2374-4c28-b371-ae8e6076291a",
+          "message_id": "aaa2f748-b1d6-47e5-a54c-1682f28ac486"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-004b-meta-empresa",
+      "subject": "org-glamoursphere-2023",
+      "predicate": "objetivos_publicos_y_ocultos_propuestos",
+      "object": "Generar dinero para sostener distintos negocios y reunir personas influyentes que permitan expandir la desesperación.",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "intention",
+      "occurrence_status": "planned",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Objetivos declarados en la introducción creativa de Iván; no son hechos confirmados de campaña.",
+      "known_by": [
+        "npc-selene-narrow"
+      ],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+          "thread_id": "147fb79e-2374-4c28-b371-ae8e6076291a",
+          "message_id": "aaa2f748-b1d6-47e5-a54c-1682f28ac486"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-005-sillon",
+      "subject": "npc-selene-narrow",
+      "predicate": "plan_de_adquisicion_propuesto",
+      "object": "Comprar el Sillón del Diablo para obtener conocimiento y encargar a los PJ que lo recojan en el hotel Álvarez-Honesto.",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "intention",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Introducción propuesta por Iván. La aventura publicada aporta el objeto; no confirma compra, encargo ni resultado en esta campaña.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+          "thread_id": "147fb79e-2374-4c28-b371-ae8e6076291a",
+          "message_id": "aaa2f748-b1d6-47e5-a54c-1682f28ac486"
+        },
+        {
+          "source_id": "src-c55841dd79d2",
+          "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/originales/c55841dd79d269df-hotel.pdf",
+          "pages_printed": [
+            20,
+            23
+          ],
+          "sha256": "c55841dd79d269df3cf8f94f9fdf03b59249f82c3ccea2e247526eff17fc099e"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-006-coro",
+      "subject": "faction-coro-ultima-escena",
+      "predicate": "identidad_de_faccion_propuesta",
+      "object": "El Coro de la Última Escena, organización detrás de Liminalia Experiencias, S.L., dirigida por Mara Vesper.",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Ficha de origen explícitamente rotulada gm-suggestion; no hay aprobación de campaña localizada.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-007-motivacion-coro",
+      "subject": "faction-coro-ultima-escena",
+      "predicate": "motivacion_propuesta",
+      "object": "Producir y observar rupturas de identidad; algunos miembros creen que permiten oír a la Audiencia del Telón.",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "intention",
+      "occurrence_status": "planned",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Ideología y objetivo de una ficha gm-suggestion; existencia de la Audiencia sin resolver.",
+      "known_by": [
+        "culto-coro-interno-propuesto"
+      ],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-008-mara",
+      "subject": "npc-mara-vesper",
+      "predicate": "lidera_y_funda_propuesta",
+      "object": "Liminalia Experiencias, S.L. y El Coro de la Última Escena.",
+      "provenance": "created",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Perfil de origen rotulado gm-suggestion; identidad no adoptada en la campaña.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/npcs/mara-vesper.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "rec-culto-009-versiones",
+      "subject": "culto-empresa-influencers-2023",
+      "predicate": "relacion_con_version_coro",
+      "object": "Pendiente: no consta si el concepto de Selene/GlamourSphere fue revisado como El Coro/Mara/Liminalia, si son alternativas o si son cultos distintos.",
+      "provenance": "interpretation",
+      "editorial_status": "proposed",
+      "nature": "hypothesis",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal",
+        "campaign": "principal",
+        "branch": "main"
+      },
+      "fiction_time": "unknown",
+      "recorded_at": "2026-12-05",
+      "perspective": "Comparación documental; ninguna fuente establece parentesco, reemplazo o identidad.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/conversaciones/Culto-en-Empresa-Influencers.json",
+          "thread_id": "147fb79e-2374-4c28-b371-ae8e6076291a"
+        },
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/module.yaml",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    }
+  ],
+  "schema_version": 1,
+  "status": "superseded",
+  "proposed_at": "2026-12-05T13:46:22+01:00",
+  "superseded_by": "canon-coro-ultima-escena-2026",
+  "superseded_at": "2026-12-05T13:59:59+01:00",
+  "supersession_reason": "Reemplazado por un lote específico de adopción del Coro 2026 tras decisión expresa de Iván; este lote mixto incluía la versión Selene/GlamourSphere y no debe aprobarse."
+}

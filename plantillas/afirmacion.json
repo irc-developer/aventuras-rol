@@ -1,0 +1,19 @@
+{
+  "id": "afirmacion-id",
+  "subject": "entidad-id",
+  "predicate": "relacion-o-hecho",
+  "object": "entidad-o-valor",
+  "provenance": "original|interpretation|external|created|session",
+  "editorial_status": "proposed",
+  "nature": "fact|belief|rumor|secret|hypothesis|intention|conditional_event",
+  "occurrence_status": "unknown",
+  "scope": {"system": "", "universe": "", "campaign": "", "branch": "main"},
+  "fiction_time": "unknown",
+  "recorded_at": "",
+  "perspective": "",
+  "known_by": [],
+  "visibility": "dj",
+  "sources": [],
+  "approval": null,
+  "supersedes": []
+}

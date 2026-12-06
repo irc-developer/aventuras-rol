@@ -1,0 +1,14 @@
+{
+  "id": "recurso-id",
+  "kind": "portrait|map|handout|audio|reference",
+  "status": "specified",
+  "purpose": "",
+  "related_entities": [],
+  "related_scenes": [],
+  "visibility": "dj",
+  "provenance": "",
+  "sha256": null,
+  "license": "unknown",
+  "visual_identity": null,
+  "review": "pending"
+}

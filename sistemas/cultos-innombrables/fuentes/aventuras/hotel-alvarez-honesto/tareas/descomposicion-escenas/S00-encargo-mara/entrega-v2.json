@@ -1,0 +1,42 @@
+{
+  "id": "hotel-s00-delivery-v2",
+  "scene_id": "S00",
+  "editorial_status": "draft_pending_ivan_review",
+  "audience": "gm",
+  "supersedes": "entrega-v1.json",
+  "approved_texts": [],
+  "approved_creative_decisions": [
+    "S00-D01",
+    "S00-D02",
+    "S00-D03",
+    "S00-D04",
+    "S00-D05"
+  ],
+  "change": "M1 con dificultad fija 30 para representar la capacidad excepcional de Mara, sin ficha ni tirada de oposición.",
+  "files": [
+    {
+      "path": "guion-direccion-v2.md",
+      "sha256": "b496b32c990951d41b996c9c6ed613f0dbde380c102461c7d7004e57c8ce801c"
+    },
+    {
+      "path": "hoja-direccion-v2.md",
+      "sha256": "f500b2d98f424712c2d8757dd0ccf6e3b2e8fb967ba4020b33f42ee36c3324d5"
+    },
+    {
+      "path": "decisiones-y-fuentes-v2.md",
+      "sha256": "deca2957529bbb06bf49dad99079860a456624cc99629f96244879929f5e80ce"
+    },
+    {
+      "path": "referencias-reglas-v2.json",
+      "sha256": "3c6aa7ceec49f46c043f7ebbc576ea232aecd9020361188a198c98836dc14bb1"
+    },
+    {
+      "path": "dependencias-v2.json",
+      "sha256": "386c539e230e69cdf98f05a942314fae2340280b903192beb70df7fe11018061"
+    },
+    {
+      "path": "revision-interna-v2.md",
+      "sha256": "18199d6471de749dc3d6dddffb103a0071a6892367cef66fa5298edbe057dc12"
+    }
+  ]
+}

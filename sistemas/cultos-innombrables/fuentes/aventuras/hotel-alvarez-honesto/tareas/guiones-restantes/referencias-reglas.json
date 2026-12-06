@@ -1,0 +1,57 @@
+{
+  "id": "hotel-rest-scenes-rules-v1",
+  "scope": {
+    "game": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "expansions": []
+  },
+  "receipts": [
+    {
+      "page_pdf": 48,
+      "page_printed": 46,
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "citation_verified": true,
+      "full_page": true,
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-05T19:30:03+00:00"
+      }
+    },
+    {
+      "page_pdf": 49,
+      "page_printed": 47,
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "citation_verified": true,
+      "full_page": true,
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-05T19:30:07+00:00"
+      }
+    },
+    {
+      "page_pdf": 235,
+      "page_printed": 233,
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "citation_verified": true,
+      "full_page": false,
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-05T19:30:11+00:00"
+      }
+    }
+  ],
+  "interpretation": "Lecturas oficiales para iniciativa, daño y accesibilidad de pistas. No verifican balance de encuentro, criaturas, magia o incendio."
+}

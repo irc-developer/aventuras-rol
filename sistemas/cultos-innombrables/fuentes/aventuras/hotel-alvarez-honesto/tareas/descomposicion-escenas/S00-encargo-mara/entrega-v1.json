@@ -1,0 +1,41 @@
+{
+  "id": "hotel-s00-delivery-v1",
+  "scene_id": "S00",
+  "date": "2026-12-05",
+  "editorial_status": "draft_pending_ivan_review",
+  "audience": "gm",
+  "approved_texts": [],
+  "approved_creative_decisions": [
+    "S00-D01",
+    "S00-D02",
+    "S00-D03",
+    "S00-D04"
+  ],
+  "scope": "Solo S00. No incluye guiones posteriores, cambios de canon, publicación ni hechos jugados.",
+  "files": [
+    {
+      "path": "decisiones-y-fuentes.md",
+      "sha256": "36d5bf1377905b5eec09bbdc682c89150de045f97fc8fb09bf862afa7ab4543d"
+    },
+    {
+      "path": "dependencias-v1.json",
+      "sha256": "ad184d5645c10c34ad90874320bc02ee43e9ec56a4f86a52c4cbca9a51e9b0eb"
+    },
+    {
+      "path": "guion-direccion-v1.md",
+      "sha256": "8241206e3aab94557a64c957babbe3e7f9802c7ae645232edf4fb046ea6e8ba5"
+    },
+    {
+      "path": "hoja-direccion-v1.md",
+      "sha256": "a064af7466b1d770d50c67e1c6760b2354f2657b7b342a533c46e4b19d870f31"
+    },
+    {
+      "path": "referencias-reglas.json",
+      "sha256": "1f7555b55639f1fa918c99983264c3f40c11ac649abe4571aac9daf5d0e8f683"
+    },
+    {
+      "path": "revision-interna.md",
+      "sha256": "e8b7c9384168573888578d709d5a3bbb3e72805ab85b207559e1c7de18bdf7b2"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "system": "cultos-innombrables",
+  "sources": [
+    {
+      "id": "src-c55841dd79d2",
+      "title": "Una noche en el hotel Álvarez-Honesto",
+      "kind": "adventure",
+      "system": "cultos-innombrables",
+      "authority": "published",
+      "language": "es",
+      "edition": "unknown",
+      "version": "Rol Gratis Volumen 1, páginas físicas 20-23",
+      "sha256": "c55841dd79d269df3cf8f94f9fdf03b59249f82c3ccea2e247526eff17fc099e",
+      "bytes": 11217219,
+      "pages": 4,
+      "original_path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/originales/c55841dd79d269df-hotel.pdf",
+      "extraction_path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/extracciones/c55841dd79d269df.json",
+      "extraction_sha256": "7004d3fea2c104d7bf5d0adee07c5ad18a0a921d23c69e5a5de949f7e8cfd2c5",
+      "tool": "PyMuPDF 1.27.2.3",
+      "status": "visually_reviewed",
+      "reviewed_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "review_note": "Las cuatro páginas se revisaron visualmente. El texto embebido se extrae completo, pero la extracción textual no resuelve algunos pictogramas de habilidades.",
+      "ingested_at": "2026-12-05T12:10:48+00:00"
+    }
+  ]
+}

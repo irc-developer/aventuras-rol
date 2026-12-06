@@ -1,0 +1,12 @@
+id: habitacion-311
+title: Habitacion 311
+type: adventure
+system: unknown
+edition: unknown
+source_set: unknown
+source_ids:
+  - habitacion-311-rn165-ebook
+provenance: derived
+status: needs-review
+confidence: low
+notes: "Módulo preparado para el Co-Director; el registro de la aventura conserva unknown en system, edition y source_set."

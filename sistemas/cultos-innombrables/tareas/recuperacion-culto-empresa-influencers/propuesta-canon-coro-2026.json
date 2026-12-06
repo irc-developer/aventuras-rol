@@ -1,0 +1,139 @@
+{
+  "id": "canon-coro-ultima-escena-2026",
+  "universe": "principal",
+  "base_revision": "universo-principal:f81f60e614de3bda15cd2b4cd1ed0ff04795e819d999d4c507567cec3b489dc6; campaña-principal:e901a53e0af0251500bd223fabb8a7f1bba4fe1c871ddfe6a34f0c0e1a2cc906; afirmaciones:0",
+  "problem": "Adoptar como canon de universo la versión 2026 de El Coro de la Última Escena, Mara Vesper y Liminalia Experiencias, S.L., conforme a la decisión expresa de Iván. La fuente original está rotulada gm-suggestion; esta aprobación del usuario establece ahora su autoridad creativa para este universo.",
+  "evidence": [
+    "archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+    "archivo/rol-markdown/modules/coro-ultima-escena/npcs/mara-vesper.md",
+    "manifiesto-recuperacion.json"
+  ],
+  "before": "El universo no tiene canon local adoptado ni afirmaciones; la versión del Coro permanece en archivo como gm-suggestion.",
+  "after": "El Coro, su fachada Liminalia y Mara quedan adoptados como canon de ficción a nivel del universo principal. La versión Selene/GlamourSphere de 2023 sigue preservada en archivo, fuera del canon adoptado; no se establece si fue reemplazo, antecesor dentro de ficción o un culto distinto.",
+  "affected_scenes": [],
+  "affected_entities": [
+    "faction-coro-ultima-escena",
+    "org-liminalia-experiencias",
+    "npc-mara-vesper"
+  ],
+  "mechanical_impact": "none",
+  "narrative_consequences": [
+    "El Coro puede aparecer o no en aventuras futuras; no se impone una trama ni desenlace.",
+    "Los seis hitos sugeridos, la Audiencia como entidad objetivamente real, el vínculo opcional con Habitación 311 y sus acontecimientos no quedan confirmados por este lote."
+  ],
+  "requires_approval": true,
+  "claims": [
+    {
+      "id": "canon-coro-001-identidad",
+      "subject": "faction-coro-ultima-escena",
+      "predicate": "identidad_y_concepto",
+      "object": "El Coro de la Última Escena es el núcleo ocultista detrás de Liminalia Experiencias, S.L. Su idea central es que las personas interpretan relatos sobre sí mismas y que una ruptura —una crisis de miedo, pérdida, traición o culpa— puede despojar ese relato y mostrar qué queda. El culto fabrica y observa esas rupturas.",
+      "provenance": "user_approved_adaptation",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal"
+      },
+      "fiction_time": "universo persistente; sin fecha de fundación fijada",
+      "recorded_at": "2026-12-05",
+      "perspective": "Canon creativo del universo adoptado por decisión expresa de Iván el 2026-12-05; no es un hecho de una sesión.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "canon-coro-002-liminalia",
+      "subject": "org-liminalia-experiencias",
+      "predicate": "fachada_y_actividad",
+      "object": "Liminalia Experiencias, S.L. es una empresa legal de producción de experiencias inmersivas, eventos corporativos, simulacros de crisis, consultoría de comunicación y talleres de resiliencia. Sus ingresos proceden de honorarios, contratos, entradas, patrocinios y licencias. Parte de su actividad puede ser honesta; la fachada permite acceso a espacios, eventos, clientes y relatos públicos. La plantilla general no es automáticamente miembro del culto.",
+      "provenance": "user_approved_adaptation",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal"
+      },
+      "fiction_time": "universo persistente; sin fecha de fundación fijada",
+      "recorded_at": "2026-12-05",
+      "perspective": "Canon creativo del universo adoptado por decisión expresa de Iván el 2026-12-05; no es un hecho de una sesión.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "canon-coro-003-doctrina",
+      "subject": "faction-coro-ultima-escena",
+      "predicate": "doctrina_y_creencia",
+      "object": "El Coro persigue rupturas de identidad cada vez más intensas. Algunos de sus miembros más profundos creen que así pueden oír a la Audiencia del Telón, una presencia no humana observadora; para otros, la Audiencia es una metáfora. Su existencia objetiva queda deliberadamente sin resolver. El objetivo secreto de Mara es producir una ruptura que ella no pueda predecir para poner a prueba esa creencia, aunque intenta controlar las variables.",
+      "provenance": "user_approved_adaptation",
+      "editorial_status": "proposed",
+      "nature": "belief",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal"
+      },
+      "fiction_time": "universo persistente; sin fecha fijada",
+      "recorded_at": "2026-12-05",
+      "perspective": "La creencia pertenece a algunos miembros; no confirma la existencia de la Audiencia ni un contacto sobrenatural ocurrido.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        },
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/npcs/mara-vesper.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    },
+    {
+      "id": "canon-coro-004-mara",
+      "subject": "npc-mara-vesper",
+      "predicate": "identidad_y_motivacion",
+      "object": "Mara Vesper, llamada La Directora dentro del Coro, es fundadora y directora creativa de Liminalia, y dirige el culto. Presenta máscaras sociales deliberadas como herramienta de interpretación y manipulación, no como identidades clínicas. Busca mantener solvente la empresa, encontrar a alguien que no pueda reducir a un papel, descubrir qué es la Audiencia y provocar una ruptura no diseñada sin perder el control. Su contradicción central es predicar que no hay guion mientras prepara guiones meticulosos.",
+      "provenance": "user_approved_adaptation",
+      "editorial_status": "proposed",
+      "nature": "fact",
+      "occurrence_status": "unknown",
+      "scope": {
+        "system": "cultos-innombrables",
+        "universe": "principal"
+      },
+      "fiction_time": "universo persistente; sin fecha de fundación fijada",
+      "recorded_at": "2026-12-05",
+      "perspective": "Canon creativo del universo adoptado por decisión expresa de Iván el 2026-12-05; sin sucesos de sesión.",
+      "known_by": [],
+      "visibility": "dj",
+      "sources": [
+        {
+          "path": "archivo/rol-markdown/modules/coro-ultima-escena/npcs/mara-vesper.md",
+          "source_revision": "c2220de60de9824ba4cd11cba07edc6d53e5730a"
+        }
+      ],
+      "approval": null,
+      "supersedes": []
+    }
+  ]
+}

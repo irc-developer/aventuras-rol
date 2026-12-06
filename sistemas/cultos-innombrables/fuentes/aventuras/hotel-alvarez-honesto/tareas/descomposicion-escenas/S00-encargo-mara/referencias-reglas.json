@@ -1,0 +1,131 @@
+{
+  "id": "hotel-s00-rules-v1",
+  "scene_id": "S00",
+  "status": "retrieved_for_internal_review",
+  "scope": {
+    "game": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "expansions": []
+  },
+  "receipts": [
+    {
+      "command": [
+        "tools/rpg.py",
+        "rules",
+        "read",
+        "--source",
+        "manual-es",
+        "--page",
+        "40",
+        "--limit",
+        "6500"
+      ],
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-05T18:57:30+00:00"
+      },
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "locator": {
+        "page_pdf": 40,
+        "offset": 0,
+        "next_offset": null
+      },
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "characters_total": 2355,
+      "full_page_retrieved": true
+    },
+    {
+      "command": [
+        "tools/rpg.py",
+        "rules",
+        "read",
+        "--source",
+        "manual-es",
+        "--page",
+        "41",
+        "--limit",
+        "6500"
+      ],
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-05T18:57:34+00:00"
+      },
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "locator": {
+        "page_pdf": 41,
+        "offset": 0,
+        "next_offset": null
+      },
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "characters_total": 4980,
+      "full_page_retrieved": true
+    },
+    {
+      "command": [
+        "tools/rpg.py",
+        "rules",
+        "read",
+        "--source",
+        "manual-es",
+        "--page",
+        "25",
+        "--limit",
+        "6500"
+      ],
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-05T18:57:38+00:00"
+      },
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "locator": {
+        "page_pdf": 25,
+        "offset": 0,
+        "next_offset": null
+      },
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "characters_total": 5530,
+      "full_page_retrieved": true
+    }
+  ],
+  "interpretation": "Las páginas respaldan la resolución básica, las pruebas enfrentadas y el uso de habilidades sociales. No certifican estadísticas de Mara ni obligan a tirar para conversar."
+}

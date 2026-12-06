@@ -1,0 +1,1162 @@
+[
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:33:58+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 25,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "Asimismo, en Cultos Innombrables los poderes arcanos y los \nconjuros funcionan como si fueran habilidades normales a efec-\ntos de coste de adquisición. Revisa el capítulo «Magia» (página \n184) para más información, pero de momento ten en cuenta \nque tu personaje puede adquirir uno o más poderes arcanos \ndestinándoles puntos de habilidad.\n\t Forma física: Correr, saltar, trepar, nadar o aguantar la \nrespiración son acciones a las que un cultista tiene que en-\nfrentarse tarde o temprano. Esta habilidad representa pre-\ncisamente las condiciones atléticas del personaje. Se utili-\nzará para cualquier situación física que exija buena forma, \naguante, velocidad o fuerza, y que no requiera entrenamien-\nto marcial (para eso está la habilidad de \n).\n\t Combate: El submundo cultista es un sitio peligroso, y el \npersonaje necesitará una habilidad para atacar y defender-\nse. En principio, una única habilidad sirve para reflejar todo \nel entrenamiento marcial del personaje en armas cuerpo a \ncuerpo, a distancia y lucha sin armas, pero puedes escoger \nhabilidades diferenciadas si quieres hacer énfasis en los dis-\ntintos dominios del personaje, disponiendo así de varios as-\npectos diferentes para activar durante un combate.\n\tInteracción: Tratar con otros personajes es parte fun-\ndamental de un juego de rol. Aunque la interpretación \nresolverá la mayoría de las situaciones, todo personaje \nnecesitará una habilidad que nos indique lo bien que se \ndesenvuelve en las situaciones sociales, la fuerza de su ca-\nrácter, el magnetismo de su personalidad o su capacidad \nde manipulación. En resumen, la misma frase dicha por \ndos personajes diferentes puede provocar un efecto com-\npletamente opuesto. Esto será especialmente útil para \ndeterminar la impresión que causa el personaje sobre an-\ntagonistas y secundarios. Si quieres, puedes hacer énfa-\nsis en las capacidades sociales del personaje adquiriendo \ndistintas habilidades de interacción.\n\tPercepción: Continuamente suceden cosas a nuestro alre-\ndedor y tenemos que estar preparados para darnos cuenta \nde ellas. El personaje necesitará una habilidad que le sirva \npara detectar los cambios en su entorno, darse cuenta de las \nintenciones de otros, buscar objetos escondidos o evitar las \nemboscadas. Como siempre, puedes escoger varias habilida-\ndes de percepción para diferenciar las capacidades del per-\nsonaje y disponer de diferentes aspectos.\n\tSubterfugio: La gente miente, se esconde, oculta cosas e in-\ntenta pasar desapercibida. Los personajes a menudo querrán \nhacer estas y otras cosas y para ello necesitarán una habili-\ndad de subterfugio. La habilidad podrá utilizarse para cual-\nquier situación en la que el personaje intente ocultar sus in-\ntenciones o acciones así como transmitir información falsa \nque pueda pasar por veraz.\n\tCultura: Todos los personajes habrán recibido una educación \nmás o menos básica, por lo que algo sabrán sobre geografía, \nciencias, historia y lo que ocurre por el mundo actualmente. \nUna habilidad de cultura da al personaje información sobre \ntodos estos temas y le permite, entre otras muchas cosas, re-\nconocer y ubicar un acento, identificar a una persona famosa, \nrecordar la dirección de una vieja librería o conocer el medi-\ncamento habitual para el tratamiento de una enfermedad fre-\ncuente. La habilidad de \n del personaje solo puede utilizarse \npara conocimientos generales y no debe confundirse con la \nhabilidad de \n. Y, por supuesto, no proporciona ningún co-\nnocimiento sobre los Mitos: para eso está la habilidad de \n.\n\tProfesión: Las habilidades anteriores reflejaban capaci-\ndades que todos los personajes poseen en mayor o menor \ngrado: todo el mundo sabe, mejor o peor, relacionarse con \nlos demás, defenderse o darse cuenta de lo que pasa en su \nentorno. Sin embargo, hay otras capacidades que están res-\ntringidas únicamente a los que han recibido una formación \nespecífica. Por ejemplo, es cultura general saber \nque la aspirina es un anticoagulante, pero solo los \nque han recibido la enseñanza médica adecuada \nsaben curar las heridas y tratar a los enfermos. \nAnálogamente, todo el mundo puede tratar de \nencontrar algo en Google, pero solo los que tie-\nnen conocimientos profesionales suficientes po-\ndrán piratear la base de datos del Pentágono.\nDe este modo, dentro del término «profesión» \nse incluye una serie de capacidades que reflejan \nlos conocimientos específicos del personaje. \nCada personaje debería tener al menos una pro-\nfesión. Su nombre puede personalizarse como \ncualquier otra habilidad, sin embargo, debe \nprocurarse dejar claro con el director de juego \nlos usos adecuados. Si en una situación deter-\nminada la habilidad de profesión se solapa con \nalguna de las habilidades básicas, podrás elegir \nqué habilidad utilizar. Igualmente, si un perso-\nnaje posee dos o más habilidades de profesión \nque puedan aplicarse a un determinado caso, \nel jugador decidirá cuál de ellas emplear en \ncada caso, pero solo podrá usar una.\nEjemplos de habilidades de ocultismo\nArqueología de lo imposible.\nLo que me contó mi abuelo.\nConocimiento del más allá.\nSueños visionarios.\nEstudioso del Necronomicón.\nDiscípulo del Ídolo Rojo.\nExperto en leyendas y mitología.\nAficionado a viejos libros de \nocultismo.\nAlquimista autodidacta.\nSusurros desde la oscuridad.\nIntuición sobrenatural.\nViaja por las Tierras del Sueño \ncada noche.\nIniciado en la Sociedad del \nResurgir.\nSu padre era el guardián de las \ntradiciones secretas mayas.\nToma drogas alucinógenas \nmísticas.\nBusca la Verdad en Internet.\n23",
+      "characters_total": 5530
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:02+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 49,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "considerar las posibilidades que ofrece la situación y los detalles \nde la acción que estaba realizándose.\nEn la página anterior sugerimos algunas ideas para resulta-\ndos de pifias junto con el posible aspecto temporal que po-\ndría acarrear.\nDAÑO EN COMBATE\nEl daño de un ataque se calcula a partir de la propia prueba de \nataque y no requiere de una nueva. El daño es la suma de uno o \nvarios resultados de los dados de la tirada de ataque, según la ca-\ntegoría de arma utilizada, tal como se indica en la tabla de la par-\nte inferior de esta página. Se puede activar un aspecto adecuado \npara afectar al daño de un ataque. Usa el tipo de daño una fila \nmás arriba o abajo de lo que le correspondería en la tabla de aba-\njo, según si el aspecto se ha activado para beneficiar o perjudicar \nal atacante o a la víctima. Por ejemplo, se puede activar un aspec-\nto implícito del arma que estés utilizando como «Filo mellado», \n«Gran calibre» o «Fuego automático»; un aspecto del personaje \natacante como «Letal con las manos desnudas», «No le gusta \nmancharse las manos de sangre», «Colmillos monstruosos»; o \nun aspecto del personaje objetivo «Difícil de matar», «Protegido \npor la sombra del Rey Amarillo» o «Debilidad al fuego».\nEl daño de base mínimo de un ataque exitoso siempre será 1. Por \nejemplo, como vimos en la explicación de la activación de aspec-\ntos para afectar una tirada negativamente (página 43), el resultado \nde una tirada puede ser un valor negativo si se ha utilizado un \naspecto para perjudicar esa tirada. Ese valor negativo sustituirá al \ndado m a la hora de calcular el daño, por lo que puede suceder \nque, tras añadir la bonificación al daño, el resultado sea también \nun valor negativo. Pero no tiene sentido que se aplique un daño \nnegativo (un cuchillo o una bala de pistola nunca «curarán» a la \nvíctima), por eso, considera que el daño que inflige ese ataque es \n1 ya que, al fin y al cabo, el atacante ha conseguido impactar. A \npartir de ahí, si el objetivo lleva algún tipo de protección, puede \naplicar la reducción de daño. En este punto, el daño sí podrá ser 0.\nEjemplo: Mike el Oso está bebiendo en un bar cuando ve que \nunos pandilleros borrachos están acosando a un estudiante \nen la entrada de los baños. Sin mediar palabra, el Oso decide \nenzarzarse a puños con ellos. El jugador que lo interpreta \nhace una prueba: Reflejos 5 y \n «Pistolero impaciente» 5 \na dificultad 7 (la Defensa del pandillero al que va a golpear \nes 10, pero como está desprevenido, baja a 7). Tira los dados \ny saca 4, 6 y 7, pero el director de juego da un punto dra-\nmático al jugador para activar el aspecto implícito del Oso, \n«Lleva un buen rato bebiendo», y le hace tirar de nuevo los \ndados C (6) y M (7). Los nuevos resultados son dos 3, que, \ncomo el aspecto se ha activado para afectar negativamente a \nla tirada, convierten el valor m en un –3. Los nuevos valores \nde la tirada son –3, 3 y 4, así que el resultado de la prueba \nes 5 + 5 – 3 = 7. El Oso consigue propinar un golpe al pandi-\nllero. Un ataque sin armas hace un daño m (–3) más la bo-\nnificación al daño (+2 en el caso del Oso), que hace un total \nde –1, pero como no puede hacerse daño negativo, provoca 1 \npunto de daño. El pandillero no lleva ningún tipo de protec-\nción, así que el director de juego marca una barra diagonal \nen el medidor de puntos de Resistencia del pandillero.\nEsto no significa que no haya fuentes de daño aún más peligro-\nsas: explosiones, incendios, inmersiones en ácido o las fauces de \nun primigenio hambriento. Exponerse a daños tan graves pue-\nde suponer la muerte directa del desafortunado personaje, pero \nlos directores de juego que deseen menor arbitrariedad pueden \ndeterminar que el personaje sufre un daño mCM de una tirada \nnormal más tantos dados adicionales de daño directo como les \nparezca apropiado. Esto también puede ser importante de cara a \ncriaturas que resistan mucho más daño que un humano, o a per-\nsonajes bajo los efectos de algún tipo de hechizo o habilidad mís-\ntica de protección.\nEjemplo: Un grupo de cultistas hace explotar una gasoline-\nra con la intención de destruir a un shoggoth que los persi-\ngue. El director de juego determina que el daño de la explo-\nsión será mCM + 4d10. Dado que el shoggoth puede llegar \na soportar una cantidad enorme de daño, es posible que la \nexplosión no acabe con él.\nBonificación al daño\nAdemás del daño según la categoría del arma, cada personaje \nsuma una cantidad extra de daño al total que depende de la \nhabilidad de combate que esté usando. La bonificación al daño \n(BD) es igual a la puntuación de la habilidad de \n (más la For-\ntaleza en el caso de ataques cuerpo a cuerpo) dividida entre 4. El \nredondeo, como siempre, hazlo hacia abajo.\nEjemplo: Ryan McAllan, policía de Baltimore, trata de de-\njar fuera de combate a un atracador con el que se ha enzar-\nzado en una pelea cuerpo a cuerpo. Ryan golpea al atraca-\ndor utilizando su habilidad \n «Defensa personal» 4 y sus \nReflejos 3. Su BD es (5 + 4) ∕4 = 2, ya que redondeamos hacia \nabajo. Por tanto, Ryan causará al atracador un daño m por \ngolpear con sus manos desnudas más 2 puntos adicionales \npor su BD.\nTipo de daño\t\nNivel de daño\nAnimales pequeños o enjambres de alimañas.\t\nUn punto de daño (1).\nAtaque sin armas.\t\nEl resultado del dado menor (m).\nArmas cuerpo a cuerpo ligeras (cuchillos, nudilleras).\t\nEl resultado del dado central (C).\nArmas cuerpo a cuerpo (espadas, hachas, bate de béisbol, porra antidisturbios).\t\nEl resultado del dado mayor (M).\nArmas de fuego pequeñas (pistolas).\t\nLa suma del dado menor y el mayor (mM).\nArmas de fuego medias (fusiles, subfusiles y escopetas).\t\nLa suma del dado central y el mayor (CM).\nArmas de fuego grandes (lanzacohetes, ametralladoras, granadas).\t\nLa suma de los tres dados (mCM).\n47",
+      "characters_total": 5785
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:05+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 50,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "A continuación, otro de los atracadores saca una pistola \ny decide disparar a Ryan, usando su habilidad \n «Pisto-\nlero callejero» 6 y sus Reflejos 2. Su BD es 6∕4 = 1, ya que, \ncomo no es un ataque cuerpo a cuerpo, no suma nada más \ny porque redondeamos hacia abajo. El daño que realizará \nel atracador será mM por su arma más 1 punto adicional \npor su BD.\nResistencia al Daño\nLos chalecos antibalas, algunos objetos mágicos y la piel dura de \nalgunos seres de los Mitos pueden reducir el daño recibido. Para \nrepresentar esto, algunos objetos y criaturas tienen un atributo \nde Resistencia al Daño (RD). Cuando un personaje disponga de \nRD y sufra daño, resta su valor de RD al daño recibido.\nSi por cualquier circunstancia un personaje lleva más de una \narmadura al mismo tiempo, solo tendrá en cuenta el efecto de \naquella que le dé un mayor valor de RD. En ningún caso se su-\nmarán.\nProtección\t\nRD\nChaqueta gruesa o abrigo de cuero resistente\t\n1\nCasco de motorista\t\n2\nArmadura de antidisturbios\t\n4\nChaleco antibalas\t\n8\nTraje de Kevlar\t\n10\nInmunidad al daño\nAlgunas criaturas de los Mitos son inmunes a ciertas fuentes de \ndaño, como por ejemplo, el daño físico, el mágico, el fuego, el \nfrío, etcétera. Un ser inmune a un determinado tipo de daño \nignora todo el daño producido por la fuente a la que es inmune.\nOTRAS FUENTES DE DAÑO\nHemos visto cómo un personaje puede recibir daño a conse-\ncuencia de un ataque, pero hay muchas otras formas de ser heri-\ndo. En esta sección describiremos algunas de las más frecuentes.\nCaídas\nAlgunos monstruos voladores o de gran tamaño tienen la cos-\ntumbre de coger a sus presas y lanzarlas desde lo alto. Además, \nlos cultistas trepan y escalan por ruinas de viejos templos y \nmontañas en los límites del mundo, lo que no siempre termina \nbien. Una caída será habitualmente fruto de una de las dos si-\nguientes circunstancias:\n\tUna prueba fallida al tratar de escalar o trepar. En este caso, \nutiliza los dados de la propia prueba para determinar el daño.\n\tUn ataque de una criatura que lance al personaje desde lo alto. \nEn este caso, utiliza los dados de la tirada de ataque para deter-\nminar el daño y añádele la BD cuerpo a cuerpo de la criatura.\nEl daño concreto dependerá de la altura de la caída, tal como \nindica la tabla siguiente.\n48",
+      "characters_total": 2286
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:09+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 53,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "en lugar de seguir corriendo. Para ello enfrenta su Inte-\nlecto más \n contra Intelecto más \n del perseguidor. Si \nvence el perseguido, entonces la persecución ha finaliza-\ndo. Si gana el perseguidor, entonces la distancia se reduce \na corta.\nEn una persecución generalmente se usará la habilidad de \n, ya que se supone que el personaje está corriendo, pero po-\ndría usarse otra según la naturaleza de la persecución, como \nuna habilidad de \n apropiada para conducir si es una per-\nsecución entre vehículos. Por otro lado, queda a discreción \ndel director de juego cada cuánto tiempo hay que hacer una \nprueba. Puede hacerse cada turno de combate si se quiere \nagilizar el proceso, o cada minuto si se quiere una persecu-\nción más dilatada.\nEjemplo: Chad Landis está de nuevo conduciendo cuando \nel todoterreno negro con los cristales tintados aparece \ndetrás de él a una distancia media. Landis acelera para \nintentar perderlo entre los coches. Comienza una perse-\ncución. Como Landis no tiene ninguna habilidad que le \nsirva para esta prueba de conducción, utiliza solo sus \nReflejos 3. El jugador tira los dados y saca 6, 8 y 8, así \nque el resultado de su prueba es 3 + 8 = 11. El conductor \ndel todoterreno utiliza sus Reflejos 3 y su \n«Guardaes-\npaldas» 3, y el director de juego saca 2, 4 y 5 en la tirada, \nlo que hace un resultado de 3 + 3 + 4 = 10. Landis consi-\ngue adelantar varios vehículos y la distancia aumenta \na larga.\nNaturalmente, durante la persecución pueden activarse as-\npectos del terreno para modificar los resultados. De hecho, \nesto no solo puede influir profundamente en el resultado, \nsino que también añade suspense, hace más vívida la perse-\ncución y anima a que los jugadores usen imaginativamente \nlos elementos de su entorno. Por ejemplo, pueden derribarse \nobstáculos al pasar, mezclarse entre una multitud, que un \nvehículo salga inesperadamente de una bocacalle y haga fre-\nnar al oponente, girar de pronto el vehículo para tomar otro \ncamino, cruzar las vías de un paso a nivel justo antes de que \nel tren pase o seguir la corriente de un río para evitar ser \nrastreado.\nForzar la máquina\nCuando se da una situación de persecución entre vehículos, \nse da por hecho que ambos participantes conducen a una ve-\nlocidad adecuada al tipo de vehículo, el entorno y la habili-\ndad de conducción. No será lo mismo una persecución en el \ncentro de la ciudad que en una autopista o un camino agreste, \nni es igual conducir un deportivo que un todoterreno. Estas \ncircunstancias pueden traducirse en aspectos de situación y \naspectos implícitos que podrán activarse para modificar la \npersecución.\nPero un conductor puede querer o necesitar imperiosamen-\nte dejar de lado la prudencia y forzar la máquina, sacrifi-\ncando seguridad a cambio de velocidad. En ese caso, sumará \n+3 a su prueba, pero deberá obtener al menos un resultado \ntotal de 15 o se considerará que ha pifiado (su vehículo se \n5151",
+      "characters_total": 2926
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:12+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 57,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "CURACIÓN\nLo personajes que han sufrido daño consolidado necesi-\ntan descanso y tratamiento para sus heridas. Dependien-\ndo de su estado, puede que incluso necesiten tratamiento \nprofesional para salir de esta. Lo rápido que se curará \nun personaje depende del nivel de salud en el que se en-\ncuentre:\nSano: Un personaje en este nivel recupera todos los pun-\ntos de Resistencia que le falten tras ocho horas de sue-\nño reparador o un descanso equivalente.\nHerido: Un personaje herido realiza cada semana una \nprueba de Aguante a dificultad 10. Si tiene éxito re-\ncupera tantos puntos de Resistencia como el valor del \ndado C. Si activa un aspecto positivo u obtiene un re-\nsultado crítico, el personaje recuperará esa semana el \ndado M, mientras que un aspecto negativo haría que \nrecuperara el dado m. Con una pifia sufriría un nuevo \ndaño consolidado igual al resultado del dado M.\nIncapacitado: Un personaje incapacitado hace cada se-\nmana una prueba de Aguante a dificultad 15. Si tiene \néxito, recupera una cantidad de puntos de Resistencia \nigual al resultado de su dado m. Un aspecto positivo \nactivado o un crítico en la tirada podrían hacer que \nrecuperase el dado C, mientras que uno negativo haría \nque no recuperara nada. Una pifia tendría el mismo \nresultado que en el nivel herido.\nLos tiempos de recuperación indicados han de ser al \nmenos en un 75 % de absoluto descanso e inactividad, \npudiendo tener el 25 % de tiempo restante una actividad \nligera (a discreción del director de juego y según la gra-\nvedad de las heridas). Si esta restricción a la actividad no \nse cumple, su recuperación se produce como si su grave-\ndad fuera un grado mayor.\nDe este modo, un personaje sano se recuperaría como \nuno herido; uno herido, como uno incapacitado, y uno \nincapacitado no se recupera en absoluto y, además, debe \nhacer la habitual prueba de Aguante cada semana a difi-\ncultad 15. Si tiene éxito, no gana ni pierde puntos, pero si \nfalla la prueba, pierde tantos puntos de Resistencia como \nel dado C. Un aspecto positivo puede reducir esta pér-\ndida al dado m, mientras que uno negativo lo elevaría al \ndado M.\nUn personaje puede recibir supervisión médica durante \nsu recuperación. El personaje que lo supervise debe tener \nuna habilidad apropiada y, en cada periodo que lo atien-\nda, ha de superar con dicha habilidad una prueba cuya \ndificultad depende de la gravedad del paciente: fácil si \nestá sano, media si está herido o difícil si está incapaci-\ntado. Si el médico tiene éxito, el personaje herido gana el \naspecto temporal «Bajo supervisión médica», que puede \nactivar o agotar durante su recuperación para obtener \nmejores resultados en sus pruebas. Carecer de acceso a \nmedicamentos o al instrumental médico adecuado sería \nun aspecto negativo de la situación.\nCordura\nEn Cultos Innombrables los personajes no se enfrentan \nsolo a peligros que pueden destruirlos físicamente, sino \nque tienen que lidiar también con amenazas que pueden \nconsumir su mente. El sistema de cordura de Cultos In-\nnombrables se ha diseñado para ser paralelo al sistema \nde salud física, de modo que puedas dominar ambos con \nmuy pocas variaciones. La salud mental del personaje está \nrepresentada por dos atributos: su Entereza y su Estabili-\ndad Mental.\nLa Entereza es una medida de la capacidad del personaje \npara soportar y asimilar su exposición a los eventos terrorífi-\ncos. Le permite enfrentarse al horror al racionalizar, asumir, \nrelativizar e incluso olvidar. Se calcula sumando la Voluntad \nmás la mitad del Intelecto, redondeando hacia abajo. La Vo-\nluntad representa la fuerza mental del personaje para resistir \nlo que está contemplando, mientras que el Intelecto permite \nracionalizar o asimilar la experiencia.\nLa Estabilidad Mental representa el estado actual de la \npsique del personaje. Es su cordura, entendida como salud \nmental, a la hora de enfrentarse o asimilar los horrores \nprimigenios. Su valor indica el número inicial y máximo \nde puntos de Estabilidad Mental que tiene el personaje y \nque es igual al triple de su Entereza. A medida que un per-\nsonaje se enfrente a la locura sobrenatural, perderá pun-\nDROGAS CONTRA EL DOLOR\nDeterminados estados de salud física o mental llevan im-\nplícitas penalizaciones a todas las acciones del personaje y \na su Defensa. Estas penalizaciones se deben al dolor y al \nmalestar, en el caso físico, y al miedo, pánico y shock, en \nel caso mental. Por fortuna para el personaje, la farmacia \nde la esquina está llena de drogas que mitigan o eliminan \nlos efectos del dolor o que calman los estados de ansiedad, \ndrogas que pueden conseguirse con la prescripción médica \nadecuada… y de otras maneras.\nEn términos de juego, vamos a distinguir simplemente en-\ntre drogas suaves o fuertes. Las primeras anulan dos puntos \nde la penalización del personaje, pero apenas tienen efectos \nsecundarios. Las segundas anulan cinco puntos de la pe-\nnalización, pero un personaje que las tome gana el aspecto \ntemporal «Bajo el efecto de las drogas» u otro apropiado \na la sustancia en concreto. En cualquiera de los dos casos, \nestos medicamentos tardan aproximadamente una hora en \nhacer efecto y actúan durante seis u ocho horas.\nUn personaje que abuse de estas sustancias (que las tome \ndurante más de quince días seguidos) corre el riesgo de de-\nsarrollar una adicción a las mismas. Echa un vistazo al tras-\ntorno mental «Adicción» en la página 60 para más detalles \nsobre esta complicación.\n55\n55",
+      "characters_total": 5456
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:16+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 58,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "tos de Estabilidad Mental, y si llegara a 0, se encontraría \na punto de franquear las puertas de la más irremediable \nlocura.\nCuando el personaje es testigo de un hecho que vulnera las \nleyes de la realidad, ya sea el uso de un poder sobrenatural \no la contemplación de una criatura de los Mitos, su mente \ncorre el riesgo de quebrarse ante tales visiones inconcebi-\nbles para el ser humano y sufre desequilibrio mental. En \ntérminos de juego, el personaje debe hacer una prueba de \nEntereza. La dificultad y los efectos de tener éxito o fallarla \ndependen del grado de severidad del horror al que el perso-\nnaje está exponiéndose: no es lo mismo contemplar un ca-\ndáver que se levanta, voraz, a por el personaje, que atisbar la \ninforme e imposible geometría del cuerpo de Azathoth. En \ntérminos generales, la prueba tendrá una dificultad y dos \nvalores de desequilibrio mental. Uno de menor valor, que se \naplica en caso de que se tenga éxito en la prueba, y otro de \nmayor valor, que se aplica en caso de fallo.\nAlgunos aspectos de la situación que reducen la visión del \npersonaje, como «Niebla», «Poca iluminación» o «Graba-\nción borrosa», así como aspectos que afecten a la percepción \ndel personaje, por ejemplo, «Bajo los efectos del alcohol» o \n«Corto de vista» o a su capacidad de asimilación, «Ha leído el \nNecronomicón», pueden activarse para mejorar esta prueba, \nrepresentando que el personaje no vislumbra tan claramente \nqué ocurre o no le resulta tan impresionante, a consecuencia \nde lo cual su exposición al horror es menor.\nIgualmente, podrían usarse otros aspectos de la situación \npara aumentar el nivel de exposición. No es lo mismo con-\ntemplar un solo gul que verse rodeado de una horda que \nquiere devorarte, y no es lo mismo contemplar un mi-go que \ndespertarte en una mesa de operaciones rodeado por varios \nmi-go que van a extraerte el cerebro.\nAdemás, tal como se explicará más detalladamente en el ca-\npítulo «Magia» (ver página 225), el valor de Degeneración de \nun personaje va volviéndolo menos susceptible a las pérdidas \nde Estabilidad Mental. Así, cada vez que el personaje sufra \ndesequilibrio mental, debe reducir su valor en tantos puntos \ncomo su puntuación de Degeneración.\nEXPOSICIÓN AL TERROR\nA continuación se describen varias situaciones típicas que \nrequerirían una prueba de Entereza, en orden progresivo de \nterror. En la tabla siguiente se resumen las dificultades de la \nprueba asociadas a cada situación, así como los dos valores \nde pérdida de puntos de Estabilidad Mental indicados como \ndesequilibrio menor o mayor.\nExposición\t\nDificultad\t\n Desequilibrio\n\t\n\t\nmenor \tmayor\nDesasosiego\t\nFácil\t\n0\t\n1\nEstupor\t\nMedia\t\n1\t\nm\nMiedo\t\nMedia\t\nm\t\nM\nPánico\t\nDifícil\t\nC\t\nCM\nHorror\t\nMuy difícil\t\nM\t\nmCM\nDesasosiego: Es el nivel mínimo de terror, consistente en \nalgo no sobrenatural pero que infunde un terror atávico o \nuna visión tremendamente desagradable. Por ejemplo, un \ncadáver horriblemente mutilado, una terrible infestación \nde cucarachas o las paredes llenas de perturbadores dibu-\njos y esquemas de un demente. Los personajes con Dege-\nneración 1 o más no tienen que hacer pruebas de Estabili-\ndad de este nivel.\nEstupor: Se trata de un nivel de terror bajo, relacionado con \nlo sobrenatural al nivel de lo maravilloso o inesperado más \nque de lo auténticamente terrorífico: vivir una experiencia \ninexplicable exenta de malignidad, acceder a documentos \nque describen graves alteraciones de la realidad o contem-\nplar un animal fuera de los límites naturales. Otros ejemplos \npodrían ser sufrir repetidos déjà vu en situaciones extrañas, \ncontemplar el pasado mediante un artefacto, leer las notas \nde un cultista en el que describe con viveza a seres de otros \nmundos, tener una experiencia de viaje astral o ver insectos \ngigantes. Además, contemplar a una criatura de los Mitos de \ncaracterísticas humanoides o cuya naturaleza sea muy simi-\nlar a la de un animal normal, como gules, profundos u hom-\nbres serpiente, también requeriría una prueba de este nivel.\nMiedo: Representa el nivel medio de terror, y se refiere a \nsituaciones en las que lo sobrenatural se presenta como \ntal, pero aún dentro de los parámetros de lo que un ser \nhumano puede imaginar. Por ejemplo, someterse volunta-\nriamente y mentalizado a una experiencia claramente so-\nbrenatural, presenciar inesperadamente cómo otro vive esa \nexperiencia o contemplar una criatura o circunstancia que \nno debería existir. Ejemplos de esto serían hablar con un \ncerebro en un tarro, viajar voluntariamente al pasado de \nmanera psíquica, intercambiar tu mente con otra persona \no ser transformado en un animal. Esta categoría también \nse emplea cuando ocurra un encuentro con una criatura de \nlos Mitos cuyas características sean monstruosas pero den-\ntro de lo imaginable, como por ejemplo, un retoño oscuro, \ncuyo aspecto es similar al de un árbol viviente, o un reptan-\nte, que en el fondo es algo formado por multitud de anima-\nles corrientes, aunque unidos en una forma monstruosa.\nCORDURA Y LOS MITOS\nPrácticamente todos los juegos de rol ambientados en los \nMitos de Cthulhu tienen un atributo para reflejar la salud \nmental que, de manera casi invariable, se denomina «cor-\ndura». Esta cordura suele ser un indicador descendente \nque muy difícilmente se recupera y que refleja el descenso \ndel personaje a la locura. En Cultos Innombrables hemos \nadoptado otra óptica para reflejar la salud mental de los \npersonajes, una en la que la estabilidad es un valor que \nfluctúa más rápidamente entre momentos de tensión y mo-\nmentos de calma y en el que la locura como tal está más \nrepresentada por las secuelas de esas bajadas drásticas de \nestabilidad mental que por el medidor en sí mismo.\n5656",
+      "characters_total": 5716
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:20+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 154,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "considere que los cultistas humanos no son bienveni-\ndos. Un culto seguidor de Shub-Niggurath probable-\nmente tendrá contacto con los retoños oscuros y conta-\nrá con ellos entre sus aliados.\nConcepto: Guardián de la Madre\nFORTALEZA \t16 \t Árbol andante\nREFLEJOS \t\n3 \t Camina despacio\nVOLUNTAD \t 4 \t Inamovible\nINTELECTO \t 4 \t Sirven a la Madre\nHABILIDADES\n\t 3\t Mole en movimiento\n\t 6\t Tentáculos aplastantes\n\t 6\t Aterrorizar acólitos\n\t 4\t Detectar incauto\n\t 4\t Camuflarse en el bosque\n\t 6\t La sabiduría de la Madre\n\t 6\t Caricia de Shub-Niggurath\nAguante: 18\nResistencia: 54 (RD 10 Dureza, inmune al fuego)\nDefensa: 14\nIniciativa: 5\nBonificación al daño cuerpo a cuerpo: +5\nAtaques: Aplastar +9 (CM+5).\nExposición al terror: Miedo (media, m/M).\nSHANTAK\nEstas enormes criaturas del tamaño de un elefante son \nhabitantes de las montañas de las Tierras del Sueño \n(no hay constancia de avistamientos de estos seres \nen el mundo real). Son seres voladores que recuer-\ndan vagamente a descomunales cuervos. Poseen \ndos enormes garras con las que atacan y su rostro \nparece desollado, desnudo, con el cráneo a la vista.\nMuchos textos que hablan de estas criaturas las \ndenominan «las monturas», debido a que en las \nTierras del Sueño algunas especies las utilizan para \nviajar grandes distancias. También hay historias que \ncuentan que los shantaks son una especie servidora \nde Nyarlathotep.\nLos habitantes de las Tierras del Sueño también lla-\nman a estas criaturas «las presas de Nodens», ya que se \ndice que este dios les da caza de vez en cuando.\nMotivación\nEs probable que estas criaturas respondan únicamen-\nte ante los deseos de Nyarlathotep y que hagan creer a \notras especies que les son serviciales cuando realmente \nsiguen un plan de este dios. Es muy peligroso pensar \nque los shantaks pueden ser controlados y utilizados sin \nconsecuencias.\nSe conoce, además, su profundo temor a los ángeles \ndescarnados de la noche.\n152",
+      "characters_total": 1927
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:23+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 190,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "se ven afectados, ya que el resultado de la prueba es 25. El \ndaño de este uso del poder es el valor M (12), por tanto, cada \nuno de ellos recibe 12 puntos de daño.\nEl quinto miembro del grupo, el cabecilla, es un excomba-\ntiente de Irak, un tipo duro con una voluntad de hierro. De \nhecho, tiene Voluntad 6, que sumada a la dificultad general \nde la acción (20) da un total de 26. Por tanto, mientras sus \ncuatro compañeros se retuercen de dolor ante los destellos \nrojos del símbolo que ha dibujado en el aire el Dr. Roberts, \nél consigue resistirse.\nPor otro lado, hay que comprobar la pérdida de puntos de \nEstabilidad Mental que sufre cada uno de los presentes. El \ndirector de juego decide que los matones que están retor-\nciéndose de dolor al borde de la muerte ya están fuera de \ncombate, y no pierde tiempo calculando si les afecta men-\ntalmente.\nEl Dr. Roberts, que ha ejecutado su habilidad arcana en un \nnivel superior, que perdería tantos puntos de Estabilidad \nMental como el valor M de la tirada, pero como ha activado \nun aspecto sufre solo 3 puntos de desequilibrio, que al res-\ntar su Degeneración (que, recordemos, acababa de subir a \n4) quedan reducidos a 0: el Dr. Roberts sonríe poderoso, \najeno al sufrimiento que está causando y sin darse cuenta \nde que los horrores que manipula lo están transformado \nen algo que definitivamente no es humano.\nAndrea y el cabecilla han contemplado cómo el Dr. Ro-\nberts dibujaba en el aire un brillante símbolo rojo del \ncual surgían aullidos de dolor y zarcillos carmesíes que \nse enredaban alrededor de las cabezas de los matones. \nTodo este espectáculo es extremadamente perturbador y, \nen términos de juego, cada uno tendrá que realizar una \nprueba de Entereza a dificultad 15. Andrea la supera con \nuna tirada de 5, 8 y 9, por lo que pierde solo el valor me-\nnor (5), que se reducen a 4 puntos tras restar su punto de \nDegeneración). En cambio, el cabecilla falla con una ti-\nrada de 3, 3 y 8, por lo que pierde mC, es decir 3 + 5, = 11 \npuntos de Estabilidad Mental. Esto es superior a su valor \nde Entereza (7), por lo que tiene que hacer una prueba a \ndificultad 12 para no sufrir un trauma. El director de jue-\ngo tira los dados y obtiene 1, 3, 4. Horrorizado por lo que \nha visto, el cabecilla de los matones cae de rodillas tapán-\ndose el rostro y se balancea mientras murmura incohe-\nrencias. Parece que después de todo no será una amenaza \npara nuestros protagonistas.\nPREPARACIÓN\nLa mayor parte de las habilidades arcanas pueden utilizarse \nen unos segundos, empleando solo la fuerza de voluntad del \ncultista y superando la prueba necesaria. Sin embargo, en la \ndescripción de su habilidad arcana el jugador puede optar por \nincluir la necesidad de componentes, gestos u otras restriccio-\nnes para que su habilidad funcione. Este tipo de restricciones \nson un foco.\nLas habilidades que disponen de un foco son más fáciles de \nutilizar que el resto, pero no pueden emplearse sin él. En tér-\nminos de juego, el foco es un aspecto que puede activarse al \nutilizar la habilidad arcana, lo que incluye el efecto beneficioso \nhabitual sobre la tirada, pero que el director de juego u otros \njugadores pueden activarlo también como una complicación \n(los componentes del conjuro se han terminado y el conjuro \nno puede realizarse ya que el personaje atado no puede hacer \nlos gestos, por ejemplo).\nRITUALES\nAunque, como ya se ha dicho, basten unos segundos para \ndesatar el poder los Mitos, los magos especialmente cuidado-\nsos pueden destinar tiempo adicional a la preparación de sus \nefectos. Cualquier uso de una habilidad arcana puede exten-\nder su preparación hasta una escena.\nEsta escena puede equivaler a unos minutos u horas de tiem-\npo de juego, pero en todo caso debería requerir que el cultis-\nta se prepare con cuidado para su tarea, sin intromisiones ni \nmolestias, con el silencio o sonido ambiental apropiado, con \nmateriales y medios suficientes, con la ayuda de otras perso-\nnas o con otros elementos que lo ayuden a concentrarse. Esto \nconsistirá frecuentemente en terribles cánticos y fórmulas que \nlo prepararán para el uso de su habilidad arcana, aunque re-\nquiera más tiempo. Dicho de otra forma, se puede ritualizar \nel uso de la habilidad arcana.\nRitualizar siempre dará lugar a un aspecto temporal que pue-\nde activarse o agotarse en la propia ejecución de la habilidad \narcana, proporcionando las ventajas habituales asociadas a \nactivar un aspecto.\nDUELOS DE PODERES\nA veces los efectos de dos habilidades arcanas se enfrentan \ndirectamente: «Signo de Voor» contra «Ofuscación de Yig», \n«Signo de Koth» enfrentado a «Llamada al infinito», «Salva-\nguarda contra lo arcano» contra cualquier otro poder «agre-\nsivo», etcétera. En estos casos, haz la correspondiente prueba \nenfrentada entre ambos poderes. Quien saque el resultado \nmás alto, gana el duelo, como de costumbre en una tirada en-\nfrentada, pero en este caso también debe superarse la dificul-\ntad impuesta por el tipo de uso (menor, intermedio o mayor) \npara que ocurra el efecto deseado.\nEjemplo: Mónica Alemán Flores ha recibido la informa-\nción de que un grupo de hombres serpiente habita en algún \nlugar de Zapopan, México. Tras una larga investigación, \nllega a la conclusión de que pueden ser los trabajadores \nde un zoológico de la ciudad, así que pretende utilizar su \nhabilidad arcana \n «Signo de Voor» 4 para comprobar si \nel jardinero bizco que está evitándola es en realidad un \nhombre serpiente disfrazado. El jardinero, que es, efecti-\nvamente, un hombre serpiente, se ha percatado de su pre-\nsencia, por lo que intentará «defenderse» utilizando su ha-\nbilidad arcana \n «Ofuscación de Yig» 6. Se produce, así, \nun duelo de poderes.\nLa jugadora de la Srta. Alemán obtiene un 3, 6 y 8 en \nsu tirada. Su Voluntad (3) sumada al dado C (6) y a su \nhabilidad (4) da un resultado de 13. Por otro lado, el di-\nrector de juego obtiene 4, 5 y 9 en su tirada. La Volun-\ntad del hombre serpiente (3) sumada al dado C (5) y a la \n188\n188",
+      "characters_total": 5993
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:34:26+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 191,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "habilidad «Ofuscación de Yig» (6) da un resultado de 14, \nque supera al 13 de la Srta. Alemán. Al fijarse mejor, esta \nse da cuenta de que el jardinero tiene una mirada per-\nfectamente normal y simplemente estaba buscando sus \nherramientas de trabajo.\nLa Srta. Alemán, pese a no haber descubierto el disfraz del \nhombre serpiente, ha hecho un uso menor de una habili-\ndad arcana, por lo que pierde tantos puntos de Estabilidad \nMental como el dado m de su tirada (3) menos su puntua-\nción de Degeneración (1), es decir, 3 – 1 = 2. Como no puede \nsaber que el hombre serpiente ha utilizado su habilidad \nde ofuscación no tiene que realizar ninguna prueba más \n(además, su puntuación en Degeneración anularía la \npérdida máxima de esa prueba, 1). Por su parte, el hom-\nbre serpiente tampoco tiene que realizar ninguna prueba \npuesto que es una criatura de los Mitos, perfectamente \nconsciente de la existencia de estos poderes.\nALTERADO\nTRASTORNADO\nENLOQUECIDO\nESTABILIDAD MENTAL\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\nLOCURA Y MAGIA\nAl contrario de lo que sucede con el resto de acciones, el uso \nde la magia de los Mitos no se ve perjudicado por el estado \nmental del personaje. Ignora las penalizaciones por encon-\ntrarse alterado o trastornado cuando un personaje realice \npruebas que involucren habilidades arcanas o utilice la habili-\ndad \n (por ejemplo, los usos de poderes superiores descritos \na partir de la página 193). Las penalizaciones por el estado \nfísico sí se aplican normalmente a estas pruebas.\nSUGERENCIAS PARA  \nHABILIDADES ARCANAS\nCada habilidad sobrenatural debe escogerse con cuidado \ny pactando sus posibles efectos con el director de juego, \nque es quien tiene la última palabra sobre su conveniencia. \nLa habilidad deberá tener un carácter lo suficientemente \nespecífico para no ser un cajón de sastre en el que quepa \ncualquier efecto, así como tener su propia y particular idio-\nsincrasia, pero al mismo tiempo ha de ser suficientemente \nflexible como para que pueda utilizarse de diversas maneras \ndurante el juego.\nA continuación se detallan algunos ejemplos de habilida-\ndes arcanas, pero la magia de los Mitos debería ser ines-\nperada, mutable y personal, ya que se trata de la materia-\nlización de lo imposible enfocada por la lente de la mente \nsubjetiva del cultista. Se invita a los jugadores y al direc-\ntor de juego a no quedarse en las ideas propuestas, sino a \nusarlas como trampolín e inspiración para la creación de \nlas suyas propias, adaptadas al personaje y al tipo de par-\ntida que deseen jugar.\nBebedor de auras\nEl personaje puede tantear con la mente las auras vitales \nque rodean a otros seres vivos, especialmente seres inteli-\ngentes. El aura da información sobre el estado emocional, \nlas intenciones y los impulsos más primarios o no raciona-\nles del ser. Sin embargo, tantear el aura la drenará poco a \npoco, como si se saboreara mientras se bebe, lo que puede \ndebilitar, dejar inconsciente o incluso llegar a matar al ob-\njetivo. Este drenaje se traduce en un daño físico producido \nal blanco.\n189",
+      "characters_total": 3167
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:18+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 52,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "Cada personaje afectado por una explosión hace una prueba \nde Reflejos más su habilidad de \n a una dificultad media o \nsuperior, dependiendo de las opciones de cobertura de las \nque disponga. Si tiene éxito, el daño que recibe es el parcial, \npero si falla recibe el daño completo. Un éxito crítico evita \ntodo daño y una pifia produce daño completo multiplicado \npor 2. En la tabla siguiente se ofrecen algunos ejemplos de \ndaño por explosiones.\nTamaño de la explosión\t\nDaño parcial\t\nDaño total\nPetardo\t\nM\t\nC\nCóctel molotov\t\nC\t\nmC\nGranada de mano\t\nM\t\nCM\nBombona de butano\t\nM\t\nmCM\nCoche bomba\t\nmM\t\nmCM + 1d\nExplosión de una gasolinera\t\nmCM\t\nmCM + 3d\nEn el caso del fuego, el daño depende de lo expuesto que se \nencontrara el personaje a las llamas. No es lo mismo meter \nel brazo en un horno que estar en medio de una casa ardien-\ndo. Para esquematizar esto, hay tres niveles de exposición, tal \ncomo se indica en la tabla de la derecha.\nSi a consecuencia de la exposición, el personaje se ha pren-\ndido fuego, seguirá recibiendo daño hasta que este se apa-\ngue por completo. Para ello tendrá que realizar pruebas de \nReflejos más una habilidad apropiada según cómo pretenda \nsofocarlo, que usualmente será rodando por el suelo o tra-\ntando de quitarse la ropa ardiendo (\n). La dificultad de-\npenderá de las circunstancias, ya que es mucho más fácil de \nsolucionar que una pernera del pantalón se haya prendido \nfuego que si el personaje está empapado en gasolina, y cual-\nquiera de esos casos es más manejable que si el fuego es de \nnaturaleza sobrenatural.\nAl igual que en las explosiones, el fuego tiene dos niveles de \ndaño. El menor se aplica en caso de que se obtenga un éxito \nen la prueba para tratar de apagarlo, mientras que el mayor \nse aplica en caso de fracaso. Además, si se obtiene éxito, el \nnivel de daño de fuego que afecta al personaje se reducirá en \nuno, por ejemplo, pasando de una exposición mayor a una \nexposición media. En caso de crítico, el fuego que cubre al \npersonaje se extinguirá por completo, y en caso de pifia, el \nnivel de exposición aumentará en uno, representando que el \nfuego se extiende por las ropas y pelo del personaje. En esta \nsituación se pueden activar aspectos que tengan sentido, \ncomo «Hay un sistema antiincendios» o «Hay un extintor» \npara extinguir por completo el fuego.\nOtros personajes pueden intentar ayudar al que está ar-\ndiendo a extinguir el fuego. Para ello realizarán una tirada \ncada asalto a la misma dificultad que tenga el personaje \nque está quemándose. Se aplicarán los mismos criterios \nque cuando uno mismo intenta apagarse el fuego, con la \nexcepción de que el personaje que está en llamas no sufri-\nrá daños por culpa de la tirada de otro personaje que está \nintentando salvarlo.\nNivel de exposición al fuego\t\nDaño \t\nDaño\n\t\nmínimo\t\nmáximo\nMenor (menos del 50 % del cuerpo)\t\n1\t\nC\nMedia (entre el 50 y el 75 %)\t\nC\t\nmM\nMayor (más del 75 % del cuerpo)\t\nmM\t\nmCM\nPERSECUCIONES\nLas persecuciones son una situación clásica en las escenas de \nacción: un personaje corre por su vida tratando de que su \nperseguidor lo pierda de vista para quedar definitivamente \nfuera de su alcance. Más allá de cálculos sobre el movimien-\nto de cada personaje, los metros que los separan, etcétera, el \nsistema Hitos propone una mecánica abstracta para resolver \neste tipo de situaciones.\nLa persecución comienza en una de estas cuatro posibles \ndistancias:\nCorta: Los personajes pueden tocarse o están a punto de ha-\ncerlo.\nMedia: Los personajes están separados únicamente por una \ndecena de pasos.\nLarga: Los personajes están separados bastante distancia, \npero aún son capaces de verse.\nMuy larga: Los personajes han perdido contacto visual, pero \nla persecución todavía no ha terminado, ya que aún hay un \nrastro «caliente» que puede seguirse.\nDurante la persecución, ambos personajes hacen una prueba \nenfrentada de Reflejos más una habilidad adecuada (según \nel tipo de persecución) cada cierto tiempo. Si el perseguidor \nsaca el mayor resultado, la distancia se reduce un nivel (la \nmínima distancia siempre será corta). Si gana el perseguido, \nla distancia aumenta un nivel. Si la distancia es muy larga \ny gana el perseguido, entonces el perseguidor ha perdido el \nrastro y la persecución ha terminado. Un éxito crítico (o pi-\nfia) finaliza automáticamente la persecución, con un resulta-\ndo favorable para el que haya obtenido el crítico, o desfavora-\nble si el resultado era una pifia.\nEn distancia corta, el perseguidor puede tratar de detener al \nperseguido agarrándolo, haciéndolo caer, cortándole el paso, \nsacándolo de la carretera, etcétera. Esta acción requerirá una \nacción enfrentada entre ambos. Si gana el perseguidor, habrá \ndetenido a su presa, pero si gana el perseguido, debido a la \nventaja que sacará al perseguidor, la distancia pasa a ser me-\ndia. Las características y habilidades a empelar deben tener \nsentido en las circunstancias de la persecución. Por ejemplo, \nFortaleza más \n (perseguidor) contra Reflejos más \n (per-\nseguido) podría ser adecuado si el perseguidor está tratando \nde agarrar o derribar al perseguido. En cambio, si se trata \nde una persecución entre vehículos, habrían de usar Reflejos \nmás una habilidad de \n adecuada para conducir.\nEn el momento en que la distancia sea muy larga, o si se acti-\nva un aspecto de la situación que permita introducir un ele-\nmento adecuado, el perseguido puede tratar de esconderse \n50\n50",
+      "characters_total": 5425
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:22+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 54,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "habrá salido de la carretera o habrá chocado contra algo). \nAdicionalmente, el director de juego puede considerar que, \ndebido al accidente, el conductor y sus pasajeros sufren un \ndaño igual al valor M de la tirada.\nEjemplo: El todoterreno que persigue a Chad Landis va \na forzar la máquina intentando adelantar en zigzag a \nlos coches para ponerse a la altura del de Landis. Esto \nimplica una nueva prueba enfrentada. Los Reflejos 3 \nde Landis y el valor del dado C de la tirada que hace su \njugador (2, 7 y 8) hacen un resultado de 3 + 7 = 10. Los \nReflejos 3 y \n «Guardaespaldas» 3 del conductor del \ntodoterreno, junto con el valor del dado C de la tirada \nque hace el director de juego (3, 4 y 8) y el +3 por forzar \nla máquina, hacen un resultado de 3 + 3 + 4 + 3 = 13. Este \nresultado es mayor que el de Landis, pero como el con-\nductor ha forzado la máquina y el resultado es inferior \na 15, pierde el control del todoterreno, provoca un acci-\ndente y sufre 8 puntos de daño (el valor M de su prueba \nde conducción). Landis deja atrás el accidente y logra \nescapar por fin.\nA discreción del director de juego, esta regla también puede \naplicarse a las persecuciones a pie.\nSalud\nCada vez que un personaje es víctima de un ataque u otros \npeligros, sufre un daño que representa lo leve o grave que es \nla herida recibida. En términos de juego, el personaje dispone \nde dos atributos para representar su resistencia al daño: su \nAguante y su Resistencia.\nEl Aguante mide la dureza del personaje y su capacidad para \nsoportar heridas. Es igual a su Fortaleza más la mitad de su \nVoluntad, redondeando hacia abajo.\nLa Resistencia indica el estado de salud física actual del per-\nsonaje. Su valor indica el número inicial y máximo de puntos \nde Resistencia que tiene el personaje y que es igual al triple de \nsu Aguante. Si, debido a las heridas recibidas, un personaje \npierde todos sus puntos de Resistencia, caerá agonizante y se \nle considerará fuera de combate, a un paso de estar muerto.\nCada vez que un personaje es herido, se debe comparar el \nvalor de daño sufrido con su Aguante. Si es igual o superior, \nel personaje corre el riesgo de sufrir daño masivo, por lo que \ndebe hacer una prueba de Aguante a dificultad 12. Si falla, \npierde todos los puntos de Resistencia que le quedasen. Si el \npersonaje tiene éxito o si el daño sufrido era menor al Aguan-\nte, el personaje pierde tantos puntos de Resistencia como el \ndaño sufrido.\nPara representar el daño tacha con una barra diagonal (∕) \ntantos espacios en el medidor de puntos de Resistencia de \ntu hoja de personaje como puntos de daño haya sufrido tu \npersonaje. Recuerda que si el personaje ha sufrido daño \nmasivo debes tachar todos los puntos de Resistencia que le \nqueden.\nSi el personaje sufre más daño del que cabe en su medidor de \npuntos de Resistencia, los puntos que excedan consolidan el \ndaño existente (ver página 53): convierte en un aspa (×) una \nbarra existente del medidor por cada punto de daño extra \nque supere el total de puntos de Resistencia disponibles.\nESTADOS DE SALUD\nEn función del número de puntos de Resistencia que haya \nperdido un personaje, este se encontrará en un cierto esta-\ndo de salud. A peor estado de salud, mayores penalizaciones \ntendrá debido al dolor, la pérdida de sangre o de facultades \nfísicas.\nSano: El personaje ha perdido menos puntos de Resisten-\ncia que su puntuación de Aguante. En este caso solo tiene \ncontusiones leves o, en el peor de los casos, heridas poco \nprofundas.\nHerido: La pérdida de puntos de Resistencia del personaje \nes mayor o igual que su Aguante, pero menos que el doble. \nEl daño sufrido es doloroso e interfiere en el comporta-\nmiento del personaje, que quizás tenga algún hueso roto, \nhemorragias menores o una conmoción leve. Todas las \nacciones del personaje así como su Defensa tienen una \npenalización de –2.\nIncapacitado: El personaje ha perdido tantos puntos de Re-\nsistencia como el doble de su Aguante o más, pero aún le \nquedan puntos de Resistencia. El personaje sufre un dolor \nintenso e incapacitante que le impide actuar con normali-\ndad. Tal vez tenga graves fracturas, una hemorragia seria \no una conmoción severa. Todas sus acciones así como su \nDefensa tienen una penalización de –5.\nMoribundo: El personaje ha perdido todos sus puntos de Re-\nsistencia, se encuentra con un pie en la tumba. Puede tener \nun daño orgánico grave, una colección nutrida de fracturas \no hemorragias de diversa gravedad. El personaje cae y no \npuede actuar, aunque puede estar consciente si el director \nde juego lo considera oportuno. Cada turno que esté mo-\nribundo, incluyendo el mismo en el que quedó en ese es-\ntado, debe hacer una prueba de Aguante a dificultad 15. Si \nfalla, el personaje muere inmediatamente. Si el resultado es \nun crítico, el personaje se estabiliza y ya no necesita seguir \ntirando a no ser que sufra daño de nuevo. Un personaje \npuede estabilizarse también activando un aspecto adecua-\ndo (como «Duro de matar», por ejemplo).\nFinalmente, el personaje puede ser estabilizado por otro \npersonaje que lo atienda. Para ello, el personaje que lo \natiende debe tener éxito en una prueba de Intelecto más \nuna habilidad de atención médica (como \n «Médico») a \ndificultad 12. Una vez estabilizado, el personaje borra tan-\ntos puntos de daño como el resultado m de la tirada usada \npara estabilizarlo o el máximo número de puntos de daño \nque el personaje tenga sin consolidar (ver página 53), lo que \nsea menor, y se le considera incapacitado. Si todo el daño de \nun personaje en estado moribundo es daño consolidado, el \npersonaje solo puede recuperar un punto al estabilizarse y \nsufre una secuela permanente.\n52\n52",
+      "characters_total": 5681
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:26+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 59,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "Pánico: Este nivel se refiere a experiencias sobrenaturales \ninimaginables e inesperadas. Se trataría de una vivencia \nalejada de los estándares de la comprensión humana, \ncomo sufrir la experiencia de ser un cerebro en un tarro, \ncontemplar un paisaje de una dimensión con leyes físi-\ncas distintas a las nuestras o ser obligado a viajar men-\ntalmente al pasado. Además, también se usará este nivel \nal contemplar una criatura de los Mitos cuya naturaleza \nescapa a la imaginación o la intuición humanas, tal como \nun shoggoth o un horrendo cazador.\nHorror: El nivel máximo de terror, que solo puede provenir \nde la exposición a lo sobrenatural en su estado más puro, \ncomo una visión o experiencia que desafía todas las leyes \nde la naturaleza conocidas y cuya existencia supone una \namenaza para la propia realidad. A menudo, esta situa-\nción supone la ruptura definitiva de la mente humana. Un \nejemplo de ello sería la visión de un dios exterior en todo \nsu esplendor o la manifestación directa de un primigenio.\nSiempre que se sufra desequilibrio mental, se compara \nla cantidad de desequilibrio sufrido con la Entereza del \npersonaje. Si es igual o mayor, deberá superar una prueba \nde Entereza a dificultad 12 para encajar la experiencia. Si \nfalla, sufrirá un trauma y perderá de inmediato todos sus \npuntos restantes de Estabilidad Mental. Si tiene éxito en \nla prueba o la pérdida es menor que la Entereza del per-\nsonaje, solo se pierden los puntos de Estabilidad Mental \ncorrespondientes.\nPara representar el desequilibrio mental sufrido, tacha con \nuna barra diagonal (∕) tantos espacios en el medidor de pun-\ntos de Estabilidad Mental de la hoja del personaje como el \ndesequilibrio mental sufrido. Recuerda que si el persona-\nje ha sufrido un trauma debes tachar con barras todos los \npuntos de Estabilidad Mental que le queden en ese momen-\nto. Si el personaje sufre más desequilibro que los puntos de \nEstabilidad Mental que le quedan, el desequilibrio restante \nse emplea para consolidar el existente convirtiendo las ba-\nrras en aspas (×).\nEjemplo: Sasha ha recuperado la estatuilla del chacal \nrobada y se dirige a la mansión de Baudershire, donde \neste reposa después del desagradable incidente del robo. \nMientras viaja en tren hacia allí, Sasha decide echar un \nvistazo a la estatuilla y, tras darle vueltas, se da cuen-\nta de algo particularmente inquietante: aunque no la ha \nvisto moverse, el rostro del chacal parece estar en una \nposición diferente cada vez. El director de juego deter-\nmina que el nivel de miedo de la experiencia es estupor \ny pide al jugador de Sasha una prueba de Entereza a di-\nficultad 12 (no la pide a la dificultad 15 habitual porque \nle parece que no se trata de algo tan terrorífico). Sasha \ntiene Entereza 5, así que no debería ser muy difícil: los \ndados ruedan y sale 8, 8 y 6. Con un 13 la prueba está \nsuperada, pero aun así Sasha pierde un punto de Esta-\nbilidad Mental (la pérdida al tener éxito en la prueba) \nde estupor, que marca con una barra. Si Sasha hubiera \ntenido Degeneración 1 o mayor no hubiera perdido esta-\nbilidad por esta experiencia.\nALTERADO\nTRASTORNADO\nENLOQUECIDO\nESTABILIDAD MENTAL\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\nMientras contempla la estatuilla, una mujer extraña se \nsienta frente a Sasha en el tren. Va vestida de negro y lle-\nva un sombrero con velo que le tapa el rostro. Sasha no \ncree en las casualidades, así que guarda la estatuilla y \nmira fijamente a la mujer mientras desliza su mano bajo \nla chaqueta en busca de su cuchillo. Antes de que pueda \nhacer nada, la mujer se retira el velo y muestra el descar-\nnado rostro de un cadáver desollado, con uno de los ojos \ncolgando del nervio y repugnantes larvas saliendo por su \nnariz y boca. De nuevo el director de juego considera que \nla experiencia encaja en la definición de estupor, pero le \nparece más horrible de lo habitual, así que fija la dificul-\ntad en 16. El jugador lanza los dados y obtiene 6, 4 y 3: un \ntotal de 9 en la prueba es insuficiente para superarla y \nSasha pierde otros tres puntos de Estabilidad mental.\nALTERADO\nTRASTORNADO\nENLOQUECIDO\nESTABILIDAD MENTAL\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\nESTADOS MENTALES\nUn personaje con todos sus puntos de Estabilidad Mental \nestá perfectamente cuerdo. Sin embargo, conforme la locura \nse instala en la mente del personaje, este comenzará a perder \nel nexo con la realidad y a comportarse de manera errática e \ninsana. En términos de juego, hay cuatro estados mentales \nque definen la situación del personaje en función del número \nde puntos de Estabilidad Mental perdidos:\nCuerdo: El personaje ha perdido menos puntos de Estabi-\nlidad Mental que su puntuación en Entereza y su estado \nmental es saludable y perfectamente funcional.\nAlterado: El personaje ha perdido más puntos de Estabili-\ndad Mental que su Entereza, pero menos que el doble. Se \nencuentra nervioso y puede que aterrado, y sufre un –2 a \ntodas sus acciones y a su Defensa.\nTrastornado: El personaje ha perdido al menos tantos puntos \nde Estabilidad Mental como el doble de su Entereza, pero \naún le queda alguno. Su mente está muy afectada por las \nexperiencias vividas y puede jugarle malas pasadas. Tiene \nuna penalización de –5 a todas las acciones y a su Defensa.\nEnloquecido: Un personaje que ha perdido todos sus pun-\ntos de Estabilidad Mental está enloquecido y entra en \nuna crisis nerviosa. El personaje en esta situación queda \nfuera del control del jugador que lo interpreta, pasan-\ndo a estar catatónico a actuar de manera errática e in-\ncoherente. Cada turno que pase enloquecido, la mente \ndel personaje le envía ideas suicidas para terminar con \n57",
+      "characters_total": 5879
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:30+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 188,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "o pegar a un niño), pero no dañina para él, mortalmente \npeligrosa o aborrecible.\n\tImplantar una idea en una persona para realizar una acción \ninocua cuando se dé una determinada condición, por ejem-\nplo: romper un disco cuando lo vea en el futuro, ponerse \nuna camisa roja el próximo día lluvioso o ir al parque al \nrecibir una cierta llamada telefónica.\nUn uso mayor es la máxima transgresión de la realidad \nque puede conseguir un personaje con poderes sobrenatu-\nrales (sin considerar los poderes superiores, página 193). \nSe trata de una manipulación flagrante y a menudo terro-\nrífica de las leyes de la naturaleza. Este uso requiere una \nprueba de Voluntad más \n a nivel difícil y produce en \nquien la realiza una pérdida de Estabilidad Mental igual \nal valor del dado M. Si se activa un aspecto al utilizarlo, \nel desequilibrio mental sufrido será de tres puntos, con la \nreducción por la Degeneración del personaje aplicada del \nmodo normal. Activar un aspecto al realizar un uso mayor \nde una habilidad arcana siempre implica que el persona-\nje gane un punto de Degeneración en lugar de gastar un \npunto dramático (a no ser que el director de juego prefiera \nlo contrario). Presenciar los resultados de un uso mayor \nrequiere una prueba de Entereza de dificultad 15, con una \npérdida mC si se falla o m si se tiene éxito.\nEstos son algunos ejemplos de usos mayores:\n\tProvocar daño físico o desequilibrio mental igual al valor \nCM a una persona que esté a la vista, mCM en caso de que \nesté en contacto físico, M hasta a diez personas que estén a \nla vista, m a todas las personas que se desee y que puedan \nverse o m a una persona sin importar donde esté siempre \nque se cumpla una cierta condición (como tener algo suyo, \nhaberla tocado alguna vez, etcétera).\n\tEliminar una secuela permanente, comunicarte con perso-\nnas o criaturas que no están en nuestra dimensión o que se \nencuentran en un lugar lejano.\n\t Invocar, atar o expulsar una criatura que provoque pánico \n(ver «Criaturas de los Mitos» en la página 126), aunque cada \nuna de estas acciones requerirá su propia prueba y no todas \ntienen por qué realizarse con la misma habilidad arcana.\n\tViajar en el tiempo bajo fuertes restricciones, como que \nsolo sean unos pocos días hacia el pasado y no se pueda \ninteraccionar con él (solo observarlo) o que el viaje sea po-\nseyendo un cuerpo del futuro durante unas horas.\n\tVer eventos del pasado o del futuro de una persona u objeto \nbajo condiciones como estar en contacto físico con el obje-\ntivo, ver solo los eventos más recientes, vislumbrar solo un \nfuturo lejano, etcétera.\n\tRealizar proezas físicas imposibles como sobrevivir en el \nvacío, filtrarse por una rejilla o cambiar considerablemente \nde tamaño.\n\tEstablecer comunicación con un dios exterior o primigenio.\n\tDestruir un objeto enorme (como una casa) de cualquier \nmaterial o provocar un fenómeno atmosférico o geológico \nmuy violento: un huracán, un tornado, la erupción de un \nvolcán o un terremoto.\n\tAfectar a una persona o lugar pequeño con un aspecto tem-\nporal durante un tiempo largo, como uno o varios meses (una \ncampaña), si está a la vista o durante una escena si solo se tiene \nalgún tipo de vínculo con ellos (como un mechón de pelo o \nuna fotografía), afectar a un grupo de hasta media docena de \npersonas o un lugar grande (como un edificio de seis plan-\ntas) durante unos días si están a la vista o durante una hora \nsi solo se tiene algún tipo de vínculo con ellos o afectar a una \nmultitud o un lugar enorme (como un estadio o un bosque) \ndurante una escena siempre que el personaje pueda verlos.\n\tInducir a una persona a realizar inmediatamente una ac-\nción peligrosa o dañina para él (pero no mortal) o que le \nresulte aborrecible, como estrangular a un bebé, comer cu-\ncarachas vivas o dispararse en un pie.\n\tInculcar la idea de una acción arriesgada o contraria a los \nintereses o a la moral del personaje que deberá realizar en \ndeterminadas circunstancias, como masturbarse en público \nsi escucha una frase clave o tirar por la ventana todo su di-\nnero cuando reciba un email con el asunto «Oferta única».\nHa de tenerse en cuenta que la pérdida de puntos de Estabili-\ndad Mental debida a usar u observar una habilidad arcana no \nincluye aquellas pérdidas que puedan darse a consecuencia \nRESUMEN DE HABILIDADES ARCANAS\n\t\n\t\nPérdida de puntos\t\nExposición al terror por \nUso de habilidad arcana\t\nPrueba\t\nde Estabilidad Mental\t\ncontemplar el uso de \t \t\n\t\n\t\npara quien la utiliza\t\nla habilidad arcana\nUso menor\t\nVoluntad +  \n\t\nm\t\nDesasosiego (dif. 10, 0/1).\n\t\n(dif. fácil)\t\n(1 si se activa un aspecto)\t\nUn personaje con Degeneración 1 \n\t\n\t\n\t\nno necesita hacer esta prueba.\nUso intermedio\t\nVoluntad  +  \n\t\nC\t\nEstupor (dif. 12, 1/m).\n\t\n(dif. media)\t\n(2 si se activa un aspecto)\nUso mayor\t\nVoluntad  +  \n \t\nM  \t\nMiedo (dif. 15, m/M).\n\t\n(dif. difícil)\t\n(3 si se activa un aspecto)\n186\n186",
+      "characters_total": 4884
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:33+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 193,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "Interrogar a los muertos\nEl poseedor de esta habilidad arcana tiene el don (o la mal-\ndición) de poder escudriñar entre las últimas vivencias de un \nmuerto. El cadáver deberá permanecer fresco para poder sa-\ncar algo en claro, y esta tarea resultará más difícil cuanto más \ntiempo haya transcurrido desde el momento de la muerte. \nCuando se utiliza esta habilidad arcana se corre el riesgo de \nque la mente del muerto se apodere del cuerpo del vivo.\nIntuición mi-go\nTal vez como resultado de un experimento mi-go o de un de-\nsignio cósmico, el personaje tiene una intuición innata hacia \nlas criaturas conocidas como mi-go y su tecnología. Podrá co-\nmunicarse más fácilmente con tales seres o, al menos, enten-\nderlos. Comprenderá su tecnología a un nivel básico e incluso \npodría reproducir uno de sus artefactos a partir de un modelo \no reconstruirlo a partir de sus fragmentos.\nLeer las estrellas\nEllos llegaron de las estrellas y de ellas puede aprenderse \nsobre su origen e intenciones. Ellas reflejan ciclos cósmicos \nde inmenso poder y dictan designios que ellos deben acatar. \nLas estrellas advierten y enseñan, a quien pueda entender-\nlas, qué ha ocurrido y qué ocurrirá. Esta habilidad permite \naveriguar información sobre los Mitos a partir de la obser-\nvación del cielo nocturno, determinar las mejores fechas \npara todo tipo de circunstancias (no solo rituales mágicos) \ny advierte sobre los grandes acontecimientos futuros rela-\ncionados con los Mitos.\nLeer la telaraña del caos\nEl personaje que use este poder tiende a ver patrones en con-\nfiguraciones aparentemente caóticas o azarosas, lo que le per-\nmite obtener respuestas a algunas preguntas. A esto lo llaman \nmirar «la telaraña», ya que todo está conectado con todo, aun-\nque en realidad parezca caos y azar. Las respuestas raramente \nson precisas, puesto que no ven el objeto de la búsqueda en sí, \nsino sus conexiones en la telaraña. Por tanto, tienden a ser li-\ngeramente vagas e interpretables. Esta habilidad se manifiesta \nde diferente manera en diferentes personas, y cada uno tiene \nuna forma de enfocarla. En su vertiente más primitiva, puede \nusarse mirando los montones de hojas que arrastre el viento \no los posos del té, pero también es habitual revisar páginas y \nrecortes de libros y periódicos de manera compulsiva, mien-\ntras que otros usan la estática de una televisión antigua o una \nradio de onda corta, o hacen zapping a velocidades vertigino-\nsas. Es común que, cuando se ritualiza este poder, el cultista \ndibuje inmensas formas fractales.\nLlamada al infinito\nPermite atraer a un ser de más allá de nuestro tiempo y espa-\ncio. En la mayoría de casos el ser que escucha la llamada no \ndepende del personaje, aunque puede tratar de llamar a un \ntipo específico en la medida que conozca qué tipos de seres \npuede encontrar y cómo atraerlos. Por otro lado, llamarlo no \ngarantiza que sea amistoso o que vea al personaje como algo \nmás que un apetitoso bocado. Habrá que usar otra habilidad \npara lograr controlarlo o someterlo.\nMaldición de Ghatanothoa\nEn algunos textos del Necronomicón se dice que quien con-\ntemplaba a Ghatanothoa quedaba paralizado o convertido en \npiedra, aunque seguía vivo…, pues a Ghatanothoa le gusta \ndevorar víctimas vivas. También se menciona que a algunos \nde sus adoradores les fue concedido el poder de paralizar para \nque pudieran llevar más sacrificios a presencia de Ghatano-\nthoa. Esta habilidad arcana permite paralizar a alguien, lo que \nreduce temporalmente su característica de Reflejos. Según el \npoder de quien lo emplee podrán conseguirse efectos muy di-\nferentes, desde ralentizar a la víctima durante unos segundos \nhasta convertirlo en piedra. En cualquier caso, esta parálisis \nno mata a la persona.\nMarca de Innsmouth\nEl personaje lleva en su sangre la herencia del pueblo de Da-\ngon, lo que lo dota de manera innata de ciertas capacidades. \nGracias a su herencia, el personaje podrá comunicarse con \ncriaturas marinas, especialmente con las de los Mitos, y se \ndesenvolverá de una manera natural en el medio acuático, \naguantará la respiración más tiempo del normal y se moverá \ncon mayor rapidez. Incluso podrá desarrollar branquias y no \nverse afectado por la presión y la oscuridad de las profundida-\ndes abisales. En sus sueños recibirá noticias lejanas de R’lyeh, \nquién sabe si del mismísimo Cthulhu o de los propios profun-\ndos. A cierto nivel, su lazo con el pueblo de estas criaturas le \nservirá para invocarlos, incluyendo a sus mayores, como Pa-\ndre Dagon y Madre Hydra.\nMelodía infernal\nEsta habilidad permite producir una melodía de una natura-\nleza inquietante y terrible, ya sea mediante un canto blasfe-\nmo o un instrumento maldito. Su sonido induce en quienes \nla escuchan una suerte de éxtasis que anula su voluntad y les \nprovoca la sensación de estar en un sueño o pesadilla en el que \nno controlan sus actos, lo que los lleva a la locura.\nMirada de entropía\nCon esta habilidad arcana, todo aquello que se mire comen-\nzará a envejecer a una velocidad vertiginosa. La esperanza de \nvida de la víctima se reducirá según se vuelva más vieja.\nOjos de gato\nCon esta capacidad su poseedor tiene un vínculo especial \ncon los gatos y otros felinos. El cultista podrá comunicarse \ncon estos animales, que sentirán una verdadera empatía ante \nquien parece capaz de comprenderlos, pero esto no significa \nque vayan a obedecerlo a ciegas. También puede usarse para \natraer a estos animales y, a ciertos niveles, copiar sus aptitu-\ndes más señaladas: visión en la oscuridad, equilibrio, rapidez, \netcétera. Con un grado de poder suficiente el personaje po-\ndría incluso burlar a la muerte recurriendo a sus siete vidas \nde gato.\n191",
+      "characters_total": 5679
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:37+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "pantalla-tablas",
+      "source_title": "Pantalla del DJ — tablas cotejadas",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 6,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\pantalla-tablas.json",
+      "sha256": "4ae0c1944c4169d115f23a7ba359f62ec87a750df05ec6d449bd45b50dfb6540",
+      "manifest_sha256": "4ae0c1944c4169d115f23a7ba359f62ec87a750df05ec6d449bd45b50dfb6540",
+      "original_pdf": {
+        "path": "fuentes/PantallaCultosEbook.pdf",
+        "sha256": "859290531bc26502fb0d1db07ae60cdb4e603164ef5f33a10efa675afb609c31"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Pantalla del DJ — tablas cotejadas",
+          "pages": [
+            6,
+            8
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "## Leyenda de símbolos de habilidades\n\nOrden en la leyenda de la pantalla | Habilidad\n1 | Forma física\n2 | Combate\n3 | Interacción\n4 | Percepción\n5 | Subterfugio\n6 | Cultura\n7 | Profesión\n8 | Ocultismo\n9 | Habilidad arcana\n\n## Dificultades\n\nDificultad | Valor típico | Rango\nFácil | 10 | 8-12\nMedia | 15 | 13-17\nDifícil | 20 | 18-22\nMuy difícil | 25 | 23-27\nExtremadamente difícil | 30 | 28-32",
+      "characters_total": 393
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:52+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 187,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "diversas formas. El efecto depende de la naturaleza de la \nhabilidad arcana que esté usándose y puede aplicarse en \ndiferentes intensidades. En términos de juego, cuando un \npersonaje trate de hacer uso de una habilidad arcana, el \ndirector de juego deberá determinar si se trata de un uso \nmenor, un uso intermedio o un uso mayor. Sea cual sea el \nnivel de uso, la habilidad arcana no puede emplearse fuera \nde aquellas posibilidades para las que fue concebida.\nUn uso menor implica una manipulación pequeña de la \nrealidad que puede resultar relativamente imperceptible, \npor lo que sus efectos podrían considerase una coinciden-\ncia, confundirse con un truco o interpretarse como un com-\nportamiento excéntrico del cultista. Usar una habilidad a \neste grado requiere superar una prueba de Voluntad más \n \na dificultad fácil. Esta acción provoca una pérdida de pun-\ntos de Estabilidad Mental en quien la realiza igual al resul-\ntado del dado m. Si un personaje activa un aspecto cuando \nrealiza un uso menor de una habilidad arcana sufrirá solo \nun punto de desequilibro (que quedará reducido a cero si \nsu Degeneración es 1 o mayor). Además, los que presencien \neste uso deberán realizar una prueba de Entereza a dificul-\ntad 10, y perderán un punto de Estabilidad Mental si fallan \ny nada si tienen éxito. Los personajes con Degeneración 1 \no mayor no tienen que hacer esta prueba ya que no pueden \nsufrir desequilibrio de contemplar usos menores de habili-\ndades arcanas.\nEstos son algunos ejemplos de usos menores:\n\tProvocar tanto daño físico o desequilibrio mental como el \ndado m a una persona a la que pueda verse directamente o \ntanto como el dado M a una persona en contacto físico.\n\tComunicarse verbalmente con criaturas no humanas o te-\nlepáticamente con seres humanos si se tiene contacto visual \ndirecto con el objetivo.\n\tTardar la mitad de lo normal en hacer una tarea habitual \npara el personaje o en recorrer una cierta distancia.\n\tPercibir si un objeto o lugar es mágico o si se ha usado ma-\ngia en un lugar en los últimos años.\n\tRealizar proezas físicas que están por encima de las capaci-\ndades naturales del personaje (romper una pared de ladrillo \nde un puñetazo, saltar o correr como un campeón olímpico, \naguantar la respiración durante quince minutos).\n\tDestruir o inutilizar un objeto pequeño de un material duro \n(como el hierro), mediano si es de un material menos con-\nsistente (como la madera) o provocar un fenómeno atmos-\nférico menor (como lluvia).\n\tAfectar a una persona o lugar pequeño (como una habi-\ntación), que el personaje pueda ver directamente, con un \naspecto temporal durante una escena.\n\tInducir a un personaje a realizar inmediatamente una ac-\nción que no reporte peligro para él ni sea contraria a sus \nprincipios morales (romper una carta que tiene en las ma-\nnos, decir que sí a una invitación para una fiesta o comerse \nun trozo de tarta que se le está ofreciendo).\n\tConvocar o controlar a una criatura que esté relativamente \ncerca, que como máximo provoque estupor (ver «Criaturas \nde los Mitos», página 162). Este uso no permite «traer» a la \ncriatura a través del espacio y el tiempo, sino solo atraer a \nuna criatura que pueda llegar en un tiempo razonable des-\nplazándose por sus propios medios.\nUn uso intermedio implica una manipulación de la reali-\ndad de manera evidentemente sobrenatural. Usar una ha-\nbilidad a este nivel requiere una prueba de Voluntad más \n a dificultad media y produce en quien la realiza una \npérdida de puntos de Estabilidad Mental igual al dado C, \naunque si se activa un aspecto al utilizarla el desequilibro \nsufrido será de dos puntos (reducidos por la Degeneración \ndel personaje del modo habitual). Quienes presencien un \nuso de este nivel deberán realizar una prueba de Entereza \na dificultad 12, y perderán el dado m si la fallan y un punto \nsi tienen éxito.\nEstos son algunos ejemplos de usos intermedios:\n\tProvocar daño físico o desequilibrio mental mM a una per-\nsona que pueda verse, CM si está en contacto físico o C has-\nta a diez personas que pueda verse directamente.\n\tEliminar una secuela temporal.\n\tComunicarse mentalmente con criaturas no humanas, \nsiempre que estén a la vista.\n\tInvocar, atar o expulsar criaturas que provoquen miedo (ver \n«Criaturas de los Mitos» en la página 162), aunque cada una \nde estas acciones requerirá su propia prueba y no todas tie-\nnen por qué realizarse con la misma habilidad arcana.\n\tTeletransportarse bajo ciertas condiciones, como haber es-\ntado previamente en el lugar de destino, tener una imagen \ndel mismo o que se dé una alineación estelar adecuada.\n\tVer cosas invisibles o percibir la verdadera naturaleza de \nalgo oculto bajo un disfraz mágico (ver «Duelo de poderes», \nen la página 188).\n\tRealizar proezas físicas impropias de un humano pero po-\nsibles en la naturaleza, tales como saltar como un puma, \naguantar la respiración como un delfín, etcétera.\n\tDestruir o inutilizar un objeto mediano de un material \nduro (como el hierro), grande si es de uno menos consisten-\nte (como la madera) o provocar un fenómeno atmosférico \no geológico violento (como una tormenta eléctrica, vientos \nfuertes o un temblor de tierra).\n\tAfectar a una persona o lugar pequeño con un aspecto tem-\nporal durante varios días (una aventura completa) si está a \nla vista o durante una escena si solo se tiene algún tipo de \nvínculo indirecto con ellos (como un mechón de pelo o una \nfotografía), o afectar a un grupo de hasta media docena de \npersonas o un lugar grande (como un edificio de seis plan-\ntas) durante una escena si están a la vista.\n\tInducir a una persona a realizar inmediatamente una ac-\nción arriesgada o contraria a sus principios morales o in-\ntereses (como desnudarse en público, engañar a su pareja \n185",
+      "characters_total": 5750
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:55+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 194,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "Ojos del abismo\nCuando un personaje emplea este poder, cualquiera que mire \na sus ojos podrá ver reflejos, sombras o perfiles de más allá de \nlos abismos del tiempo y el espacio, de lugares y criaturas in-\nconcebibles. Esta visión puede resultar enloquecedora y des-\nquiciante. En términos de juego, esta habilidad arcana puede \nservir para intimidar, hipnotizar o aterrorizar.\nOfuscación de Yig\nYig concede a sus adoradores, ya sean humanos u hombres \nserpiente, la bendición de la mentira y el engaño. Con ella \npuede crearse la ilusión de poseer otro aspecto. De hecho, los \nhombres serpiente lo emplean para hacerse pasar por huma-\nnos. Más allá de cambios de aspecto tan radicales, tiene efec-\ntos mucho más sutiles aunque no menos útiles. Por ejemplo, \npermite modificar los rasgos y el tono de voz para facilitar la \nmentira, una voz firme, sin tono de duda, serena y franca…, \nen definitiva, la apariencia de ser de toda confianza.\nPasadizo de Yog-Sothoth\nEste poder permite que su poseedor se desplace entre lugares \nlejanos de este universo. Puede emplearse para viajar largas \ndistancias, solo o en compañía, pero a niveles más poderosos \npuede incluso servir para moverse distancias pequeñas en el \ntiempo además de en el espacio. Sin embargo, puede llegar a \nser extremadamente peligroso por dos razones. La primera es \nque hay criaturas que existen en los intersticios del espacio y \ntiempo dispuestas a cazar a quien viaje por ellos o a colarse \nen el universo material para alimentarse. La segunda es que el \nviajero podría perderse.\nSalvaguarda contra lo arcano\nBajo este nombre se engloba una serie de rituales de pro-\ntección que pueden ayudar al cultista a evitar que criatu-\nras o poderes sobrenaturales o relacionados con los Mitos \nlo dañen. Además, permiten crear lugares infranqueables \npara ciertas criaturas y revertir otros efectos arcanos no \npermanentes.\nSentir lo arcano\nEsta habilidad actúa como una especie de detector de lo sobre-\nnatural. La persona que la posee podrá tener presentimientos \nde que algo determinado tiene una esencia sobrenatural, ya \nsea mediante espasmos, tics, cambios en el ritmo de los latidos \ndel corazón, etcétera. Puede utilizarse un tipo de objeto como \nfoco de la habilidad, como una vara de zahorí o una baraja de \ncartas. En estos casos, aunque sea el personaje quien posee el \npoder, el aviso se manifestará a través del objeto, por ejemplo, \ncon movimientos de la vara en una determinada dirección o \nciertos resultados de las cartas.\nSigno de Koth\nEste signo, que se hace con la mano, impone la voluntad de \nquien lo ejecuta para cerrar una puerta o acceso, incluyendo \nportales mágicos, o para negar el acceso a algo o alguien, por \nlo que también sirve para expulsar criaturas de los Mitos.\nSigno de Voor\nEsta capacidad dota al personaje de una percepción sobrena-\ntural que le permite atisbar el entramado oculto del universo. \nPuede utilizarse para ver cosas invisibles o descubrir la verda-\ndera naturaleza de seres disfrazados mágicamente. También \nsirve para seguir rastros mágicos o tener impresiones sobre el \npasado o el futuro de objetos o personas.\nSigno rojo de Shude’Mell\nEsta habilidad da al personaje el poder de dañar a otros a dis-\ntancia, solo con desearlo, pero siempre que pueda verlos. El \npoder permite causar dolor hasta el punto de que se provo-\nquen heridas reales, por lo que solo afecta a seres vivos que \npuedan sentir dolor. Si por alguna razón este poder se des-\ncontrola (por ejemplo, por una pifia), el daño podría volverse \ncontra quien esté ejecutándolo.\nSoñador\nAlgunas personas tienen una conexión especial con las Tierras \ndel Sueño, ya sea por haber realizado un pacto con una cria-\ntura de ese mundo, tener un antepasado nativo, haber nacido \nallí o haber nacido bajo el influjo de una alineación estelar es-\npecial. En nuestro mundo, este poder sirve para intentar en-\ntrar mientras se duerme, de forma voluntaria, en las Tierras \ndel Sueño. Una vez allí, este poder permite realizar práctica-\nmente cualquier cosa imaginable. No solo puede usarse para \nviajar rápidamente y de forma segura de un lugar o tiempo \na otros, también puede emplearse para alterar las Tierras del \nSueño, creando o destruyendo lugares, objetos o criaturas, o \npara despertarse en el mundo real para escapar de las Tierras \ndel Sueño. Este poder también puede usarse como habilidad \nde combate, en vez de la normal, contra habitantes de las \nTierras del Sueño, ya sea allí o en el mundo real, con la ven-\ntaja de que su naturaleza es arcana en vez de física. Aquellos \nque alcanzan la maestría en este don pueden tratar de portar \nobjetos con ellos de un mundo a otro sin necesidad de recu-\nrrir a un portal.\nSusurros\nEl personaje puede introducir una idea en la mente de otra \npersona que esté viendo con solo pensarla. Si el hechizo fun-\nciona, el objetivo tomará la idea como suya y actuará en con-\nsecuencia. Este poder funciona mejor cuanto más sencilla es \nla idea o cuanto más verosímil resulta para la víctima, por lo \nque es muy difícil introducir «órdenes» que el sujeto no estaría \ndispuesto a hacer de por sí o hacerle creer cosas imposibles. Un \nejemplo de uso menor de este poder sería implantar la idea de \nque el sujeto tiene que ir a comprar al supermercado. Un uso \nintermedio podría ser implantar en una persona muy deprimi-\nda la idea de que el suicidio puede ser la solución a sus proble-\nmas. Un ejemplo de uso mayor sería que creyera que tiene el \ncuerpo lleno de insectos y que debe extraerlos con algo afilado.\nTentáculos de súcubo\nEste poder consiste en afectar a la percepción de los demás sin \ncambiar lo que están viendo. Más que una ilusión, es algún \n192\n192",
+      "characters_total": 5675
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:35:59+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 60,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "el sufrimiento que supone la ruptura con la realidad \nque ha sufrido, por lo que deberá superar una prueba \nde Entereza a dificultad 15 o la mente del personaje sim-\nplemente se desconectará para siempre o lo empujará a \nuna muerte inevitable, según la situación. Si el persona-\nje obtiene un éxito crítico en una de estas pruebas o se \nactiva un aspecto positivo adecuado, por ejemplo: «Ele-\nvado autocontrol», caerá inconsciente y pasará al estado \ntrastornado. Un personaje puede sacar a otro del estado \nenloquecido (es decir, estabilizarlo mentalmente) si su-\npera una prueba de Entereza a dificultad 15. Si se trata \nde alguien sentimentalmente cercano al personaje, podrá \ntratar de sacarlo de ese estado con una prueba de Vo-\nluntad más \n a dificultad 12. También puede intentarlo \notro personaje mediante una habilidad de \n adecuada, \ncomo «Psicoterapia» o «Psicólogo conductista». Si tiene \néxito, el personaje enloquecido recupera tantos puntos \nde Estabilidad Mental como el resultado del dado m (o el \nmáximo de puntos de desequilibrio que tenga sin conso-\nlidar, lo que sea menor) y pasará al estado trastornado. \nSi el personaje pierde la consciencia por cualquier razón \nmientras está enloquecido (por daño sufrido, drogas, \nvenenos, etcétera) dejará igualmente de estar enloque-\ncido y pasará a estar trastornado, siguiendo las reglas \nnormales de tensión y desequilibro consolidado que se \nexplican a continuación. Si un personaje llega al esta-\ndo enloquecido con todo el desequilibrio consolidado y \nlogra estabilizarse mentalmente recuperará únicamente \nun punto de estabilidad. Además, llegar al estado enlo-\nquecido por efecto de los horrores de los Mitos (por usar \nconjuros, exponerse a experiencias de otras dimensio-\nnes o ver a criaturas sobrenaturales, por ejemplo) tiene \ncomo consecuencia que el personaje aumentará en uno \nsu puntuación actual de Degeneración, representando \nque el contacto con lo sobrenatural le ha afectado hasta \nel punto de hacerle perder parte de su humanidad.\nESTRÉS Y DESEQUILIBRO  \nMENTAL CONSOLIDADO\nComo ocurre con el daño físico, gran parte del desequilibro \nmental sufrido se debe a la tensión del momento, al propio \nestrés de la situación, y se recupera rápidamente una vez des-\naparecido el estímulo del miedo y transcurrido un tiempo \nbreve de descanso. Traducido a reglas, la mitad de los puntos \nde Estabilidad Mental perdidos de forma reciente, es decir, \nmarcados con barras en la ficha del personaje, se conside-\nran estrés y se recuperan cuando la situación de peligro ha \npasado y el personaje puede racionalizar lo ocurrido y tran-\nquilizarse. Esto puede ser tras una escena de descanso, tras \nuna noche de sueño (o de borrachera), al caer inconsciente \ndebido a las heridas sufridas o tras obtener una victoria per-\nsonal, por ejemplo, derrotar a un horror innombrable. Borra \ndel medidor de Estabilidad Mental la mitad de los puntos \nperdidos que tengas marcados con barras diagonales (∕) (re-\ndondeando hacia abajo) y consolida el desequilibrio restante \nmarcándolos con aspas (×).\nEjemplo: Con su cuchillo en la mano, Sasha se abalanza \nsobre la extraña mujer, pero esta se deshace en niebla y \ndesaparece como si nunca hubiera estado allí, excepto \npor unas pocas larvas que han quedado en el asiento. El \ndirector de juego decide no pedir otra prueba de Ente-\nreza por la desaparición de la mujer misteriosa ya que \nconsidera que lo ocurrido está incluido en la experien-\ncia de horror de conocerla. En todo caso, lo sucedido \nno termina de tranquilizar al mercenario, que decide \nbajarse del tren aprovechando que se ha detenido en un \napeadero (el jugador de Sasha gasta un punto dramático \npara que esto forme parte de la trama). En el apeadero, \nel mercenario se sienta en un banco, saca su petaca y \nprocura olvidar lo sucedido. Un par de horas después \nllega otro tren y Sasha sube a bordo con los nervios más \ntemplados. Había perdido cuatro puntos de Estabilidad \nMental, así que recupera dos de ellos una vez superado \nel estrés de la situación, pero los otros dos se consolidan \nya que es una experiencia que Sasha no olvidará tan fá-\ncilmente.\nPSICOFÁRMACOS\nUn personaje puede tomar psicofármacos para reducir la \npenalización producida por su estado mental. Las drogas \nprescritas reducirán la penalización en dos puntos o en cin-\nco si son realmente potentes. En este último caso el perso-\nnaje gana el aspecto «Bajo los efectos de las drogas».\nLas drogas recreativas, incluyendo el alcohol, pueden tener \nefectos similares a la hora de ignorar la penalización por \ndesequilibrio mental. Según la droga y la dosis consumida \npueden eliminar dos puntos de penalización o más, pero \ncasi de forma invariable inducirán un aspecto al personaje \nmientras se encuentre bajo sus efectos. Este aspecto puede \nir desde «Somnoliento» en el caso de los depresores hasta \n«Agresivo» en el caso de estimulantes.\nACUMULANDO  \nPENALIZACIONES\nUn personaje que ha sufrido daño físico y desequilibrio \nmental puede acumular un buen número de penalizacio-\nnes. Efectivamente, las penalizaciones provenientes de am-\nbas fuentes se acumulan, lo que puede dejar al personaje \nvirtualmente inutilizado. En todo caso recuerda que las pe-\nnalizaciones se aplican a las acciones del personaje, lo cual \nnormalmente se refiere a sus pruebas de habilidad y a su \nDefensa, pero no al resto de pruebas, por ejemplo, las prue-\nbas de trauma o las de daño masivo. Anima a tus jugadores \na que busquen formas de librarse de sus penalizaciones re-\ncurriendo a calmantes o psicofármacos, o la historia se les \nhará bastante cuesta arriba.\n585858",
+      "characters_total": 5603
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:36:03+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 48,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "combate termina, lo que ocurre cuando un bando ha sido \ntotalmente derrotado (todos sus miembros se han rendi-\ndo, muerto, huido, etcétera).\nINICIATIVA\nEl orden en que actúan los personajes en un asalto depende \nde la Iniciativa. En cada asalto, comienza a actuar el perso-\nnaje con el resultado de Iniciativa más alto, y los demás lo \nsiguen en orden descendente. La prueba de Iniciativa solo \nse realiza una vez en todo el combate, justo antes del primer \nasalto en el que el personaje pueda actuar.\nPara realizar una prueba de Iniciativa para un personaje se realiza \nuna tirada de dados a la que se añade su puntuación de Iniciati-\nva (Reflejos más la mitad de Intelecto). También es posible que \notras circunstancias modifiquen el resultado de la prueba, como \nlas penalizaciones por heridas. El resultado obtenido es el valor \nde Iniciativa del personaje para el resto del combate. En caso de \nempate entre dos personajes, realiza una nueva prueba de Inicia-\ntiva entre los que han empatado para resolver el orden entre ellos.\nDurante el combate, un personaje con una Iniciativa más alta \npuede retrasarse para actuar con un valor de Iniciativa más \nbajo. Si lo hace, este será su nuevo valor de Iniciativa para el \nresto del combate.\nATAQUE\nSiempre que un personaje trata de impactar a otro mediante \nuna agresión directa, sea con armas cuerpo a cuerpo, desar-\nmado o con armas a distancia, se lleva a cabo una acción de \nataque. Se realiza como una acción normal, usando Reflejos \nmás la habilidad de \n, pero con la importante diferencia de \nque la dificultad no la fija el director de juego, sino que de-\npende del objetivo al que se quiera atacar. La dificultad será \nel valor de Defensa del personaje objetivo, que es 5 más sus \nReflejos más la habilidad que use para defenderse, usualmen-\nte la habilidad de \n u otra que parezca apropiada.\nLas reglas suponen que el blanco del ataque está defendiéndose \nactivamente, por eso la dificultad del ataque es su Defensa. La \ndificultad para atacar a una persona que, por cualquier razón, \nestá indefensa es 5. Por otro lado, un personaje desprevenido \npero que puede tratar de defenderse tendrá un –3 a su Defensa. \nSi un personaje opta por dedicar el asalto solo a defenderse, es \ndecir, que no realiza ninguna otra acción durante su turno, reci-\nbe un +3 a su Defensa.\nEjemplo: Mike el Oso, un violento motero, ha descubierto \nque un hombre está intentando robarle. Eso no es algo que \nvaya a tolerar, así que quiere dispararle con su pistola. Co-\nmienza un combate. El resultado de la prueba de Iniciativa \ndel Oso resulta ser mayor que el del ladrón, por lo que actúa \nprimero. Para realizar el ataque utilizará sus Reflejos 5 y \nsu habilidad \n «Pistolero impaciente» 5. El jugador que lo \ninterpreta tira los dados y obtiene 7, 6 y 3, con lo que el total \nes 5 + 5 + 6 = 16. El ladrón no va a dedicar su asalto a defen-\nderse porque quiere salir corriendo, así que su Defensa, 12, \nno se ve aumentada ni disminuida. Como el resultado de la \nprueba de ataque supera la dificultad (12), el Oso ha dado \nen el blanco.\nCRÍTICOS Y PIFIAS EN COMBATE\nUn resultado crítico en una tirada de ataque siempre es un éxito, \nsin importar la Defensa del objetivo, y el aspecto temporal que \nprovoca al personaje objetivo será una secuela temporal (ver pá-\ngina 54), cuya duración será la que corresponde al tipo de crítico \nque la ha provocado (ver página 39). Además, si el crítico es un \ndoble 10, el objetivo recibe el doble de daño de lo normal. Si el \ncrítico es un triple 10, triplica el daño producido por el ataque.\nUn resultado de pifia en una tirada de ataque siempre es un \nfallo de resultados catastróficos e implica, además, la ganancia \nde un aspecto temporal negativo cuya duración será la que co-\nrresponde al tipo de pifia que lo ha provocado (ver página 39). \nPara decidir un efecto de la pifia que tenga sentido y que mueva \nla historia hacia donde le conviene, el director de juego debería \nEjemplos de resultados de pifias y posibles aspectos temporales\nEl arma de fuego que está usando se encasquilla.\t\n«Munición defectuosa», «Arma averiada».\nEl cuchillo se le cae de las manos.\t\n«Manos sudorosas por los nervios», «Pulso tembloroso», \t  \n«Quiere recuperar su cuchillo».\nSe resbala y cae al suelo.\t\n«Aturdido por el golpe», «Dolor incómodo»,  \n«Pierde confianza en sí mismo».\nGolpea a un compañero por error.\t\n«Preocupado por su compañero», «Le ha gustado hacer daño a su \ncompañero», «Extremadamente nervioso».\nSu disparo da a un barril de gasolina cercano.\t\n«Sordera por la explosión», «Enloquecido por la destrucción», «Do-\nlorosas heridas superficiales».\n4646",
+      "characters_total": 4631
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  },
+  {
+    "status": "evidence_retrieved",
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "engine": {
+      "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+      "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+      "captured_at": "2026-12-05T19:36:07+00:00"
+    },
+    "engine_status": "ok",
+    "evidence": {
+      "status": "ok",
+      "game_id": "cultos-innombrables",
+      "source_id": "manual-es",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "authority": "oficial",
+      "language": "es",
+      "version": null,
+      "locator": {
+        "page_pdf": 41,
+        "offset": 0,
+        "next_offset": null
+      },
+      "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "original_pdf": {
+        "path": "fuentes/CultosInnombrablesEbook.pdf",
+        "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+      },
+      "citation_verified": true,
+      "applicability": [
+        {
+          "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+          "pages": [
+            1,
+            292
+          ],
+          "modes": [
+            "rol"
+          ],
+          "expansions": []
+        }
+      ],
+      "requested_context": {
+        "edition": "unknown",
+        "mode": "rol",
+        "expansions": []
+      },
+      "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+      "text": "de juego considera que una acción es imposible, no se hará nin-\nguna prueba, pues no puede llevarse a cabo.\nUna prueba puede llevar más o menos tiempo dentro del juego \ndependiendo del tipo de acción que se realice. Algunas acciones \nse realizarán en muy poco tiempo, como disparar, mientras que \notras requerirán más tiempo antes de terminarlas, como buscar \nen una biblioteca para encontrar un documento en concreto. Es \ntarea del director de juego determinar el tiempo requerido para \ncada prueba.\nCrítico y pifia\nSi en una tirada de dados se obtiene un doble o un triple 10, el \nresultado es un éxito crítico. En este caso, la tirada se considera \nun éxito automáticamente, independientemente de la dificul-\ntad de la tirada, y el desenlace de la acción será especialmente \nbeneficioso para el personaje. Además, un éxito crítico puede \nproporcionar un aspecto temporal beneficioso, a discreción del \ndirector de juego, cuya duración dependerá del tipo de crítico \nque lo ha generado, de doble 10 o de triple 10 (ver página 44).\nPor otro lado, si durante una tirada se obtiene un doble o triple \n1, el resultado es una pifia. En este caso, la tirada se considera un \nfracaso automáticamente, incluso si se ha superado la dificultad. \nAdemás, una pifia conllevará un desenlace especialmente catas-\ntrófico en la prueba. Eso puede incluir, a discreción del director \nde juego, que el personaje afectado reciba un aspecto temporal \npernicioso o una secuela. La duración del aspecto temporal de-\npenderá del tipo de pifia que lo ha generado, de doble 1 o de \ntriple 1 (ver página 44).\nPruebas enfrentadas \nEn algunas ocasiones los personajes realizarán acciones opues-\ntas a otros personajes. En ese caso, en lugar de comparar el re-\nsultado final con una dificultad, se compara con el resultado de \nla prueba del otro personaje. Aquel que consigue el resultado \nmás alto gana.\nUn ejemplo de prueba enfrentada es un intento de engañar a \nalguien: mientras que tú harías una tirada de Intelecto más \n \n«Mentir» (o cualquier otra habilidad adecuada) el director de \njuego tiraría Intelecto más \n «Discernir engaño» (u otra habi-\nlidad equivalente). Si logras superar el resultado de tu oponente, \nentonces has tenido éxito.\nSi el resultado de una prueba enfrentada es un empate y el resul-\ntado de la acción permite que se produzca un empate (por ejem-\nplo, acabar en tablas en el ajedrez) entonces eso es precisamente \nlo que ocurre. En cambio, si la lógica de la acción no permite que \nexista un empate, vuelve a repetir las pruebas y utiliza el nuevo \nresultado para decidir quién gana.\nPruebas de acción \nprolongada\nHay acciones que requieren un tiempo variable e indetermina-\ndo para llevarse a cabo, como reparar una máquina, echar una \npared abajo o encontrar un documento en un archivo, y que \ndebido a su naturaleza parecen requerir más de una prueba. \nEn estos casos, el director de juego decidirá la dificultad de la \nmanera habitual, pero también el número de pruebas exitosas \nnecesarias para completar la acción y cada cuánto tiempo de \ntrabajo (turno, hora, meses, etcétera) es posible realizar una \nnueva prueba.\nNo se trata de usar las pruebas de acción prolongada para accio-\nnes que lleven mucho tiempo, sino para aquellas en las que es \nrelevante cuánto tiempo se tarde, bien por el tiempo disponible, \nbien por las circunstancias. De esta forma, el tiempo necesario \ntotal será una incógnita y el desarrollo de la acción transcurri-\nrá en paralelo al resto de la historia. Se puede así mantener la \ntensión de una situación durante un cierto tiempo, o mostrar el \nesfuerzo que requiere ir avanzando, poco a poco, en algo largo \ny complejo.\nEjemplo: El doctor Spect está tratando de traducir un grue-\nso volumen escrito en arameo. Para ello, el director de juego \ndecide que debe usar su habilidad \n «Lenguas muertas» y \nsu Intelecto. Asimismo, determina que hacen falta quince \nresultados exitosos a dificultad 20 para que el libro entero \nesté traducido, y que el doctor puede hacer una prueba cada \nocho horas de duro trabajo.\nEsto significa que, mientras la historia transcurre y ocu-\nrren otras cosas, poco a poco avanzará la traducción. Inclu-\nso puede que, según vaya traduciéndose, cada nuevo frag-\nmento dé pistas sobre lo que necesitan saber los jugadores. \nEsta solución es siempre más interesante, y bastante más \nlógica, que plantear que después de tres meses de estudio se \nhace una prueba única que determina si el doctor ha podido \ntraducir el libro o no.\nDificultad\t\nValor\t\nRango de\t\nDescripción\n\t\ntípico\t\nvalores\nFácil\t\n10\t\n8-12\t\nUna actividad sencilla para cualquiera.\nMedia\t\n15\t\n13-17\t\nUn reto para alguien normal, pero algo sencillo para una persona entrenada.\nDifícil\t\n20\t\n18-22\t\nHay que ser una eminencia en su campo o muy afortunado para conseguir algo así.\nMuy difícil\t\n25\t\n23-27\t\nCasi la máxima dificultad. Imposible para la mayoría, improbable para los mejores.\nExtremadamente difícil\t\n30\t\n28-32\t\nUna proeza que roza lo sobrehumano.\n39",
+      "characters_total": 4980
+    },
+    "interpretation": "pending_game_master_review",
+    "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+  }
+]

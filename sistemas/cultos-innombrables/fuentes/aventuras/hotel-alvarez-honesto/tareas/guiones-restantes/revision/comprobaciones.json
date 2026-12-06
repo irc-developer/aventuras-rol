@@ -1,0 +1,10 @@
+{
+  "scene_pairs": 11,
+  "local_links": 129,
+  "broken_links": [],
+  "original_source_hashes_verified": true,
+  "v1_snapshot_unchanged": true,
+  "rules_receipts": 20,
+  "review": "interna, no auditoría independiente",
+  "remaining_limitations": "Ver auditoria.md y tiradas.md; no certifica balance ni todos los casos mecánicos."
+}

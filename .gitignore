@@ -1,0 +1,16 @@
+.cache/
+tmp/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.building
+*.pdf
+.local/
+.venv/
+build/
+dist/
+*.egg-info/
+sistemas/**/fuentes/**/originales/
+sistemas/**/fuentes/**/extracciones/
+sistemas/**/recursos/archivos/
+exportaciones/

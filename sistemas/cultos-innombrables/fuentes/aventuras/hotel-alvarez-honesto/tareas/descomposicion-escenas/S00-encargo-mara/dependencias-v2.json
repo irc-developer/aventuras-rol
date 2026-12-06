@@ -1,0 +1,96 @@
+{
+  "id": "hotel-s00-dependencies-v2",
+  "scene_id": "S00",
+  "date": "2026-12-05",
+  "status": "draft",
+  "dependencies": [
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/originales/c55841dd79d269df-hotel.pdf",
+      "sha256": "c55841dd79d269df3cf8f94f9fdf03b59249f82c3ccea2e247526eff17fc099e"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/extracciones/c55841dd79d269df.json",
+      "sha256": "7004d3fea2c104d7bf5d0adee07c5ad18a0a921d23c69e5a5de949f7e8cfd2c5"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/aventura.md",
+      "sha256": "0c996a60ed75e429cfbd6171d6ab7d46e1403c4a5ba7b793bf0eb1cca1fa7758"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/propuesta-estructura.md",
+      "sha256": "1dee01ce6cd8236a81716a9beea76468a9df1e3d052fe2c54672631147b2f3e9"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/fichas-base-escenas.md",
+      "sha256": "c6deb1a7f2e872356fed7b8a78542e9369dbf01baa2d8061bf6a27200c7d6896"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara-exploracion.md",
+      "sha256": "d33e432a07c2a85c7cdb908c9da536b079521f2bd6f9e4400207a9a85dcf9b51"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/integracion-encargo-sillon/integracion-narrativa.md",
+      "sha256": "2d108288af41cf783d2782c3b847a649cf8c71aeacfce8e96f908c79c4b5fdee"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/recuperacion-culto-empresa-influencers/archivo/rol-markdown/modules/coro-ultima-escena/npcs/mara-vesper.md",
+      "sha256": "5c487707fd1eead906fa48f8422f8ff647d3e9fc25245a6ec5712d1c5b2db384"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/recuperacion-culto-empresa-influencers/archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+      "sha256": "9830573d311ea23448f2e72dd6ad783d9e33fe02c64d830f664e7b0fb56212e0"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/universos/principal/campanas/principal/proposals/canon-coro-ultima-escena-2026.json",
+      "sha256": "db5a35587451aab3b070e096aa6b540a870410c2f524a0635611ee3e30170a57"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/desarrollo-escenario/recursos.md",
+      "sha256": "bab314f8f2c6fac1e275e4683e31eebcd0537d14b6161342bdb17bb4aae83f19"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/desarrollo-escenario/decisiones.md",
+      "sha256": "0c33da79c1fde2c1967c5a65f313b129ce76a383fd640ec7dcfbe631f3d9f6e3"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/desarrollo-escenario/distribucion-base.md",
+      "sha256": "d645ebd8b67e3c324320b1227eb3f608e60f0a591ba1ead14ec8e389ef0f6f68"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/investigacion.json",
+      "sha256": "2ddf8819bd00412edcc9bf003eb4f63f1b41aedd2240e27e7a0cd5df025b47d1"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/reglas.md",
+      "sha256": "93bc82f7b5ffd057c018ac20261c4085ae2c73df9d54ccc70bbe0aaa6a60d302"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/sistema.md",
+      "sha256": "ff3d26010691027ffa532b2cc518cb64237d2dfb546611933bad6be39f98342a"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/universos/principal/campanas/principal/campana.md",
+      "sha256": "e901a53e0af0251500bd223fabb8a7f1bba4fe1c871ddfe6a34f0c0e1a2cc906"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/sesiones/01/preparacion.md",
+      "sha256": "cbbb96f093d502f3d920c767d38311a6576ab640664565acd82c2419697e13a1"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v1.md",
+      "sha256": "8241206e3aab94557a64c957babbe3e7f9802c7ae645232edf4fb046ea6e8ba5"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/hoja-direccion-v1.md",
+      "sha256": "a064af7466b1d770d50c67e1c6760b2354f2657b7b342a533c46e4b19d870f31"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/decisiones-y-fuentes.md",
+      "sha256": "36d5bf1377905b5eec09bbdc682c89150de045f97fc8fb09bf862afa7ab4543d"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/entrega-v1.json",
+      "sha256": "b48fbd2510c06794e78515db8f10b0b899475b4816e94793e4cf1489a56fcb1d"
+    }
+  ]
+}

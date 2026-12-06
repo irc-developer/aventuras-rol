@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "system": {
+    "id": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "expansions": []
+  },
+  "status": "official_acroform_implemented_and_visually_reviewed",
+  "source": {
+    "title": "Hoja de personaje de Cultos Innombrables",
+    "publisher": "Nosolorol Ediciones",
+    "official_page": "https://www.nosolorol.com/cultos-innombrables/cultos-innombrables-papel",
+    "resource_page": "https://www.nosolorol.com/recursos?dl=240#page=1",
+    "kind": "publisher_downloadable_character_sheet",
+    "publisher_label": "Hoja de personaje editable",
+    "manual_source_id": "manual-es",
+    "manual_authority": "oficial",
+    "manual_page_pdf": 284,
+    "manual_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "engine_manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "pdf_sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26",
+    "edition": "unknown",
+    "license": "Recurso gratuito editorial sin licencia de reutilización explícita; copia local de la fuente y salidas cumplimentadas, sin publicación."
+  },
+  "fields": [
+    {
+      "official_name": "NOMBRE",
+      "meaning": "Nombre visible del personaje",
+      "data_path": "narrative.name",
+      "type": "string",
+      "required": "No consta como requisito mecánico; recomendado para ficha final",
+      "origin": "proporcionado o aprobado por jugador",
+      "calculated": false,
+      "changes_in_play": "posible",
+      "autofill": true,
+      "reference": [
+        "publisher-sheet"
+      ]
+    },
+    {
+      "official_name": "CONCEPTO",
+      "meaning": "Resumen breve que identifica al personaje",
+      "data_path": "concept.summary",
+      "type": "string",
+      "required": true,
+      "origin": "interpretación revisable del concepto original",
+      "calculated": false,
+      "changes_in_play": "ocasional",
+      "autofill": true,
+      "reference": [
+        "manual-concept"
+      ]
+    },
+    {
+      "official_name": "CULTO",
+      "meaning": "Nombre público del culto del personaje",
+      "data_path": "cult.player_name | cult.name",
+      "type": "string",
+      "required": "depende del marco de campaña",
+      "origin": "decisión colectiva de campaña",
+      "calculated": false,
+      "changes_in_play": "posible",
+      "autofill": true,
+      "reference": [
+        "manual-cult_creation"
+      ]
+    },
+    {
+      "official_name": "CITA",
+      "meaning": "Frase que caracteriza el modo de pensar y actuar",
+      "data_path": "mechanics.quote",
+      "type": "string",
+      "required": true,
+      "origin": "elección de creación",
+      "calculated": false,
+      "changes_in_play": "posible",
+      "autofill": true,
+      "reference": [
+        "manual-quote_drama"
+      ]
+    },
+    {
+      "official_name": "COMPLICACIÓN",
+      "meaning": "Situación recurrente que puede causar problemas",
+      "data_path": "mechanics.complication",
+      "type": "string",
+      "required": true,
+      "origin": "elección de creación con revisión del DJ",
+      "calculated": false,
+      "changes_in_play": "posible",
+      "autofill": true,
+      "reference": [
+        "manual-derived"
+      ]
+    },
+    {
+      "official_name": "FOR",
+      "meaning": "Fortaleza",
+      "data_path": "mechanics.characteristics.fortaleza",
+      "type": "integer 1–10",
+      "required": true,
+      "origin": "asignación de 20 puntos entre cuatro características",
+      "calculated": false,
+      "changes_in_play": "puede cambiar por evolución o circunstancias; no se presupone",
+      "autofill": true,
+      "reference": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "official_name": "REF",
+      "meaning": "Reflejos",
+      "data_path": "mechanics.characteristics.reflejos",
+      "type": "integer 1–10",
+      "required": true,
+      "origin": "asignación de 20 puntos entre cuatro características",
+      "calculated": false,
+      "changes_in_play": "puede cambiar por evolución o circunstancias; no se presupone",
+      "autofill": true,
+      "reference": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "official_name": "VOL",
+      "meaning": "Voluntad",
+      "data_path": "mechanics.characteristics.voluntad",
+      "type": "integer 1–10",
+      "required": true,
+      "origin": "asignación de 20 puntos entre cuatro características",
+      "calculated": false,
+      "changes_in_play": "puede cambiar por evolución o circunstancias; no se presupone",
+      "autofill": true,
+      "reference": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "official_name": "INT",
+      "meaning": "Intelecto",
+      "data_path": "mechanics.characteristics.intelecto",
+      "type": "integer 1–10",
+      "required": true,
+      "origin": "asignación de 20 puntos entre cuatro características",
+      "calculated": false,
+      "changes_in_play": "puede cambiar por evolución o circunstancias; no se presupone",
+      "autofill": true,
+      "reference": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "official_name": "Rasgo de característica",
+      "meaning": "Descripción/aspecto asociado a cada característica",
+      "data_path": "mechanics.characteristic_aspects.<characteristic>",
+      "type": "string",
+      "required": "revisar con DJ",
+      "origin": "elección narrativa",
+      "calculated": false,
+      "changes_in_play": "posible",
+      "autofill": true,
+      "reference": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "official_name": "DRAMA",
+      "meaning": "Puntuación que determina los puntos dramáticos iniciales de sesión",
+      "data_path": "mechanics.drama",
+      "type": "integer 1–10",
+      "allowed_values": "5 inicial salvo intercambio aprobado por DJ",
+      "required": true,
+      "origin": "5 o modificación aprobada",
+      "calculated": false,
+      "changes_in_play": "no se trata como contador durante la sesión",
+      "autofill": true,
+      "reference": [
+        "manual-quote_drama"
+      ]
+    },
+    {
+      "official_name": "PUNTOS DRAMÁTICOS",
+      "meaning": "Contador mutable de puntos durante el juego",
+      "data_path": null,
+      "type": "10 espacios de seguimiento",
+      "required": "no en generación; completar al inicio/avance de sesión",
+      "origin": "estado de juego no guardado en el modelo",
+      "calculated": false,
+      "changes_in_play": "sí",
+      "autofill": false,
+      "reference": [
+        "manual-quote_drama"
+      ]
+    },
+    {
+      "official_name": "HABILIDADES",
+      "meaning": "Nombre/aspecto de habilidad y puntuación",
+      "data_path": "mechanics.skills[category != arcana]",
+      "type": "lista; puntuación 1–10",
+      "allowed_values": "40 puntos; normalmente 7–12 habilidades, máximo recomendado 14; la ficha original ofrece nueve renglones",
+      "required": true,
+      "origin": "elección de creación; categorías básicas con nombres personalizados",
+      "calculated": false,
+      "changes_in_play": "pueden cambiar por evolución",
+      "autofill": true,
+      "reference": [
+        "manual-skills",
+        "manual-skill-categories"
+      ]
+    },
+    {
+      "official_name": "HABILIDADES ARCANAS",
+      "meaning": "Habilidades sobrenaturales con puntuación",
+      "data_path": "mechanics.skills[category = arcana]",
+      "type": "lista; puntuación 1–10",
+      "allowed_values": "coste dentro del presupuesto de habilidades; efectos y requisitos necesitan revisión del DJ; la ficha original ofrece tres renglones",
+      "required": false,
+      "origin": "elección de creación aprobada",
+      "calculated": false,
+      "changes_in_play": "posible",
+      "autofill": true,
+      "reference": [
+        "manual-skill-arcane",
+        "manual-magic"
+      ]
+    },
+    {
+      "official_name": "HITOS",
+      "meaning": "Frases biográficas que reflejan momentos clave",
+      "data_path": "mechanics.milestones",
+      "type": "lista de frases",
+      "allowed_values": "cuatro visibles en creación; hitos ocultos opcionales con permiso del DJ no se exportan",
+      "required": true,
+      "origin": "elección de creación",
+      "calculated": false,
+      "changes_in_play": "pueden revelarse/actualizarse",
+      "autofill": true,
+      "reference": [
+        "manual-milestones"
+      ]
+    },
+    {
+      "official_name": "INICIATIVA",
+      "meaning": "Reflejos más la mitad de Intelecto",
+      "data_path": "mechanics.derived.iniciativa",
+      "type": "integer derivado",
+      "required": "si fue calculado",
+      "origin": "cálculo validado almacenado",
+      "calculated": true,
+      "changes_in_play": "si cambian características",
+      "autofill": true,
+      "reference": [
+        "manual-derived"
+      ]
+    },
+    {
+      "official_name": "DEFENSA",
+      "meaning": "Defensa calculada; la casilla DES. depende del tratamiento del ataque a distancia",
+      "data_path": "mechanics.derived.defensa",
+      "type": "integer derivado; DES. separado no está modelado",
+      "required": "rellenar solo el valor verificado",
+      "origin": "cálculo validado almacenado",
+      "calculated": true,
+      "changes_in_play": "si cambian características/habilidades",
+      "autofill": "solo valor sin ambigüedad; DES. se deja en blanco",
+      "reference": [
+        "manual-derived",
+        "manual-character-sheet"
+      ]
+    },
+    {
+      "official_name": "DAÑO C/C y DAÑO DIS.",
+      "meaning": "Bonificación de daño cuerpo a cuerpo y a distancia",
+      "data_path": "mechanics.derived.bonificacion_dano_cuerpo_a_cuerpo | bonificacion_dano_distancia",
+      "type": "integer derivado",
+      "required": "rellenar si fue validado",
+      "origin": "cálculo validado almacenado",
+      "calculated": true,
+      "changes_in_play": "si cambian Fortaleza o habilidad de Combate",
+      "autofill": true,
+      "reference": [
+        "manual-derived"
+      ]
+    },
+    {
+      "official_name": "ARMA O ATAQUE / DAÑO",
+      "meaning": "Ataques y daño concreto del arma",
+      "data_path": "narrative.player_equipment (sin daño estructurado)",
+      "type": "texto y valor",
+      "required": false,
+      "origin": "equipo narrativo; falta modelar perfiles de arma",
+      "calculated": false,
+      "changes_in_play": "sí",
+      "autofill": false,
+      "reference": [
+        "manual-equipment"
+      ]
+    },
+    {
+      "official_name": "AGUANTE",
+      "meaning": "Fortaleza + mitad de Voluntad",
+      "data_path": "mechanics.derived.aguante",
+      "type": "integer derivado",
+      "required": "si fue calculado",
+      "origin": "cálculo validado almacenado",
+      "calculated": true,
+      "changes_in_play": "si cambian características",
+      "autofill": true,
+      "reference": [
+        "manual-derived",
+        "manual-health"
+      ]
+    },
+    {
+      "official_name": "RESISTENCIA",
+      "meaning": "Escalas de daño para Herido, Incapacitado y Moribundo",
+      "data_path": "mechanics.derived.resistencia (máximo); estado actual no se registra",
+      "type": "tres escalas 1–15",
+      "required": "solo valor derivado confirmado",
+      "origin": "derivación; las marcas de daño se dejan vacías",
+      "calculated": true,
+      "changes_in_play": "sí, seguimiento de daño",
+      "autofill": "imprimir escala sin marcas para juego",
+      "reference": [
+        "manual-health"
+      ]
+    },
+    {
+      "official_name": "SECUELAS",
+      "meaning": "Anotaciones de heridas",
+      "data_path": null,
+      "type": "texto libre",
+      "required": false,
+      "origin": "estado de juego no guardado",
+      "calculated": false,
+      "changes_in_play": "sí",
+      "autofill": false,
+      "reference": [
+        "manual-health"
+      ]
+    },
+    {
+      "official_name": "ENTEREZA",
+      "meaning": "Voluntad + mitad de Intelecto",
+      "data_path": "mechanics.derived.entereza",
+      "type": "integer derivado",
+      "required": "si fue calculado",
+      "origin": "cálculo validado almacenado",
+      "calculated": true,
+      "changes_in_play": "si cambian características",
+      "autofill": true,
+      "reference": [
+        "manual-derived"
+      ]
+    },
+    {
+      "official_name": "ESTABILIDAD MENTAL",
+      "meaning": "Escalas para Alterado, Trastornado y Enloquecido",
+      "data_path": "mechanics.derived.estabilidad_mental (máximo); estado actual no se registra",
+      "type": "tres escalas 1–15",
+      "required": "solo valor derivado confirmado",
+      "origin": "derivación; las marcas de daño mental se dejan vacías",
+      "calculated": true,
+      "changes_in_play": "sí, seguimiento de cordura",
+      "autofill": "imprimir escala sin marcas para juego",
+      "reference": [
+        "manual-health"
+      ]
+    },
+    {
+      "official_name": "TRASTORNOS MENTALES",
+      "meaning": "Anotaciones de trastornos",
+      "data_path": null,
+      "type": "texto libre",
+      "required": false,
+      "origin": "estado de juego no guardado",
+      "calculated": false,
+      "changes_in_play": "sí",
+      "autofill": false,
+      "reference": [
+        "manual-health"
+      ]
+    },
+    {
+      "official_name": "DEGENERACIÓN",
+      "meaning": "Valor inicial según Ocultismo y habilidades arcanas",
+      "data_path": "mechanics.derived.degeneracion",
+      "type": "integer derivado en escala 1–10",
+      "required": "si fue calculado",
+      "origin": "cálculo validado almacenado",
+      "calculated": true,
+      "changes_in_play": "sí",
+      "autofill": true,
+      "reference": [
+        "manual-derived"
+      ]
+    },
+    {
+      "official_name": "ESTADO ACTUAL",
+      "meaning": "Descripción de alteración/degeneración presente",
+      "data_path": null,
+      "type": "texto libre",
+      "required": false,
+      "origin": "estado de juego no modelado",
+      "calculated": false,
+      "changes_in_play": "sí",
+      "autofill": false,
+      "reference": [
+        "manual-character-sheet"
+      ]
+    }
+  ],
+  "position_by_field": {
+    "confidence": "zonas aproximadas deducidas de la estructura oficial y la miniatura editorial; coordenadas físicas pendientes del PDF",
+    "NOMBRE": "zona superior, debajo del título",
+    "CONCEPTO": "zona superior, junto a datos del personaje",
+    "CULTO": "zona superior, junto a concepto/complicación",
+    "CITA": "zona superior, línea ancha",
+    "COMPLICACIÓN": "zona superior, próxima a Culto",
+    "FOR": "bloque Características, fila 1",
+    "REF": "bloque Características, fila 2",
+    "VOL": "bloque Características, fila 3",
+    "INT": "bloque Características, fila 4",
+    "Rasgo de característica": "línea asociada a cada característica",
+    "DRAMA": "zona superior derecha, junto al contador Puntos Dramáticos",
+    "PUNTOS DRAMÁTICOS": "zona superior derecha, diez marcas",
+    "HABILIDADES": "bloque izquierdo, filas con iconos y una fila libre",
+    "HABILIDADES ARCANAS": "bloque izquierdo, debajo de Habilidades",
+    "HITOS": "bloque izquierdo, columna de nueve líneas",
+    "INICIATIVA": "zona derecha, panel Combate",
+    "DEFENSA": "zona derecha, panel Combate, junto a DES.",
+    "DAÑO C/C y DAÑO DIS.": "zona derecha, panel Combate",
+    "ARMA O ATAQUE / DAÑO": "zona derecha, debajo de bonificaciones de daño",
+    "AGUANTE": "zona derecha, panel Salud",
+    "RESISTENCIA": "zona derecha, debajo de Aguante, tres filas de escala",
+    "SECUELAS": "zona derecha, debajo de Resistencia",
+    "ENTEREZA": "zona derecha, panel Cordura",
+    "ESTABILIDAD MENTAL": "zona derecha, debajo de Entereza, tres filas de escala",
+    "TRASTORNOS MENTALES": "zona derecha, debajo de Estabilidad Mental",
+    "DEGENERACIÓN": "zona inferior derecha, escala numerada",
+    "ESTADO ACTUAL": "zona inferior derecha, debajo de Degeneración"
+  },
+  "unmapped_model_fields": [
+    {
+      "data_path": "narrative.age / appearance / public_background / motivations / personality / relationships / fears / roleplay_tips",
+      "reason": "La ficha oficial no ofrece una sección narrativa dedicada; se conservan en la vista narrativa del jugador, no se comprimen en campos mecánicos."
+    },
+    {
+      "data_path": "narrative.player_equipment",
+      "reason": "No hay datos de arma estructurados; el equipo requiere decisión y aprobación antes de añadir daño."
+    },
+    {
+      "data_path": "mechanics.hidden_milestones",
+      "reason": "Campo privado de DJ; se excluye de la ficha para jugador."
+    },
+    {
+      "data_path": "narrative.gm_only / decisions / adventure.fit_notes",
+      "reason": "Contenido privado de DJ; se excluye de la ficha para jugador."
+    },
+    {
+      "data_path": "cult.relationship / campaign_decision / id",
+      "reason": "La hoja presenta el nombre del culto; relación, decisiones de campaña e identificadores son metadatos internos."
+    }
+  ],
+  "verified_widget_geometry": "fuentes/PROVENIENCIA.json#/fields",
+  "geometry_note": "Las posiciones descriptivas anteriores son orientativas. Los rectángulos exactos y nombres de campo verificados están en PROVENIENCIA.json; se usan campos originales, sin coordenadas de la derivación."
+}

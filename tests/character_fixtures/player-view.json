@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "id": "fixture-sintetico",
+  "status": "draft",
+  "concept": {"summary": "Ejemplo sintético para comprobar el diseño imprimible"},
+  "narrative": {
+    "name": "Muestra sintética",
+    "profession": "Bibliotecaria",
+    "appearance": "Descripción neutra de prueba.",
+    "public_background": "Una nota pública de prueba.",
+    "motivations": ["Conservar el archivo"],
+    "personality": ["Observadora"],
+    "relationships": [],
+    "roleplay_tips": ["Haz preguntas"],
+    "player_equipment": ["Linterna de mano"],
+    "player_text": [],
+    "gm_only": ["ESTE TEXTO ES PRIVADO Y NO DEBE APARECER EN DOCUMENTOS DE JUGADOR"]
+  },
+  "mechanics": {
+    "characteristics": {"fortaleza": 3, "reflejos": 4, "voluntad": 5, "intelecto": 6},
+    "characteristic_aspects": {"fortaleza": "Flexible", "reflejos": "Ágil", "voluntad": "Firme", "intelecto": "Metódica"},
+    "milestones": ["Supo encontrar una referencia perdida"],
+    "skills": [{"name": "Ratón de biblioteca", "score": 7}],
+    "derived": {"iniciativa": 7},
+    "quote": "Todo deja un rastro.",
+    "complication": "No olvida una deuda.",
+    "drama": 5,
+    "hidden_milestones": ["Secreto reservado"]
+  }
+}

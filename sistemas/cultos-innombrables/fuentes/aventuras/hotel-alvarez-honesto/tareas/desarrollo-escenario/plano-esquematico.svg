@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1040" viewBox="0 0 1800 1040" role="img" aria-labelledby="title desc">
+  <title id="title">Hotel Álvarez-Honesto: plano esquemático para el Director</title>
+  <desc id="desc">Borrador pendiente de revisión visual. Tres paneles muestran el emplazamiento, la planta baja y la planta de habitaciones. El dibujo comunica relaciones aprobadas y propuestas, no dimensiones ni geometría a escala.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #30291f; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #655b4e; }
+      .paneltitle { font-size: 21px; font-weight: 700; }
+      .label { font-size: 16px; font-weight: 700; }
+      .small { font-size: 13px; }
+      .tiny { font-size: 11px; }
+      .panel { fill: #fffdf8; stroke: #8d7a63; stroke-width: 2; }
+      .building { fill: #f7f0e2; stroke: #564b3d; stroke-width: 3; }
+      .guest { fill: #f2e4cf; stroke: #8a6e4e; stroke-width: 2; }
+      .service { fill: #e3e1d7; stroke: #6d6a5e; stroke-width: 2; }
+      .circulation { fill: #eee8dc; stroke: #8d7a63; stroke-width: 2; }
+      .outdoor { fill: #dce5d2; stroke: #809176; stroke-width: 2; }
+      .door { stroke: #a64c38; stroke-width: 8; stroke-linecap: round; }
+      .flow { stroke: #78634c; stroke-width: 3; stroke-dasharray: 8 6; fill: none; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#78634c"/>
+    </marker>
+  </defs>
+
+  <rect width="1800" height="1040" fill="#f2eee5"/>
+  <text x="45" y="48" class="title">Hotel Álvarez-Honesto</text>
+  <text x="45" y="76" class="subtitle">Plano vectorial editable · borrador para el Director · relaciones esquemáticas, sin escala ni medidas</text>
+
+  <!-- Site context panel -->
+  <g id="emplazamiento">
+    <rect x="35" y="105" width="350" height="895" rx="8" class="panel"/>
+    <text x="55" y="143" class="paneltitle">Emplazamiento</text>
+    <text x="55" y="168" class="small">Relación con aparcamiento y bosque</text>
+    <rect x="55" y="190" width="310" height="600" rx="5" fill="#e6eadf" stroke="#9aa78e" stroke-width="2"/>
+    <text x="73" y="220" class="small" fill="#52624d">BOSQUE CERCANO</text>
+    <g fill="#aebaad" stroke="#849780" stroke-width="1">
+      <circle cx="94" cy="260" r="24"/><circle cx="150" cy="246" r="19"/><circle cx="218" cy="252" r="23"/><circle cx="294" cy="250" r="22"/>
+      <circle cx="82" cy="340" r="19"/><circle cx="351" cy="340" r="14"/><circle cx="78" cy="440" r="20"/><circle cx="351" cy="450" r="14"/>
+      <circle cx="82" cy="555" r="19"/><circle cx="351" cy="575" r="14"/><circle cx="96" cy="690" r="18"/>
+    </g>
+    <rect x="128" y="390" width="156" height="226" rx="4" class="building"/>
+    <text x="151" y="478" class="label">CASERÍO</text>
+    <text x="153" y="504" class="small">hotel rural</text>
+    <text x="167" y="538" class="tiny">fachada visible</text>
+    <rect x="286" y="420" width="61" height="168" rx="4" class="outdoor"/>
+    <text x="299" y="486" class="small" transform="rotate(90 299 486)">jardín lateral</text>
+    <line x1="203" y1="616" x2="203" y2="724" class="flow"/>
+    <text x="215" y="674" class="tiny">camino corto</text>
+    <rect x="98" y="724" width="210" height="53" rx="4" fill="#d5d4ce" stroke="#77746d" stroke-width="2"/>
+    <text x="126" y="757" class="small">aparcamiento asfaltado</text>
+    <path d="M203 777 L203 835" stroke="#77746d" stroke-width="12"/>
+    <text x="95" y="858" class="small">carretera comarcal (llega aquí)</text>
+    <text x="55" y="906" class="small">Bosque próximo, con claro abierto.</text>
+    <text x="55" y="930" class="small">El dibujo no fija especies, distancias</text>
+    <text x="55" y="954" class="small">ni orientación cardinal.</text>
+  </g>
+
+  <!-- Ground floor panel -->
+  <g id="planta-baja">
+    <rect x="405" y="105" width="835" height="895" rx="8" class="panel"/>
+    <text x="430" y="143" class="paneltitle">Planta baja</text>
+    <text x="430" y="168" class="small">Fachada de llegada abajo · parte posterior arriba · lado del jardín a la derecha</text>
+    <rect x="455" y="205" width="735" height="635" rx="4" class="building"/>
+    <text x="475" y="232" class="tiny">PARTE POSTERIOR</text>
+
+    <rect x="480" y="520" width="205" height="130" rx="3" class="guest"/>
+    <text x="520" y="566" class="label">Sala de reuniones</text>
+    <text x="520" y="592" class="small">intercambio privado</text>
+    <text x="520" y="617" class="tiny">al final del pasillo lateral</text>
+
+    <rect x="480" y="685" width="205" height="125" rx="3" class="guest"/>
+    <text x="520" y="732" class="label">Sala de estar</text>
+    <text x="518" y="756" class="small">«sala común»</text>
+    <text x="508" y="781" class="tiny">Sillón guardado y cerrado</text>
+
+    <rect x="690" y="520" width="66" height="110" rx="3" class="circulation"/>
+    <text x="712" y="535" class="tiny" transform="rotate(90 712 535)">pasillo lateral corto</text>
+
+    <rect x="480" y="270" width="205" height="145" rx="3" class="service"/>
+    <text x="514" y="330" class="label">Administración</text>
+    <text x="542" y="355" class="small">y limpieza</text>
+
+    <rect x="700" y="270" width="230" height="145" rx="3" class="service"/>
+    <text x="770" y="337" class="small">circulación de servicio</text>
+
+    <rect x="950" y="270" width="215" height="180" rx="3" class="service"/>
+    <text x="1024" y="340" class="label">Cocina</text>
+    <text x="987" y="368" class="small">zona de servicio</text>
+    <rect x="950" y="470" width="240" height="200" rx="3" class="guest"/>
+    <text x="1005" y="544" class="label">Bar-comedor</text>
+    <text x="1006" y="571" class="small">lado del jardín</text>
+    <text x="1087" y="612" class="tiny">puerta al jardín</text>
+
+    <rect x="770" y="480" width="165" height="112" rx="3" class="circulation"/>
+    <text x="810" y="526" class="label">Escalera</text>
+    <text x="790" y="552" class="tiny">frente a recepción</text>
+
+    <rect x="770" y="620" width="165" height="150" rx="3" class="guest"/>
+    <text x="806" y="682" class="label">Recepción</text>
+    <text x="807" y="710" class="small">entrada principal</text>
+    <line x1="825" y1="840" x2="880" y2="840" class="door"/>
+    <line x1="852" y1="836" x2="852" y2="775" class="flow"/>
+
+    <line x1="756" y1="575" x2="685" y2="575" class="flow"/>
+    <line x1="756" y1="625" x2="770" y2="675" class="flow"/>
+    <line x1="770" y1="725" x2="685" y2="725" class="flow"/>
+    <line x1="935" y1="660" x2="950" y2="620" class="flow"/>
+    <line x1="930" y1="345" x2="950" y2="345" class="flow"/>
+    <line x1="1058" y1="450" x2="1058" y2="470" class="flow"/>
+    <line x1="1060" y1="270" x2="1060" y2="212" class="flow"/>
+
+    <line x1="1040" y1="205" x2="1085" y2="205" class="door"/>
+    <text x="1005" y="195" class="tiny">salida posterior</text>
+    <line x1="1190" y1="535" x2="1190" y2="584" class="door"/>
+    <text x="1085" y="696" class="tiny">salida al jardín lateral</text>
+    <text x="462" y="858" class="tiny">ACCESO PRINCIPAL</text>
+    <text x="475" y="884" class="small">Tres accesos: principal · comedor-jardín · posterior de servicio.</text>
+    <text x="475" y="909" class="small">Los tabiques, puertas y separaciones internas son esquemáticos.</text>
+    <text x="475" y="934" class="small">Sin cotas; no usar como plano táctico ni como medición arquitectónica.</text>
+  </g>
+
+  <!-- Upper floor panel -->
+  <g id="planta-alta">
+    <rect x="1260" y="105" width="505" height="895" rx="8" class="panel"/>
+    <text x="1285" y="143" class="paneltitle">Planta de habitaciones</text>
+    <text x="1285" y="168" class="small">Estructura publicada · sin numeración</text>
+    <rect x="1300" y="250" width="425" height="590" rx="4" class="building"/>
+    <text x="1315" y="278" class="tiny">Un extremo de la casona</text>
+    <rect x="1480" y="300" width="65" height="500" rx="3" class="circulation"/>
+    <text x="1506" y="484" class="small" transform="rotate(90 1506 484)">pasillo largo</text>
+
+    <g id="habitaciones-esquema" fill="#f2e4cf" stroke="#8a6e4e" stroke-width="1.5">
+      <rect x="1320" y="300" width="150" height="45"/><rect x="1320" y="350" width="150" height="45"/>
+      <rect x="1320" y="400" width="150" height="45"/><rect x="1320" y="450" width="150" height="45"/>
+      <rect x="1320" y="500" width="150" height="45"/><rect x="1320" y="550" width="150" height="45"/>
+      <rect x="1320" y="600" width="150" height="45"/><rect x="1320" y="650" width="150" height="45"/>
+      <rect x="1320" y="700" width="150" height="45"/><rect x="1320" y="750" width="150" height="45"/>
+      <rect x="1555" y="300" width="150" height="45"/><rect x="1555" y="350" width="150" height="45"/>
+      <rect x="1555" y="400" width="150" height="45"/><rect x="1555" y="450" width="150" height="45"/>
+      <rect x="1555" y="500" width="150" height="45"/><rect x="1555" y="550" width="150" height="45"/>
+      <rect x="1555" y="600" width="150" height="45"/><rect x="1555" y="650" width="150" height="45"/>
+      <rect x="1555" y="700" width="150" height="45"/><rect x="1555" y="750" width="150" height="45"/>
+    </g>
+    <text x="1350" y="325" class="tiny">habitación</text>
+    <text x="1582" y="325" class="tiny">habitación</text>
+    <rect x="1480" y="800" width="65" height="42" class="service"/>
+    <text x="1474" y="866" class="tiny">llegada de escalera</text>
+    <text x="1285" y="918" class="small">20 habitaciones en total, a ambos lados.</text>
+    <text x="1285" y="943" class="tiny">El 10+10 y la posición del desembarco son solo representación gráfica.</text>
+    <text x="1285" y="964" class="tiny">La fuente no fija el reparto por lado ni la geometría exacta.</text>
+  </g>
+
+  <g id="leyenda">
+    <rect x="35" y="1008" width="24" height="18" class="guest"/><text x="65" y="1022" class="tiny">huéspedes</text>
+    <rect x="155" y="1008" width="24" height="18" class="service"/><text x="185" y="1022" class="tiny">servicio</text>
+    <rect x="265" y="1008" width="24" height="18" class="circulation"/><text x="295" y="1022" class="tiny">circulación</text>
+    <line x1="410" y1="1017" x2="450" y2="1017" class="door"/><text x="460" y="1022" class="tiny">acceso exterior</text>
+    <text x="620" y="1022" class="tiny">Plano de trabajo para DJ · no entregar a jugadores sin revisar spoilers y convertirlo en una versión sin cotas secretas.</text>
+  </g>
+</svg>

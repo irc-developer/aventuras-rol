@@ -1,0 +1,9 @@
+{
+  "id": "investigacion-id",
+  "revelations": [],
+  "clues": [],
+  "dependencies": [],
+  "edges": [{"from": "pista-id", "to": "revelacion-id", "logic": "OR", "condition": null}],
+  "unresolved_questions": [],
+  "validation": "unreviewed"
+}

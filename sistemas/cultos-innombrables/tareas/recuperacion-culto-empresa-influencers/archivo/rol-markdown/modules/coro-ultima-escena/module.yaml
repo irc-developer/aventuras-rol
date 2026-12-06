@@ -1,0 +1,12 @@
+id: coro-ultima-escena
+title: El Coro de la Última Escena
+type: campaign-faction
+system: Hitos
+edition: unknown
+source_set: hitos-cultos-innombrables
+source_ids:
+  - cultos-innombrables-hitos-ebook
+provenance: gm-suggestion
+status: reviewed
+confidence: medium
+notes: "Facción reutilizable para distintas partidas. Las reglas citadas proceden del manual registrado; la organización, la líder y sus hechos son creación para el DJ."

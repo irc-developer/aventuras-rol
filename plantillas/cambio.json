@@ -1,0 +1,15 @@
+{
+  "id": "cambio-id",
+  "status": "proposed",
+  "problem": "",
+  "evidence": [],
+  "before": "",
+  "after": "",
+  "affected_scenes": [],
+  "affected_entities": [],
+  "mechanical_impact": "unreviewed",
+  "narrative_consequences": [],
+  "alternatives": [],
+  "approval": null,
+  "base_revision": ""
+}

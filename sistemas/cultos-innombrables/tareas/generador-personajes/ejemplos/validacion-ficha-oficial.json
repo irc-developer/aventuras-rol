@@ -1,0 +1,27 @@
+{
+  "report_version": 1,
+  "created_at": "2026-12-05T21:56:10+01:00",
+  "character_id": "ejemplo-ficha-sintetico",
+  "character_file": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\aventuras-rol\\sistemas\\cultos-innombrables\\tareas\\generador-personajes\\ejemplos\\personaje-sintetico.json",
+  "character_sha256": "4b59779314b0c32fa8113b1268459c6264f57db3b2ce341939002a75e941ede4",
+  "validation": {
+    "status": "valid_pending_game_master_review",
+    "system": "cultos-innombrables",
+    "character_id": "ejemplo-ficha-sintetico",
+    "errors": [],
+    "warnings": [
+      "Revisar la cobertura de las ocho habilidades básicas: la extracción consultada pierde iconos de categoría.",
+      "Revisar manualmente prerrequisitos, efectos y términos de cualquier habilidad arcana o equipo; el motor solo recupera evidencia."
+    ],
+    "rules_engine": {
+      "capability": "read_only_evidence_retrieval",
+      "mechanical_certification": false
+    }
+  },
+  "pdf_file": "ficha-oficial-cumplimentada.pdf",
+  "pdf_sha256": "97d18ed4f5787f5d657fcb608b26695791f46ab4a2623530ea859083312dde7e",
+  "pdf_pages": 2,
+  "template_sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26",
+  "layout": "official-acroform",
+  "revision_notes": "../AJUSTES-FICHA.md"
+}

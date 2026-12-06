@@ -1,0 +1,105 @@
+{
+  "id": "hotel-review-base-v1",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "02953b8b904041482cc4299d12ca5f3b94e09a1d7b2af0d03ef37c9fced9756e"
+    },
+    {
+      "path": "dependencias-v1.json",
+      "sha256": "ee0cc3c3b4700b90540a1a4e23eff7781766bb5da4178986c67dcfcfbeb3162d"
+    },
+    {
+      "path": "referencias-reglas.json",
+      "sha256": "74391ddeac245c0a729f1260b8f78bfdec68f75f80751904c04e935e6622ead0"
+    },
+    {
+      "path": "S01/guion-direccion-v1.md",
+      "sha256": "979cbecdc87f3f9928daecfce0f4adc62991933e055bf95385d6c557b707e0ce"
+    },
+    {
+      "path": "S01/hoja-direccion-v1.md",
+      "sha256": "352d3c60c67d646f2c59ccde83ca73cf0ec705ac30ef47812e2a5105349766cc"
+    },
+    {
+      "path": "S02/guion-direccion-v1.md",
+      "sha256": "e6c98cb2a14f26703dacf9db85c4a7b14eeffb197a146d02bf726cb703d70785"
+    },
+    {
+      "path": "S02/hoja-direccion-v1.md",
+      "sha256": "40b452e6dbaadd7edd27ad7d714050e5908dcf51fba68aebbdbdf9812c181b66"
+    },
+    {
+      "path": "S03/guion-direccion-v1.md",
+      "sha256": "03443ceffabc23648ccf661461e1bae94a54467addc6b4551ddb2fe67160a99e"
+    },
+    {
+      "path": "S03/hoja-direccion-v1.md",
+      "sha256": "8e7d95af0571cede9fa825be9130bf22d04dc446f37ef3b9ddc7ae756c438d07"
+    },
+    {
+      "path": "S04/guion-direccion-v1.md",
+      "sha256": "2f3fae17ba6a3c15eaf7938483281d39d1f921a70e48772c08265ae53e4a3c61"
+    },
+    {
+      "path": "S04/hoja-direccion-v1.md",
+      "sha256": "8925196f03722f88adc04d4db223e8447ab61cc85e4ddf23f6bb55229cc6dc81"
+    },
+    {
+      "path": "S05/guion-direccion-v1.md",
+      "sha256": "c963d2d92944300dbb58c8a31090ea9e9613d7fb67833b49bd7c6db5233a1159"
+    },
+    {
+      "path": "S05/hoja-direccion-v1.md",
+      "sha256": "cc5ba461b998ea38153d7eae9e6066fea245ffea761be07b2cd6c0a8b81a532f"
+    },
+    {
+      "path": "S06/guion-direccion-v1.md",
+      "sha256": "8b7c66928a3d15166a25ed8b850a7eefdb2f5f0e3e371efd541507706064574b"
+    },
+    {
+      "path": "S06/hoja-direccion-v1.md",
+      "sha256": "650b4aec5804fcd5fbedcf707b01ac73916ee8a2a7ac84fc3a4838c5ed7a3c06"
+    },
+    {
+      "path": "S07a/guion-direccion-v1.md",
+      "sha256": "5d56e67dcede9138e071ee7e1abd6fea87ecd54d797ed10bc80286f7ab67483a"
+    },
+    {
+      "path": "S07a/hoja-direccion-v1.md",
+      "sha256": "39b3de4cbb4897112cb4484ce88ae6c91eec84802ef06abd612ccffed80f4cb1"
+    },
+    {
+      "path": "S07b/guion-direccion-v1.md",
+      "sha256": "e8661bbe3e5585781641083cee827d3f50cea56faebd6b8c1d86354db29f75a2"
+    },
+    {
+      "path": "S07b/hoja-direccion-v1.md",
+      "sha256": "3d11a034de7b1490fafdb937b9b5fa6de7466687ed22c8a66ceafdcf6bd59d3f"
+    },
+    {
+      "path": "S08/guion-direccion-v1.md",
+      "sha256": "394eb4bc6b1fe966e74512a6317de1fcf2bb9a6e3ba6ee9793ca98d3b596a57b"
+    },
+    {
+      "path": "S08/hoja-direccion-v1.md",
+      "sha256": "7b183eb566ea5dac69a1b053fabe198326db8b2139f129ff688486c4739d833f"
+    },
+    {
+      "path": "S09/guion-direccion-v1.md",
+      "sha256": "25af84b337f36ea6776b3bad6df086c86b0f94ced0746e3afc16c9c2ba2f56a1"
+    },
+    {
+      "path": "S09/hoja-direccion-v1.md",
+      "sha256": "6ae478107739b373f0cfc86f25bc94df42fde930af91a2b66f933fee074cf908"
+    },
+    {
+      "path": "S10/guion-direccion-v1.md",
+      "sha256": "229a3b1c4b0ccba87e64becba61d9f0430b013eaef6f6176fd97c9c7a7c9cb1e"
+    },
+    {
+      "path": "S10/hoja-direccion-v1.md",
+      "sha256": "3321e198e052b1d97d48621d90f5576eb8fa1f9b06932ebbbee77eda10cdbd05"
+    }
+  ]
+}

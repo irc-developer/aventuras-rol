@@ -1,0 +1,25 @@
+{
+  "id": "investigacion-hotel-alvarez-honesto",
+  "status": "draft_review_needed",
+  "source": "src-c55841dd79d2",
+  "revelations": [
+    {"id":"rev-sillon","question":"¿Qué importancia sobrenatural tiene el Sillón?","essential_for_progress":false,"sources":[{"page_pdf":1,"page_printed":20}]},
+    {"id":"rev-fraternita","question":"¿Quién prepara la intervención y qué busca?","essential_for_progress":false,"sources":[{"page_pdf":2,"page_printed":21},{"page_pdf":3,"page_printed":22}]},
+    {"id":"rev-absalon","question":"¿Qué puede hacer Absalón con la flauta?","essential_for_progress":false,"sources":[{"page_pdf":2,"page_printed":21},{"page_pdf":3,"page_printed":22}]}
+  ],
+  "clues": [
+    {"id":"clue-sillon","description":"Descripción anómala del Sillón y observación de su efecto","reveals":["rev-sillon"],"source":{"page_pdf":1,"page_printed":20}},
+    {"id":"clue-behaviour","description":"Respuestas y conducta de personas presentes","reveals":["rev-fraternita"],"source":{"page_pdf":2,"page_printed":21}},
+    {"id":"clue-melody","description":"La melodía de Absalón puede reconocerse como magia de los Mitos con una prueba","reveals":["rev-absalon"],"source":{"page_pdf":3,"page_printed":22},"mechanic_verification":"pending_icon_check"},
+    {"id":"clue-road","description":"Vehículos y carretera en peligro o bloqueados","reveals":["rev-fraternita"],"source":{"page_pdf":3,"page_printed":22}}
+  ],
+  "dependencies": [],
+  "edges": [
+    {"from":"clue-sillon","to":"rev-sillon","logic":"OR"},
+    {"from":"clue-behaviour","to":"rev-fraternita","logic":"OR"},
+    {"from":"clue-road","to":"rev-fraternita","logic":"OR"},
+    {"from":"clue-melody","to":"rev-absalon","logic":"OR"}
+  ],
+  "unresolved_questions": ["Accesibilidad de las señales antes del ataque","Rutas alternativas ante el bloqueo","Identidad exacta de habilidades con pictogramas"],
+  "validation": "not_yet_playtested"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hotel-rest-scenes-review-delivery-v2",
+  "status": "draft_with_explicit_pending_items",
+  "files": [
+    {
+      "path": "indice-v2.md",
+      "sha256": "fee0057dc74006d0fd9f602078454c56a8a5458506ced5ffac5d349208686417"
+    },
+    {
+      "path": "revision/auditoria.md",
+      "sha256": "e28ea6e93f90e7af950c2e888dd81279209b06d5e5e9afca32f4d9c7e27bed71"
+    },
+    {
+      "path": "revision/tiradas.md",
+      "sha256": "2b3e26b8bfea5d0a165342e48ac21d8baf9af917413adbec73ac344778c87e75"
+    },
+    {
+      "path": "S01/guion-direccion-v2.md",
+      "sha256": "3dea7db8b62422d310f290ec1dde24bf8bab30d6d5ba2cac822f3d15ff409623"
+    },
+    {
+      "path": "S01/hoja-direccion-v2.md",
+      "sha256": "3268f42fd5f4815836a432dadc5d860ef8789f7bec9799c0ce26941233607239"
+    },
+    {
+      "path": "S02/guion-direccion-v2.md",
+      "sha256": "f3964ffb9a6f4556e14bc65eab71e60c75705b191380a169110ad83085f2d2b8"
+    },
+    {
+      "path": "S02/hoja-direccion-v2.md",
+      "sha256": "34d9c98e2febdf749bc47f048dea2f7347bd95829e69bd6cb07488eb98e640ed"
+    },
+    {
+      "path": "S03/guion-direccion-v2.md",
+      "sha256": "e237e710bf7e6e90525da2a8e906a6fe8174fa2d6f5b0fbddd0720badd5b97fa"
+    },
+    {
+      "path": "S03/hoja-direccion-v2.md",
+      "sha256": "e82f0ba094bd13fbcd45faf74e0c84316825538b869d3e1431f5fab23c89e873"
+    },
+    {
+      "path": "S04/guion-direccion-v2.md",
+      "sha256": "269b3950cebb4c1061d2135875d6263159ac3c9c01da53c7cb1f11a8d11a75fc"
+    },
+    {
+      "path": "S04/hoja-direccion-v2.md",
+      "sha256": "f5253e43777f9e19cf0e086b13c95cb4e4b37ce2a39da966de869dbe762a37b8"
+    },
+    {
+      "path": "S05/guion-direccion-v2.md",
+      "sha256": "6a48aef9b7699b68929040da8e8cf1e42f5d8846fda8e3cd63deeb131dcfae4d"
+    },
+    {
+      "path": "S05/hoja-direccion-v2.md",
+      "sha256": "fb5f7532d56baa8b114b8d970924cf270ad1a0869f777f28ae1d419ee4a18499"
+    },
+    {
+      "path": "S06/guion-direccion-v2.md",
+      "sha256": "97db8f11edd5c94f5c89a0828541d93f40b919a4a527ced171152ae3fe531ee9"
+    },
+    {
+      "path": "S06/hoja-direccion-v2.md",
+      "sha256": "7ac20fdfd41ab831ff904f864938c126ade56ba0dc78343e5160ba960ee798f4"
+    },
+    {
+      "path": "S07a/guion-direccion-v2.md",
+      "sha256": "97562e8bc63a03a93c458900dea19cfe9aee9f36453a3456790784c6493acc15"
+    },
+    {
+      "path": "S07a/hoja-direccion-v2.md",
+      "sha256": "30018f7c7a1f8da392c4f77c60709e7057932eb7bff3d593d0cd89daccb668e4"
+    },
+    {
+      "path": "S07b/guion-direccion-v2.md",
+      "sha256": "837ed4666aa47108b72f49727d5a2b8a964113dabe53ab9629e392b4b1a90da3"
+    },
+    {
+      "path": "S07b/hoja-direccion-v2.md",
+      "sha256": "2ab75cda2967727b83457483bd17bd4d27104498943fb08c505486cffc08e094"
+    },
+    {
+      "path": "S08/guion-direccion-v2.md",
+      "sha256": "080c7df1fcb528980b603ae9626f0d9c6126e891fc0d7a3d9b0a75e5fedb6e80"
+    },
+    {
+      "path": "S08/hoja-direccion-v2.md",
+      "sha256": "2bd2aeeea667cc9594d38eeed6744a6c673ef60e6e592219d205d11cc26aa5c3"
+    },
+    {
+      "path": "S09/guion-direccion-v2.md",
+      "sha256": "844407c79d85f73cc74849b28f56f4487103cbfccd5ccccf8f68e0bda84534df"
+    },
+    {
+      "path": "S09/hoja-direccion-v2.md",
+      "sha256": "3024eed9f6411802d7488b4c8bcc9a3406b768db9d611e65e88037a67705fcf8"
+    },
+    {
+      "path": "S10/guion-direccion-v2.md",
+      "sha256": "a8e1f7511b76a1a90f254d77ba7f7492f68760e03377431c305bc95527f2e4e5"
+    },
+    {
+      "path": "S10/hoja-direccion-v2.md",
+      "sha256": "2d15b043eb9c35634140d05c76aeec8c56f1c29d7b655b634c2ad3ebe1a17ac0"
+    },
+    {
+      "path": "revision/base-auditada.json",
+      "sha256": "138c76ff07a8975d3d15d0296a9a104747fd48d5e2f2d46cd03e70c586b4ba7d"
+    },
+    {
+      "path": "revision/lecturas-manual.json",
+      "sha256": "50947d37623b908ab5fe5eafd4c9b97aba83a3175f7dd2bafe66af05228f2c92"
+    },
+    {
+      "path": "revision/comprobaciones.json",
+      "sha256": "775498fe1294e7245c05c021e307f956b889d364e2f1b81101952e93f6c14f41"
+    }
+  ]
+}
