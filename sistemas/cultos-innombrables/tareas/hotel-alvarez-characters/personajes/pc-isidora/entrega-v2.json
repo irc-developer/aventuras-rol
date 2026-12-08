@@ -1,0 +1,52 @@
+{
+  "revision": 2,
+  "date": "2026-12-07",
+  "character_id": "pc-isidora",
+  "player_name": "Paula",
+  "status": "requested_arcane_change_applied",
+  "artifacts": {
+    "personaje.json": "cb425ec493b8989002911e4541dd116bf646d55b43c459674ccc6c335393ef9e",
+    "personaje-v1.json": "9e18799eb0be3fe934d0c7563b572d4c9b5ae2b6494cb0f468ac5a907de77708",
+    "ficha-isidora-v2.pdf": "489814fe22409ac730864b6f830a89f9f467a31a5e664dd04401c9d467420254",
+    "introduccion-jugador-v2.md": "231244f53c849b8e2343dd7524f5e8c62fd9583a3ff465a2ceadd5fea4d2735c",
+    "dossier-dj-v2.md": "497a85cd150da3f242a09cdd563827be82653593aa762159654e04a453995e6d",
+    "revision-v2.md": "e07e41e37d067482e9959a80999addbe1b0680c88f535056ceadb4d22e98a684",
+    "validacion-v2.json": "58d1f3456a89a895b22f526e5fd64b088854a6dafd63487dafe0b066a54c25c7",
+    "generacion-v2.json": "280f3fd71ca6f753a1e1696e9c70c85b331f6bd5cfec9c1341bed80c92b3eef5"
+  },
+  "rules_engine": {
+    "authority": "gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "source_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "source_status": "available_hash_matches",
+    "checked_at": "2026-12-07T14:47:10+00:00"
+  },
+  "source_pages_pdf": [
+    28,
+    29,
+    187,
+    189,
+    190,
+    194
+  ],
+  "approval_scope": "Susurros 1, Póker 4 to 3, player-facing summary in arcane area",
+  "checks": {
+    "pages": 1,
+    "unique_fields": 226,
+    "unique_widgets": 226,
+    "canonical_values_match_widgets": true,
+    "filled_text_appearances_present": true,
+    "header_rectangles_preserved": true,
+    "visual_review": "Full Poppler page inspected: legible, no clipping or overlap",
+    "player_boundary_reviewed": true,
+    "validation_errors": 0,
+    "unit_tests_passed": 21,
+    "template_sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26",
+    "previous_revision_preserved": true
+  },
+  "source_limitations": [
+    "Original manual PDF hash declared by engine; official extraction checked, no visual verification of manual.",
+    "Only the requested arcane change is approved; other pending character choices retain their state."
+  ]
+}

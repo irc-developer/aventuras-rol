@@ -411,6 +411,12 @@ def _player_lines(data: dict[str, Any]) -> list[str]:
         safe += ["## Hitos", *[f"- {value}" for value in m["milestones"]], ""]
     if m.get("skills"):
         safe += ["## Habilidades", *[f"- {s.get('name')}: {s.get('score')}" for s in m["skills"] if isinstance(s, dict)], ""]
+        arcana_summaries = [s for s in m["skills"] if isinstance(s, dict)
+                           and s.get("category") == "arcana" and s.get("player_summary")]
+        if arcana_summaries:
+            safe += ["## Cómo usar tus habilidades arcanas", *[
+                f"- **{s.get('name')}:** " + str(s["player_summary"]).replace("\n", " ")
+                for s in arcana_summaries], ""]
     if m.get("derived"):
         safe += ["## Valores de referencia", *[f"- {key.replace('_', ' ').title()}: {value}" for key, value in m["derived"].items()], ""]
     for label, key in (("Cita", "quote"), ("Complicación", "complication"), ("Drama", "drama")):
@@ -496,7 +502,8 @@ def _sheet_section(canvas: Any, title: str, x: float, y: float, width: float,
 def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False) -> dict[str, Any]:
     """Fill the publisher's original PDF while retaining its artwork and widgets."""
     import io
-    from pypdf import PdfReader, PdfWriter
+    from copy import copy
+    from pypdf import PdfReader, PdfWriter, Transformation
     from pypdf.generic import NameObject, RectangleObject
     from reportlab.pdfbase.pdfmetrics import stringWidth
     from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
@@ -531,13 +538,8 @@ def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False)
     for ref in widgets:
         ref.get_object().pop("/Parent", None)
     by_name = {str(x.get_object()["/T"]): x.get_object() for x in widgets}
-    # The editable original places these widgets above their printed labels.
-    # Move only the copy's widgets into the writing areas below those labels.
-    header_bounds = {"Nombre": (713.5, 727.5), "Concepto": (687.0, 700.0),
-                     "Culto": (687.0, 700.0), "Cita": (663.8, 674.6)}
-    for name, (bottom, top) in header_bounds.items():
-        rect = by_name[name]["/Rect"]
-        by_name[name][NameObject("/Rect")] = RectangleObject((rect[0], bottom, rect[2], top))
+    # Header values belong above the publisher's writing lines. Preserve the
+    # original widget rectangles instead of moving them below the labels.
     values: dict[str, Any] = {}
     annex: list[tuple[str, str]] = []
 
@@ -588,13 +590,50 @@ def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False)
             put(f"Habilidades_{row:02}_Num", skill.get("score"), numeric=True)
     extra = [s for i, s in enumerate(skills) if i not in used and s.get("category") != "arcana"]
     if extra:
+        category_names = dict(zip(BASIC_SKILL_CATEGORIES, (
+            "Forma física", "Combate", "Interacción", "Percepción",
+            "Subterfugio", "Cultura", "Profesión", "Ocultismo",
+        )))
         put("Habilidades_09", extra[0].get("name"), "Habilidad adicional")
         put("Habilidades_09_Num", extra[0].get("score"), numeric=True)
-        annex.extend(("Habilidad adicional", f"{s['name']} ({s['score']})") for s in extra[1:])
+        # The ninth row has no printed category icon. Reuse the matching native
+        # vector artwork from a basic row, without importing its form widgets.
+        source_row = BASIC_SKILL_CATEGORIES.index(extra[0]["category"]) + 1
+        source_rect = by_name[f"Habilidades_{source_row:02}"]["/Rect"]
+        target_rect = by_name["Habilidades_09"]["/Rect"]
+        icon = copy(reader.pages[0])
+        icon.pop("/Annots", None)
+        icon.cropbox = RectangleObject((float(source_rect[0]) - 18,
+                                       float(source_rect[1]),
+                                       float(source_rect[0]) - 1,
+                                       float(source_rect[3]) + 1))
+        writer.pages[0].merge_transformed_page(
+            icon, Transformation().translate(ty=float(target_rect[1]) - float(source_rect[1]))
+        )
+        annex.extend((f"Habilidad adicional ({category_names[s['category']]})",
+                      f"{s['name']} ({s['score']})") for s in extra[1:])
     arcana = [s for s in skills if s.get("category") == "arcana"]
     for row, skill in enumerate(arcana[:3], 1):
         put(f"Arcanas_{row:02}", skill.get("name"), "Habilidad arcana")
         put(f"Arcanas_{row:02}_Num", skill.get("score"), numeric=True)
+    # A single power can use the two otherwise empty rows for its player-facing
+    # explanation. Retain the original widgets; explanation rows have no score.
+    for skill in arcana:
+        summary = str(skill.get("player_summary") or "").strip()
+        if not summary:
+            continue
+        if len(arcana) == 1:
+            from reportlab.lib.utils import simpleSplit
+
+            rect = by_name["Arcanas_02"]["/Rect"]
+            width = float(rect[2]) - float(rect[0]) - 5
+            lines = simpleSplit(summary, "Helvetica", 8, width)
+            if len(lines) <= 2:
+                for row, text in enumerate(lines, 2):
+                    values[f"Arcanas_{row:02}"] = (text, "/Helv", 8)
+                continue
+            put("Arcanas_02", "Resumen: ver anexo", "Resumen arcano")
+        annex.append((f"Cómo usar {skill['name']}", summary))
     annex.extend(("Habilidad arcana", f"{s['name']} ({s['score']})") for s in arcana[3:])
     # One biography item may occupy multiple original writing lines.
     line = 1
@@ -649,7 +688,9 @@ def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False)
     return {"status": "draft_rendered", "path": str(output), "format": "pdf",
             "audience": "player_character_sheet", "layout": "official-acroform", "editable": True, "pages": len(result.pages),
             "template_sha256": template_hash,
-            "validation_status": validation["status"], "continuations": len(annex)}
+            "validation_status": validation["status"], "continuations": len(annex),
+            "header_layout": "above-lines",
+            "extra_skill_icon_category": extra[0]["category"] if extra else None}
 
 
 def derivative_character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False) -> dict[str, Any]:

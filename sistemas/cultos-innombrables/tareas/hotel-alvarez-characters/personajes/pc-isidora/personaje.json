@@ -1,0 +1,877 @@
+{
+  "schema_version": 1,
+  "id": "pc-isidora",
+  "status": "gm_review",
+  "system": {
+    "id": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "expansions": []
+  },
+  "concept": {
+    "original": "[6/12, 21:19] Paula Serrano: Holi! Te mando por aquí. Mi idea es interpretar a una bibliotecaria con grandes deudas por el juego\\\n[6/12, 21:20] Paula Serrano: Desde fuera parece la persona más aburrida del mundo, pero por las noches juega al póker y está endeudada hasta las cejas jajajaja\\\n[6/12, 21:20] Paula Serrano: Su motivación para meterse en negocios chungos es sacar dinero como sea para saldar sus deudas",
+    "original_source": {
+      "filename": "concepto-original.md",
+      "sha256": "e4a71fa53032248041034ca035143a8d6799ccd995969d7ad2d34f55aa0868b0",
+      "type": "player_statement_relayed_by_ivan",
+      "received_on": "2026-12-07",
+      "message_labels": [
+        "6/12, 21:19",
+        "6/12, 21:20"
+      ],
+      "message_date_note": "El año no figura en las etiquetas originales; no se añade al testimonio.",
+      "locator": "Mensaje inicial de este chat: las tres líneas atribuidas a Paula Serrano.",
+      "preservation": "UTF-8 sin BOM, LF, barras inversas conservadas y sin salto final añadido."
+    },
+    "explicit_requests": [
+      "Bibliotecaria con grandes deudas por el juego.",
+      "Desde fuera parece la persona más aburrida del mundo.",
+      "Juega al póker por las noches y está muy endeudada.",
+      "Busca dinero como sea para saldar las deudas y por eso se plantea negocios turbios.",
+      "Iván asigna este segundo personaje a Paula.",
+      "Iván confirma: «Isidora y sí, es del coro para la partida del hotel».",
+      "Iván aprueba Susurros 1 y pide incluir un resumen entendible en la zona arcana de la ficha; se aplica la redistribución propuesta."
+    ],
+    "interpretations": [
+      "La apariencia anodina permite una doble vida; no implica timidez ni falta de recursos sociales.",
+      "Tener deudas no determina su nivel técnico de póker ni la causa precisa de cada pérdida.",
+      "La urgencia económica es el motor declarado; «como sea» no fija una lista de delitos ni obliga a traicionar al grupo.",
+      "No se aportan apellido del personaje, edad, acreedores, importe, vencimiento ni experiencias sobrenaturales."
+    ],
+    "new_proposals": [
+      "Especialista en archivos y búsqueda documental, observadora y capaz de mantener un farol.",
+      "Características 3/4/6/7; diez habilidades por 40 puntos; Drama 5.",
+      "Póker 3 como segunda habilidad de Profesión: sabe jugar, sin convertirla en campeona ni justificar por sí solo sus pérdidas.",
+      "Cuatro hitos, rasgos, cita y formulación de la complicación para revisión de Iván y Paula.",
+      "Relaciones sin nombre y equipo cotidiano como opciones, sin conceder contactos ni recursos del Coro.",
+      "Origen por lecturas de los rudimentos y adquisición de la habilidad arcana pendientes de concretar; no se atribuyen encuentros vividos."
+    ],
+    "clarification_questions": [
+      "Concretar el origen por lecturas de Ocultismo 1 y cómo aprendió Susurros.",
+      "Revisar con Paula los hitos, habilidades, cita y complicación.",
+      "Antes de jugar, concretar con Paula e Iván quién reclama la deuda, cuánto aprieta y sus límites al aceptar trabajos.",
+      "Concretar relación individual con Mara, conocimiento previo y condiciones económicas del encargo, si las hay."
+    ],
+    "summary": "Bibliotecaria endeudada por el juego"
+  },
+  "narrative": {
+    "name": "Isidora",
+    "age": null,
+    "profession": "Bibliotecaria",
+    "appearance": "Propuesta: ropa discreta y cuidada, gestos contenidos y una presencia que rara vez atrae miradas. Sin fijar edad ni rasgos físicos.",
+    "public_background": "De día, Isidora trabaja entre catálogos, consultas y libros devueltos fuera de plazo. Desde fuera parece llevar una vida perfectamente rutinaria. Por las noches juega al póker y arrastra deudas que necesita saldar. Pertenece a El Coro de la Última Escena y participará en la partida del hotel. Propuesta de interpretación: la misma paciencia con la que rastrea un documento la emplea en observar una mesa; su expresión rara vez delata cuánto se está jugando.",
+    "motivations": [
+      "Conseguir dinero para saldar sus grandes deudas de juego (concepto de Paula).",
+      "Propuesta: conservar su empleo y la vida cotidiana que le permite sostenerse."
+    ],
+    "personality": [
+      "Propuesta: escucha más de lo que cuenta y hace preguntas concretas.",
+      "Propuesta: mantiene un tono educado incluso cuando necesita ganar tiempo.",
+      "Propuesta: compara riesgos con calma, aunque la urgencia de pagar puede sesgar su decisión."
+    ],
+    "relationships": [
+      "Deudas confirmadas; identidad, número y métodos de los acreedores pendientes.",
+      "Propuesta opcional: una compañera de biblioteca confía en ella y desconoce su vida nocturna; sin identidad o ayuda establecidas.",
+      "El Coro es su culto confirmado. El vínculo personal con Mara y su antigüedad quedan por concretar."
+    ],
+    "fears": [
+      "Propuesta: que las deudas alcancen su trabajo y le hagan perder su ingreso estable."
+    ],
+    "roleplay_tips": [
+      "Habla con normalidad de cosas precisas: una referencia, una fecha, una cantidad o un plazo.",
+      "Deja que otros subestimen su discreción; Paula decide cuándo muestra su faceta de jugadora.",
+      "Cuando le ofrecen un trabajo, pregunta cuánto paga, cuándo cobra y qué riesgo asume.",
+      "Bajo presión, puede intentar negociar un margen o sostener un farol antes de recurrir a la violencia.",
+      "La deuda ofrece decisiones difíciles; no obliga a aceptar cualquier propuesta ni a perjudicar al grupo."
+    ],
+    "player_equipment": [
+      "Propuesta pendiente del DJ: teléfono, libreta, bolígrafo y una baraja corriente.",
+      "Propuesta: acceso ordinario a los catálogos de su trabajo; fondos restringidos y permisos se acuerdan con el DJ."
+    ],
+    "player_text": [
+      "BORRADOR v2 para revisión del personaje. Iván ha aprobado Susurros 1 y su redistribución; el resto de propuestas conserva su estado.",
+      "Ocultismo 1 representa rudimentos verdaderos; Susurros 1 es una capacidad separada. El origen concreto de su aprendizaje sigue por acordar.",
+      "Las condiciones de su participación y cualquier remuneración se acuerdan antes de jugar.",
+      "Referencias actuales: Resistencia máxima 18; Estabilidad Mental máxima 27; Degeneración 0.",
+      "Magia menor: tira 3d10 y suma el dado central + Voluntad 6 + habilidad arcana 1. La dificultad fácil suele ser 10; el efecto concreto puede exigir más.",
+      "Usar magia menor cuesta el dado menor en Estabilidad Mental. Si activas un aspecto pertinente, el coste queda en 1; tu Degeneración inicial es 0.",
+      "Susurros requiere ver al objetivo. Si se resiste, su Voluntad se añade a la dificultad. Ideas arriesgadas o contrarias a sus intereses requieren otra valoración del DJ."
+    ],
+    "gm_only": [
+      "Uso exclusivo del DJ. No convertir la deuda en una trama de extorsión, violencia previa, trauma o adicción diagnosticada sin acuerdo.",
+      "Propuesta para el encargo: Isidora puede pedir una remuneración o un adelanto. La compra del Sillón ya corre a cargo del Coro en S00; el pago a los PJ no está establecido.",
+      "No hacer del Coro su acreedor ni afirmar que Mara la reclutó por sus deudas: son conexiones nuevas que no se han solicitado ni aprobado.",
+      "La pertenencia confirmada al Coro no determina rango, recursos, iniciación ni conocimiento del Sillón, Elvira o los riesgos.",
+      "Su competencia documental requiere fuentes y tiempo. No identifica automáticamente artefactos, conjuros o secretos del hotel.",
+      "La aventura prevé violencia y aislamiento: su fragilidad invita a observar, cooperar, negociar y buscar una retirada. No se modifica la aventura ni se fijan desenlaces.",
+      "Alan e Isidora tienen motivación económica y capacidades de investigación. Es una coincidencia válida: experimento biomédico frente a documentación, trato discreto y farol.",
+      "Póker como Profesión adicional y la amplitud de Bibliotecaria requieren acuerdo del DJ; no certificarlos mediante la suma de puntos."
+    ]
+  },
+  "mechanics": {
+    "characteristics": {
+      "fortaleza": 3,
+      "reflejos": 4,
+      "voluntad": 6,
+      "intelecto": 7
+    },
+    "characteristic_aspects": {
+      "fortaleza": "Vida sedentaria",
+      "reflejos": "Gestos medidos",
+      "voluntad": "No mostrar el apuro",
+      "intelecto": "Memoria de catálogo"
+    },
+    "milestones": [
+      "Se formó como bibliotecaria y aprendió a rastrear referencias difíciles.",
+      "Empezó a jugar al póker por las noches sin contarlo en el trabajo.",
+      "Pidió dinero prestado para cubrir pérdidas y acabó con grandes deudas.",
+      "Decidió buscar ingresos en negocios turbios para poder pagar."
+    ],
+    "hidden_milestones": [],
+    "omitted_basic_categories": [],
+    "skills": [
+      {
+        "name": "Cargar cajas de libros",
+        "category": "physical",
+        "score": 2,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ],
+        "narrative_reason": "Esfuerzo cotidiano; no es una atleta."
+      },
+      {
+        "name": "Ponerse a cubierto",
+        "category": "combat",
+        "score": 1,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ],
+        "narrative_reason": "Rudimentos defensivos propuestos; la violencia es una debilidad."
+      },
+      {
+        "name": "Negociar con educación",
+        "category": "interaction",
+        "score": 6,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ],
+        "narrative_reason": "Pedir información y acordar condiciones sin llamar la atención."
+      },
+      {
+        "name": "Leer los rostros",
+        "category": "perception",
+        "score": 7,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ],
+        "narrative_reason": "Observación muy destacada propuesta a partir del póker; no equivale a leer mentes."
+      },
+      {
+        "name": "Cara de póker",
+        "category": "subterfuge",
+        "score": 7,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ],
+        "narrative_reason": "Disimular intención y sostener un farol es su principal fortaleza propuesta."
+      },
+      {
+        "name": "Ratón de biblioteca",
+        "category": "culture",
+        "score": 6,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ],
+        "narrative_reason": "Amplia cultura por lecturas; no sustituye conocimientos especializados ni Ocultismo."
+      },
+      {
+        "name": "Bibliotecaria",
+        "category": "profession",
+        "score": 6,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-professions",
+          "manual-librarian"
+        ],
+        "narrative_reason": "Localizar información, manejar catálogos y archivos e identificar referencias de obras."
+      },
+      {
+        "name": "Lecturas ocultistas",
+        "category": "occultism",
+        "score": 1,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-quote_drama"
+        ],
+        "narrative_reason": "Ocultismo 1 conservado por Iván; el origen por lecturas sigue propuesto. La habilidad arcana se adquiere por separado."
+      },
+      {
+        "name": "Póker",
+        "category": "profession",
+        "score": 3,
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-professions"
+        ],
+        "narrative_reason": "Técnica de juego competente, separada del farol y de la percepción; no garantiza ganancias. Redistribución aprobada por Iván: un punto pasa a Susurros."
+      },
+      {
+        "name": "Susurros",
+        "category": "arcana",
+        "score": 1,
+        "player_summary": "Introduce una idea simple en alguien que veas.\nDebe ser creíble; el objetivo puede resistirse.",
+        "narrative_reason": "Herramienta inicial aprobada por Iván para aportar opciones sin centrarse en combatir; adquisición narrativa pendiente de concretar.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-arcane",
+          "manual-magic",
+          "manual-arcane-options",
+          "manual-arcane-use",
+          "manual-arcane-resistance"
+        ]
+      }
+    ],
+    "quote": "Solo necesito recuperar lo mío.",
+    "drama": 5,
+    "complication": "Deudas de juego que su sueldo no puede cubrir.",
+    "derived": {
+      "aguante": 6,
+      "resistencia": 18,
+      "defensa": 11,
+      "iniciativa": 7,
+      "entereza": 9,
+      "estabilidad_mental": 27,
+      "bonificacion_dano_distancia": 0,
+      "bonificacion_dano_cuerpo_a_cuerpo": 1,
+      "degeneracion": 0
+    },
+    "section_refs": {
+      "characteristics": [
+        "manual-characteristics"
+      ],
+      "milestones": [
+        "manual-milestones"
+      ],
+      "skills": [
+        "manual-skills",
+        "manual-skill-categories",
+        "manual-skill-functions",
+        "manual-professions",
+        "manual-librarian",
+        "manual-skill-arcane",
+        "manual-magic",
+        "manual-arcane-options",
+        "manual-arcane-use",
+        "manual-arcane-resistance"
+      ],
+      "quote_drama": [
+        "manual-quote_drama"
+      ],
+      "derived": [
+        "manual-quote_drama",
+        "manual-derived",
+        "manual-health"
+      ]
+    },
+    "gm_approvals": [
+      {
+        "decision": "arcane_skill",
+        "approved": true,
+        "approved_by": "Iván",
+        "date": "2026-12-07",
+        "scope": "Susurros 1; Póker 4 a 3; resumen público en la zona arcana.",
+        "reason": "Petición expresa de incorporar la opción propuesta a la ficha.",
+        "source": "Susorros y el Signo de Koh me gusta. Ponlos en su ficha y un resumen entendible de qué hace, ya que no van a tener más, en la zona  de arcano."
+      }
+    ]
+  },
+  "rules_references": [
+    {
+      "id": "manual-concept",
+      "rule": "concept",
+      "label": "Concepto y enfoque",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 19,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-characteristics",
+      "rule": "characteristics",
+      "label": "Características y rasgos",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 20,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-milestones",
+      "rule": "milestones",
+      "label": "Hitos",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 21,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skills",
+      "rule": "skills",
+      "label": "Habilidades",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 22,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-quote_drama",
+      "rule": "quote_drama",
+      "label": "Cita y Drama",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 28,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-derived",
+      "rule": "derived",
+      "label": "Puntuaciones derivadas y complicación",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 29,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-health",
+      "rule": "health",
+      "label": "Resistencia",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 54,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-equipment",
+      "rule": "equipment",
+      "label": "Equipo",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 63,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-categories",
+      "rule": "skills",
+      "label": "Categorías básicas de habilidades",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 23,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-functions",
+      "rule": "skills",
+      "label": "Funciones de las categorías",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 25,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-professions",
+      "rule": "skills",
+      "label": "Profesiones nuevas y Ocultismo",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 28,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-librarian",
+      "rule": "skills",
+      "label": "Bibliotecario: ejemplos de usos",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 26,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-examples",
+      "rule": "skills",
+      "label": "Ejemplos de habilidades",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 24,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-magic",
+      "rule": "magic",
+      "label": "Magia y habilidades arcanas",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 186,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-arcane",
+      "rule": "skills",
+      "label": "Habilidades arcanas",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 28,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-arcane-options",
+      "rule": "magic",
+      "label": "Susurros y Signo de Koth",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 194,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-arcane-use",
+      "rule": "magic",
+      "label": "Usos menores e intermedios y coste mental",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 187,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-arcane-resistance",
+      "rule": "magic",
+      "label": "Resistencia a habilidades arcanas",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 189,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-arcane-duels",
+      "rule": "magic",
+      "label": "Duelos de poderes",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 190,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    }
+  ],
+  "rules_engine": {
+    "authority": "gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "source_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "source_status": "available_hash_matches",
+    "checked_at": "2026-12-07T14:47:10+00:00"
+  },
+  "cult": {
+    "id": "faction-coro-ultima-escena",
+    "name": "El Coro de la Última Escena",
+    "player_name": "El Coro de la Última Escena",
+    "relationship": "Miembro confirmado por Iván; relación individual y condiciones por desarrollar.",
+    "campaign_decision": "Iván, 2026-12-07: «Isidora y sí, es del coro para la partida del hotel»."
+  },
+  "adventure": {
+    "id": "aventura-hotel-alvarez-honesto",
+    "requirements": [],
+    "fit_notes": [
+      "Búsqueda documental, percepción y negociación permiten contribuir sin combatir.",
+      "La necesidad de dinero puede motivar negociar un trabajo; no concede remuneración.",
+      "Conocimiento previo del hotel y del objeto sin determinar; no se filtran secretos a las vistas públicas."
+    ],
+    "reference_paths": [
+      "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/aventura.md",
+      "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/decisiones-y-fuentes-v2.md",
+      "sistemas/cultos-innombrables/tareas/integracion-encargo-sillon/integracion-narrativa.md"
+    ]
+  },
+  "party": {
+    "reference_character_ids": [
+      "pc-alan"
+    ],
+    "complementarity_notes": [
+      "Isidora aporta documentación y farol; Alan aporta investigación biomédica."
+    ],
+    "overlap_notes": [
+      "Ambos buscan dinero y saben observar e investigar. No exige cambiar ninguno de los conceptos.",
+      "Ambos evitan preferiblemente la violencia; faltan los demás conceptos para evaluar el grupo completo."
+    ]
+  },
+  "decisions": [
+    {
+      "id": "scope-01",
+      "status": "confirmed_by_ivan",
+      "date": "2026-12-07",
+      "value": "Isidora, jugadora Paula, miembro del Coro para la partida del hotel.",
+      "source": "Mensaje inicial y respuesta expresa de Iván en este chat."
+    },
+    {
+      "id": "occultism-01",
+      "status": "proposed_pending_answer",
+      "value": "Ocultismo 1 por lecturas, sin poderes.",
+      "reason": "Cubre la categoría básica sin introducir una excepción a 0; la pertenencia al culto no prueba estos conocimientos.",
+      "rule_refs": [
+        "manual-skills",
+        "manual-skill-categories",
+        "manual-quote_drama",
+        "manual-derived"
+      ],
+      "superseded_by": "arcane-approved-20261207"
+    },
+    {
+      "id": "profession-poker",
+      "status": "gm_review",
+      "value": "Póker 4 como Profesión adicional.",
+      "reason": "Separar técnica del juego de farol y observación; el manual deja nuevas profesiones al DJ.",
+      "rule_refs": [
+        "manual-skill-categories",
+        "manual-skill-functions",
+        "manual-professions"
+      ],
+      "superseded_by": "arcane-approved-20261207"
+    },
+    {
+      "id": "debt-details",
+      "status": "pending",
+      "value": "Importe, acreedores, vencimientos y límites sin fijar."
+    },
+    {
+      "id": "attribute-fortaleza",
+      "status": "proposed",
+      "field": "mechanics.characteristics.fortaleza",
+      "value": 3,
+      "aspect": "Vida sedentaria",
+      "reason": "Capacidad física ordinaria; no se presupone entrenamiento atlético.",
+      "rule_refs": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "id": "attribute-reflejos",
+      "status": "proposed",
+      "field": "mechanics.characteristics.reflejos",
+      "value": 4,
+      "aspect": "Gestos medidos",
+      "reason": "Coordinación algo superior a la media, sin atribuir a los naipes pericia de combate.",
+      "rule_refs": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "id": "attribute-voluntad",
+      "status": "proposed",
+      "field": "mechanics.characteristics.voluntad",
+      "value": 6,
+      "aspect": "No mostrar el apuro",
+      "reason": "Aplomo propuesto para sostener presión social. La deuda no implica una Voluntad baja.",
+      "rule_refs": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "id": "attribute-intelecto",
+      "status": "proposed",
+      "field": "mechanics.characteristics.intelecto",
+      "value": 7,
+      "aspect": "Memoria de catálogo",
+      "reason": "Memoria y capacidad de relacionar referencias como rasgo sobresaliente propuesto.",
+      "rule_refs": [
+        "manual-characteristics"
+      ]
+    },
+    {
+      "id": "biography-01",
+      "status": "proposed",
+      "value": "Los cuatro hitos, cita y complicación de esta revisión son propuestas para Paula e Iván.",
+      "rule_refs": [
+        "manual-milestones",
+        "manual-quote_drama",
+        "manual-derived"
+      ]
+    },
+    {
+      "id": "arcane-approved-20261207",
+      "status": "approved_by_ivan",
+      "date": "2026-12-07",
+      "source": "Susorros y el Signo de Koh me gusta. Ponlos en su ficha y un resumen entendible de qué hace, ya que no van a tener más, en la zona  de arcano.",
+      "scope": "Solo esta capacidad, redistribución y explicación; el resto del borrador conserva su estado.",
+      "changes": {
+        "add_arcana": {
+          "name": "Susurros",
+          "score": 1,
+          "player_summary": "Introduce una idea simple en alguien que veas.\nDebe ser creíble; el objetivo puede resistirse."
+        },
+        "reallocate_skill": {
+          "name": "Póker",
+          "from": 4,
+          "to": 3
+        },
+        "occultism": 1,
+        "total_skill_points": 40,
+        "degeneration": 0
+      },
+      "rule_refs": [
+        "manual-skills",
+        "manual-skill-categories",
+        "manual-skill-arcane",
+        "manual-magic",
+        "manual-arcane-options",
+        "manual-arcane-use",
+        "manual-arcane-resistance"
+      ],
+      "predecessor": {
+        "path": "personaje-v1.json",
+        "sha256": "9e18799eb0be3fe934d0c7563b572d4c9b5ae2b6494cb0f468ac5a907de77708"
+      }
+    }
+  ],
+  "document_revisions": [
+    {
+      "revision": 1,
+      "date": "2026-12-07",
+      "status": "gm_review",
+      "outputs": [
+        "ficha-isidora-v1.pdf",
+        "introduccion-jugador-v1.md",
+        "dossier-dj-v1.md",
+        "revision-v1.md",
+        "validacion-v1.json"
+      ],
+      "note": "Borradores locales para revisión. No constituyen exportación aprobada ni hechos jugados."
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-07",
+      "status": "gm_review",
+      "predecessor": "personaje-v1.json",
+      "outputs": [
+        "ficha-isidora-v2.pdf",
+        "introduccion-jugador-v2.md",
+        "dossier-dj-v2.md",
+        "revision-v2.md",
+        "validacion-v2.json",
+        "entrega-v2.json"
+      ],
+      "note": "Iván aprueba Susurros 1, redistribución y resumen en el espacio arcano. La revisión no aprueba los otros elementos del personaje."
+    }
+  ],
+  "player": {
+    "id": "player-paula",
+    "name": "Paula",
+    "assignment_status": "confirmed_by_ivan",
+    "assigned_on": "2026-12-07",
+    "source": "Iván: «pertenece a la jugadora Paula»."
+  },
+  "context": {
+    "audience": "game_master_review",
+    "system_family": "Hitos",
+    "universe_id": null,
+    "campaign_id": null,
+    "branch_id": null,
+    "branch_note": "Hotel Álvarez; campaña y rama de juego sin confirmar. No se aplica canon.",
+    "party_state": "Segundo personaje: Isidora (Paula); Alan (Joan Carles) ya tiene borrador.",
+    "date": "2026-12-07",
+    "revision": 1,
+    "approval_state": "Nombre, jugadora, culto y partida confirmados; desarrollo y mecánica propuestos."
+  },
+  "dependencies": [
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/aventura.md",
+      "sha256": "0c996a60ed75e429cfbd6171d6ab7d46e1403c4a5ba7b793bf0eb1cca1fa7758"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/decisiones-y-fuentes-v2.md",
+      "sha256": "deca2957529bbb06bf49dad99079860a456624cc99629f96244879929f5e80ce"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/integracion-encargo-sillon/integracion-narrativa.md",
+      "sha256": "2d108288af41cf783d2782c3b847a649cf8c71aeacfce8e96f908c79c4b5fdee"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/personaje.json",
+      "sha256": "690415130ba65f6752e4d33372ad602be32a5537218078febbec8b23d148dc2d"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/fuentes/hoja-oficial.pdf",
+      "sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26"
+    },
+    {
+      "path": "tools/characters.py",
+      "sha256": "2c42fede2b3e7ebcb10fcf00c247e9fdd107da495eda0f3a7fcf7cba6ca47523"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/hechizos-ocultismo-1/propuesta.md",
+      "sha256": "90857dcb1c62493817a86a46fb169abdf72f4cc7644477fd835041f7512e2908"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/hechizos-ocultismo-1/referencias-aplicacion.json",
+      "sha256": "ed18c97aa8d2aee325fed7a4a2d19144ac127d74460f5ca944891023ad1549b0"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/hechizos-ocultismo-1/evidencia/manual-es-p194.json",
+      "sha256": "9d9bc43c4cf03d1e273703dbc9cd365e63e06c71696c3072fd225d1620c4b68c"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/hechizos-ocultismo-1/evidencia/manual-es-p187.json",
+      "sha256": "1f1126f7f7256515de771f6336faaa879abe6b04e5ea5f7948abd0902f62d397"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/hechizos-ocultismo-1/evidencia/manual-es-p189.json",
+      "sha256": "87543f4468629022746a44766f973175b9d7fd0a78a9feaff2e7068415f20d94"
+    }
+  ]
+}

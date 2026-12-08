@@ -1,0 +1,69 @@
+{
+  "revision": 1,
+  "date": "2026-12-07",
+  "character_id": "pc-alan",
+  "audience": "game_master_review",
+  "status": "draft_pending_game_master_and_player_review",
+  "rules_engine": {
+    "authority": "gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "source_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "source_status": "available_hash_matches",
+    "checked_at": "2026-12-07T13:58:51+00:00"
+  },
+  "artifacts": {
+    "concepto-original.md": "5304e682025bfda86e6fdeae20d39e91f0f361b2526f4e43fe037888bd00c41a",
+    "dossier-dj-v1.md": "ea035913e19f6501bc74e8f589af3c0f637ff34fbaa1d4d4d69885549e33979e",
+    "evidencia-reglas-v1.json": "8991d3f112edf8a898fcb27638624f7d676924ea613c0f884d122bc8195e7150",
+    "ficha-alan-v1.pdf": "1123b8869a207773d4fbd6aca9bcdc39f58274b6cb7cbf18ae7f7c3ee6123c1d",
+    "introduccion-jugador-v1.md": "32232d0a5bf68e5bb63c8fdc68933dce0d6cacbef3de4c41f34ad317b1b85107",
+    "personaje.json": "323e1d744bf0a7e80fdc3302fd8f2da3dcafcec55cbd22c2f5f9bfca8d0d95a2",
+    "revision-v1.md": "3d40870e947d8945b7bfbc3302c56ad06a5d9b99f1bf23d538b693ad38be1e47",
+    "validacion-v1.json": "a0216b3cc740335f676b459ef960976b4c6e08f6fcaa69158d3823efe4d8aed2"
+  },
+  "dependencies": [
+    {
+      "path": "tools/characters.py",
+      "sha256": "15f27a11ed2f3ee2f81502389d23d130adfde178843d89aee4c3aeb9f3e25b18"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/fuentes/hoja-oficial.pdf",
+      "sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/fuentes/PROVENIENCIA.json",
+      "sha256": "374b9174c31a087289c096a90e2338b2559ffb197513fad29c103784d8197f25"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/aventura.md",
+      "sha256": "0c996a60ed75e429cfbd6171d6ab7d46e1403c4a5ba7b793bf0eb1cca1fa7758"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/decisiones-y-fuentes-v2.md",
+      "sha256": "deca2957529bbb06bf49dad99079860a456624cc99629f96244879929f5e80ce"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
+      "sha256": "b496b32c990951d41b996c9c6ed613f0dbde380c102461c7d7004e57c8ce801c"
+    }
+  ],
+  "checks": {
+    "budget_characteristics": 20,
+    "budget_skills": 40,
+    "basic_categories": 8,
+    "validation_errors": 0,
+    "pdf_pages": 1,
+    "pdf_fields": 226,
+    "pdf_widgets": 226,
+    "expected_form_values_checked": 37,
+    "field_and_widget_values_match": true,
+    "updated_appearances_present": true,
+    "original_concept_hash_matches": true,
+    "player_text_and_metadata_review": "Sin secretos del hotel ni texto privado del DJ.",
+    "visual_review": "Página completa inspeccionada; legible y sin recortes ni solapamientos.",
+    "render_sha256": "e61ecbbb06cb908abbaa05c8e3d0b8b5d6d714791b4beca68e7763cf441246f7",
+    "independent_audit": false,
+    "player_export_performed": false
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:42:05+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 193,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Interrogar a los muertos\nEl poseedor de esta habilidad arcana tiene el don (o la mal-\ndición) de poder escudriñar entre las últimas vivencias de un \nmuerto. El cadáver deberá permanecer fresco para poder sa-\ncar algo en claro, y esta tarea resultará más difícil cuanto más \ntiempo haya transcurrido desde el momento de la muerte. \nCuando se utiliza esta habilidad arcana se corre el riesgo de \nque la mente del muerto se apodere del cuerpo del vivo.\nIntuición mi-go\nTal vez como resultado de un experimento mi-go o de un de-\nsignio cósmico, el personaje tiene una intuición innata hacia \nlas criaturas conocidas como mi-go y su tecnología. Podrá co-\nmunicarse más fácilmente con tales seres o, al menos, enten-\nderlos. Comprenderá su tecnología a un nivel básico e incluso \npodría reproducir uno de sus artefactos a partir de un modelo \no reconstruirlo a partir de sus fragmentos.\nLeer las estrellas\nEllos llegaron de las estrellas y de ellas puede aprenderse \nsobre su origen e intenciones. Ellas reflejan ciclos cósmicos \nde inmenso poder y dictan designios que ellos deben acatar. \nLas estrellas advierten y enseñan, a quien pueda entender-\nlas, qué ha ocurrido y qué ocurrirá. Esta habilidad permite \naveriguar información sobre los Mitos a partir de la obser-\nvación del cielo nocturno, determinar las mejores fechas \npara todo tipo de circunstancias (no solo rituales mágicos) \ny advierte sobre los grandes acontecimientos futuros rela-\ncionados con los Mitos.\nLeer la telaraña del caos\nEl personaje que use este poder tiende a ver patrones en con-\nfiguraciones aparentemente caóticas o azarosas, lo que le per-\nmite obtener respuestas a algunas preguntas. A esto lo llaman \nmirar «la telaraña», ya que todo está conectado con todo, aun-\nque en realidad parezca caos y azar. Las respuestas raramente \nson precisas, puesto que no ven el objeto de la búsqueda en sí, \nsino sus conexiones en la telaraña. Por tanto, tienden a ser li-\ngeramente vagas e interpretables. Esta habilidad se manifiesta \nde diferente manera en diferentes personas, y cada uno tiene \nuna forma de enfocarla. En su vertiente más primitiva, puede \nusarse mirando los montones de hojas que arrastre el viento \no los posos del té, pero también es habitual revisar páginas y \nrecortes de libros y periódicos de manera compulsiva, mien-\ntras que otros usan la estática de una televisión antigua o una \nradio de onda corta, o hacen zapping a velocidades vertigino-\nsas. Es común que, cuando se ritualiza este poder, el cultista \ndibuje inmensas formas fractales.\nLlamada al infinito\nPermite atraer a un ser de más allá de nuestro tiempo y espa-\ncio. En la mayoría de casos el ser que escucha la llamada no \ndepende del personaje, aunque puede tratar de llamar a un \ntipo específico en la medida que conozca qué tipos de seres \npuede encontrar y cómo atraerlos. Por otro lado, llamarlo no \ngarantiza que sea amistoso o que vea al personaje como algo \nmás que un apetitoso bocado. Habrá que usar otra habilidad \npara lograr controlarlo o someterlo.\nMaldición de Ghatanothoa\nEn algunos textos del Necronomicón se dice que quien con-\ntemplaba a Ghatanothoa quedaba paralizado o convertido en \npiedra, aunque seguía vivo…, pues a Ghatanothoa le gusta \ndevorar víctimas vivas. También se menciona que a algunos \nde sus adoradores les fue concedido el poder de paralizar para \nque pudieran llevar más sacrificios a presencia de Ghatano-\nthoa. Esta habilidad arcana permite paralizar a alguien, lo que \nreduce temporalmente su característica de Reflejos. Según el \npoder de quien lo emplee podrán conseguirse efectos muy di-\nferentes, desde ralentizar a la víctima durante unos segundos \nhasta convertirlo en piedra. En cualquier caso, esta parálisis \nno mata a la persona.\nMarca de Innsmouth\nEl personaje lleva en su sangre la herencia del pueblo de Da-\ngon, lo que lo dota de manera innata de ciertas capacidades. \nGracias a su herencia, el personaje podrá comunicarse con \ncriaturas marinas, especialmente con las de los Mitos, y se \ndesenvolverá de una manera natural en el medio acuático, \naguantará la respiración más tiempo del normal y se moverá \ncon mayor rapidez. Incluso podrá desarrollar branquias y no \nverse afectado por la presión y la oscuridad de las profundida-\ndes abisales. En sus sueños recibirá noticias lejanas de R’lyeh, \nquién sabe si del mismísimo Cthulhu o de los propios profun-\ndos. A cierto nivel, su lazo con el pueblo de estas criaturas le \nservirá para invocarlos, incluyendo a sus mayores, como Pa-\ndre Dagon y Madre Hydra.\nMelodía infernal\nEsta habilidad permite producir una melodía de una natura-\nleza inquietante y terrible, ya sea mediante un canto blasfe-\nmo o un instrumento maldito. Su sonido induce en quienes \nla escuchan una suerte de éxtasis que anula su voluntad y les \nprovoca la sensación de estar en un sueño o pesadilla en el que \nno controlan sus actos, lo que los lleva a la locura.\nMirada de entropía\nCon esta habilidad arcana, todo aquello que se mire comen-\nzará a envejecer a una velocidad vertiginosa. La esperanza de \nvida de la víctima se reducirá según se vuelva más vieja.\nOjos de gato\nCon esta capacidad su poseedor tiene un vínculo especial \ncon los gatos y otros felinos. El cultista podrá comunicarse \ncon estos animales, que sentirán una verdadera empatía ante \nquien parece capaz de comprenderlos, pero esto no significa \nque vayan a obedecerlo a ciegas. También puede usarse para \natraer a estos animales y, a ciertos niveles, copiar sus aptitu-\ndes más señaladas: visión en la oscuridad, equilibrio, rapidez, \netcétera. Con un grado de poder suficiente el personaje po-\ndría incluso burlar a la muerte recurriendo a sus siete vidas \nde gato.\n191",
+    "characters_total": 5679
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

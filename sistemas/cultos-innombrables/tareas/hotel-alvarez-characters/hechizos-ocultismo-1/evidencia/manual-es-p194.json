@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:42:20+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 194,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Ojos del abismo\nCuando un personaje emplea este poder, cualquiera que mire \na sus ojos podrá ver reflejos, sombras o perfiles de más allá de \nlos abismos del tiempo y el espacio, de lugares y criaturas in-\nconcebibles. Esta visión puede resultar enloquecedora y des-\nquiciante. En términos de juego, esta habilidad arcana puede \nservir para intimidar, hipnotizar o aterrorizar.\nOfuscación de Yig\nYig concede a sus adoradores, ya sean humanos u hombres \nserpiente, la bendición de la mentira y el engaño. Con ella \npuede crearse la ilusión de poseer otro aspecto. De hecho, los \nhombres serpiente lo emplean para hacerse pasar por huma-\nnos. Más allá de cambios de aspecto tan radicales, tiene efec-\ntos mucho más sutiles aunque no menos útiles. Por ejemplo, \npermite modificar los rasgos y el tono de voz para facilitar la \nmentira, una voz firme, sin tono de duda, serena y franca…, \nen definitiva, la apariencia de ser de toda confianza.\nPasadizo de Yog-Sothoth\nEste poder permite que su poseedor se desplace entre lugares \nlejanos de este universo. Puede emplearse para viajar largas \ndistancias, solo o en compañía, pero a niveles más poderosos \npuede incluso servir para moverse distancias pequeñas en el \ntiempo además de en el espacio. Sin embargo, puede llegar a \nser extremadamente peligroso por dos razones. La primera es \nque hay criaturas que existen en los intersticios del espacio y \ntiempo dispuestas a cazar a quien viaje por ellos o a colarse \nen el universo material para alimentarse. La segunda es que el \nviajero podría perderse.\nSalvaguarda contra lo arcano\nBajo este nombre se engloba una serie de rituales de pro-\ntección que pueden ayudar al cultista a evitar que criatu-\nras o poderes sobrenaturales o relacionados con los Mitos \nlo dañen. Además, permiten crear lugares infranqueables \npara ciertas criaturas y revertir otros efectos arcanos no \npermanentes.\nSentir lo arcano\nEsta habilidad actúa como una especie de detector de lo sobre-\nnatural. La persona que la posee podrá tener presentimientos \nde que algo determinado tiene una esencia sobrenatural, ya \nsea mediante espasmos, tics, cambios en el ritmo de los latidos \ndel corazón, etcétera. Puede utilizarse un tipo de objeto como \nfoco de la habilidad, como una vara de zahorí o una baraja de \ncartas. En estos casos, aunque sea el personaje quien posee el \npoder, el aviso se manifestará a través del objeto, por ejemplo, \ncon movimientos de la vara en una determinada dirección o \nciertos resultados de las cartas.\nSigno de Koth\nEste signo, que se hace con la mano, impone la voluntad de \nquien lo ejecuta para cerrar una puerta o acceso, incluyendo \nportales mágicos, o para negar el acceso a algo o alguien, por \nlo que también sirve para expulsar criaturas de los Mitos.\nSigno de Voor\nEsta capacidad dota al personaje de una percepción sobrena-\ntural que le permite atisbar el entramado oculto del universo. \nPuede utilizarse para ver cosas invisibles o descubrir la verda-\ndera naturaleza de seres disfrazados mágicamente. También \nsirve para seguir rastros mágicos o tener impresiones sobre el \npasado o el futuro de objetos o personas.\nSigno rojo de Shude’Mell\nEsta habilidad da al personaje el poder de dañar a otros a dis-\ntancia, solo con desearlo, pero siempre que pueda verlos. El \npoder permite causar dolor hasta el punto de que se provo-\nquen heridas reales, por lo que solo afecta a seres vivos que \npuedan sentir dolor. Si por alguna razón este poder se des-\ncontrola (por ejemplo, por una pifia), el daño podría volverse \ncontra quien esté ejecutándolo.\nSoñador\nAlgunas personas tienen una conexión especial con las Tierras \ndel Sueño, ya sea por haber realizado un pacto con una cria-\ntura de ese mundo, tener un antepasado nativo, haber nacido \nallí o haber nacido bajo el influjo de una alineación estelar es-\npecial. En nuestro mundo, este poder sirve para intentar en-\ntrar mientras se duerme, de forma voluntaria, en las Tierras \ndel Sueño. Una vez allí, este poder permite realizar práctica-\nmente cualquier cosa imaginable. No solo puede usarse para \nviajar rápidamente y de forma segura de un lugar o tiempo \na otros, también puede emplearse para alterar las Tierras del \nSueño, creando o destruyendo lugares, objetos o criaturas, o \npara despertarse en el mundo real para escapar de las Tierras \ndel Sueño. Este poder también puede usarse como habilidad \nde combate, en vez de la normal, contra habitantes de las \nTierras del Sueño, ya sea allí o en el mundo real, con la ven-\ntaja de que su naturaleza es arcana en vez de física. Aquellos \nque alcanzan la maestría en este don pueden tratar de portar \nobjetos con ellos de un mundo a otro sin necesidad de recu-\nrrir a un portal.\nSusurros\nEl personaje puede introducir una idea en la mente de otra \npersona que esté viendo con solo pensarla. Si el hechizo fun-\nciona, el objetivo tomará la idea como suya y actuará en con-\nsecuencia. Este poder funciona mejor cuanto más sencilla es \nla idea o cuanto más verosímil resulta para la víctima, por lo \nque es muy difícil introducir «órdenes» que el sujeto no estaría \ndispuesto a hacer de por sí o hacerle creer cosas imposibles. Un \nejemplo de uso menor de este poder sería implantar la idea de \nque el sujeto tiene que ir a comprar al supermercado. Un uso \nintermedio podría ser implantar en una persona muy deprimi-\nda la idea de que el suicidio puede ser la solución a sus proble-\nmas. Un ejemplo de uso mayor sería que creyera que tiene el \ncuerpo lleno de insectos y que debe extraerlos con algo afilado.\nTentáculos de súcubo\nEste poder consiste en afectar a la percepción de los demás sin \ncambiar lo que están viendo. Más que una ilusión, es algún \n192\n192",
+    "characters_total": 5675
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

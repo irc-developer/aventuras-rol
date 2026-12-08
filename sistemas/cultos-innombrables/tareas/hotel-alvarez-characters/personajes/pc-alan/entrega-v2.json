@@ -1,0 +1,76 @@
+{
+  "revision": 2,
+  "date": "2026-12-07",
+  "character_id": "pc-alan",
+  "status": "draft_pending_game_master_and_player_review",
+  "predecessor": {
+    "path": "entrega-v1.json",
+    "sha256": "fa5e29513e76a15374adc69c50749439bdb325f0f74b83f674c5cbc67ef02d8f"
+  },
+  "artifacts": {
+    "personaje.json": "b34cb8ec6241469cfc7658064af4555b3aef33717b8337334f9aaabc5b26e0f9",
+    "personaje-v1.json": "323e1d744bf0a7e80fdc3302fd8f2da3dcafcec55cbd22c2f5f9bfca8d0d95a2",
+    "ficha-alan-v2.pdf": "88f71c267e3cb1dcf8bfdb62e7b91be29a6692bdaf6fd25260a13fbdbb0c30bc",
+    "introduccion-jugador-v2.md": "2ada98c921cbc2d3c8beeae4d5a1a7d6c1108c61d5426c3edc2116b178863237",
+    "dossier-dj-v2.md": "07880d03d593a2b779ed684095bf52709f251024710d4fd77f12eb3eb453bc42",
+    "validacion-v2.json": "b2bcfb5fa20eee05b3964a2e83cc0a0b889f2bece6d840d55b06f42e1abfb6be",
+    "revision-v2.md": "53a3110fafbb1bd03a81ccfc0f15f65630f452f7c1627b23c044888d1c298be6",
+    "concepto-original.md": "5304e682025bfda86e6fdeae20d39e91f0f361b2526f4e43fe037888bd00c41a"
+  },
+  "dependencies": [
+    {
+      "path": ".agents/skills/crear-personaje/SKILL.md",
+      "sha256": "8a43809f0485ad6f49aeaf043b6616175d28c12bab107680807e3d37b7da6adc"
+    },
+    {
+      "path": "tools/characters.py",
+      "sha256": "736f1570c2c1d9631741b47d13bfb588cd07866aeec73b88a6053e6e4056571d"
+    },
+    {
+      "path": "tests/test_characters.py",
+      "sha256": "9726b4aa3a90f3663af571fbf4bbc5fe299e460188c91c4430047e0cac194aee"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/fuentes/hoja-oficial.pdf",
+      "sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/REGENERAR-FICHA.md",
+      "sha256": "2dae785d9de55d6e9b0b3eb6b4a91d840b580c6bd1b65cc7911dd5cbef0beac1"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/AJUSTES-FICHA.md",
+      "sha256": "c99da42a7082fac28e51de3779b023360bc1cc007c13d61cd6e0bc222b6bd8cb"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/ANALISIS-FICHA-OFICIAL.md",
+      "sha256": "459c3b1e30129f6e75c136c4e2cab0e65c18697841764aefa77465c73e883485"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/integracion-encargo-sillon/integracion-narrativa.md",
+      "sha256": "2d108288af41cf783d2782c3b847a649cf8c71aeacfce8e96f908c79c4b5fdee"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/recuperacion-culto-empresa-influencers/archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+      "sha256": "9830573d311ea23448f2e72dd6ad783d9e33fe02c64d830f664e7b0fb56212e0"
+    }
+  ],
+  "checks": {
+    "skill_validation": "passed",
+    "character_tests_passed": 20,
+    "mechanics_unchanged": true,
+    "validation_errors": 0,
+    "pdf_pages": 1,
+    "pdf_fields": 226,
+    "pdf_widgets": 226,
+    "header_rectangles": "original_above_lines",
+    "cult": "El Coro de la Última Escena",
+    "extra_skill_icon_category": "profession",
+    "visual_review": "passed",
+    "render_sha256": "b3f0c00a70551cef880f2ded7465e557ce4362b3727b1500f0529e658e91ab18",
+    "revision_one_preserved": true,
+    "source_template_unchanged": true,
+    "original_concept_unchanged": true,
+    "player_export_performed": false
+  }
+}

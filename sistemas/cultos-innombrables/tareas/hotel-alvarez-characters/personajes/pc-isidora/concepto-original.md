@@ -1,0 +1,3 @@
+[6/12, 21:19] Paula Serrano: Holi! Te mando por aquí. Mi idea es interpretar a una bibliotecaria con grandes deudas por el juego\
+[6/12, 21:20] Paula Serrano: Desde fuera parece la persona más aburrida del mundo, pero por las noches juega al póker y está endeudada hasta las cejas jajajaja\
+[6/12, 21:20] Paula Serrano: Su motivación para meterse en negocios chungos es sacar dinero como sea para saldar sus deudas

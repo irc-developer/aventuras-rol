@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:41:57+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 186,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "L\nMAGIA\n’\nCAPITULO VII\nL\na magia y lo sobrenatural juegan un papel destacado en \nCultos Innombrables. En este capítulo describiremos \nlas diferentes formas en las que los poderes de los Mitos \npueden manifestarse. Los diferentes poderes y artilugios ofre-\ncidos en este capítulo deben tomarse siempre como ejemplos, \nno como una lista cerrada: el director de juego y los jugadores \nson libres de inventar los suyos propios. \nConjuros y  \nhabilidades arcanas\nLos personajes de Cultos Innombrables tienen acceso a pode-\nres incomprensibles para la mayoría de la gente, poderes que \na menudo se disfrazan con el aspecto de conjuros o fórmu-\nlas mágicas pero que son mucho más que eso: la capacidad \nde transgredir las leyes naturales que conocemos mediante \nconocimientos que van más allá de nuestra propia raciona-\nlidad. Se trata, en definitiva, de aplicar las verdaderas reglas \ndel universo, de este y de otros, que por definición no pueden \nser comprendidas completamente por la raza humana. De tal \nmodo, por el simple hecho de exponerse a ellas cualquier ser \nhumano puede terminar perdiendo todo nexo con la realidad \ny con su propia humanidad.\nEn términos de juego, los personajes pueden comenzar con \nuna o más capacidades sobrenaturales, que los capacitan para \nmanipular ciertas facetas de la realidad. Estas capacidades se \nagrupan en términos de juego bajo el término «habilidades \narcanas». El nombre de la habilidad arcana definirá su propia \nnaturaleza y la manera en que el personaje la interpreta, de \nforma que puede parecer magia para algunos, ciencia aliení-\ngena para otros o dones divinos para los demás.\nUSO DE LAS HABILIDADES ARCANAS\nTodas las capacidades mágicas, algunas de menor poder \ny otras indudablemente más poderosas, pueden usarse de \n184\n184",
+    "characters_total": 1775
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

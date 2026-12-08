@@ -1,0 +1,26 @@
+{
+  "revision": 3,
+  "date": "2026-12-07",
+  "character_id": "pc-alan",
+  "player_id": "player-joan-carles",
+  "player_name": "Joan Carles",
+  "assignment_status": "confirmed_by_ivan",
+  "character_status": "gm_review",
+  "predecessor": {
+    "path": "entrega-v2.json",
+    "sha256": "aea28a05ce131021cf68343c66d1c27f2f521db631d2f592a1c48dcd1e5a6626"
+  },
+  "artifacts": {
+    "personaje.json": "9592ce1b8382f75c042d8df47d66aae7005c8baee496f2b74c6fd086b438efb8",
+    "personaje-v2.json": "b34cb8ec6241469cfc7658064af4555b3aef33717b8337334f9aaabc5b26e0f9",
+    "validacion-v3.json": "0284069df338f164584f7de90a870d74e5ee7095bdf99bbc85db2aaf1bd67605",
+    "ficha-alan-v2.pdf": "88f71c267e3cb1dcf8bfdb62e7b91be29a6692bdaf6fd25260a13fbdbb0c30bc"
+  },
+  "checks": {
+    "assignment_saved": true,
+    "mechanics_unchanged": true,
+    "previous_revision_preserved": true,
+    "validation_errors": 0
+  },
+  "document_note": "Player assignment is stored in the structured character record. The official PDF has no player field; the existing v2 remains the current sheet."
+}

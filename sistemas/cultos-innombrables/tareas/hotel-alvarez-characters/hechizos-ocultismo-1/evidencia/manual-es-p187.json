@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:41:57+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 187,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "diversas formas. El efecto depende de la naturaleza de la \nhabilidad arcana que esté usándose y puede aplicarse en \ndiferentes intensidades. En términos de juego, cuando un \npersonaje trate de hacer uso de una habilidad arcana, el \ndirector de juego deberá determinar si se trata de un uso \nmenor, un uso intermedio o un uso mayor. Sea cual sea el \nnivel de uso, la habilidad arcana no puede emplearse fuera \nde aquellas posibilidades para las que fue concebida.\nUn uso menor implica una manipulación pequeña de la \nrealidad que puede resultar relativamente imperceptible, \npor lo que sus efectos podrían considerase una coinciden-\ncia, confundirse con un truco o interpretarse como un com-\nportamiento excéntrico del cultista. Usar una habilidad a \neste grado requiere superar una prueba de Voluntad más \n \na dificultad fácil. Esta acción provoca una pérdida de pun-\ntos de Estabilidad Mental en quien la realiza igual al resul-\ntado del dado m. Si un personaje activa un aspecto cuando \nrealiza un uso menor de una habilidad arcana sufrirá solo \nun punto de desequilibro (que quedará reducido a cero si \nsu Degeneración es 1 o mayor). Además, los que presencien \neste uso deberán realizar una prueba de Entereza a dificul-\ntad 10, y perderán un punto de Estabilidad Mental si fallan \ny nada si tienen éxito. Los personajes con Degeneración 1 \no mayor no tienen que hacer esta prueba ya que no pueden \nsufrir desequilibrio de contemplar usos menores de habili-\ndades arcanas.\nEstos son algunos ejemplos de usos menores:\n\tProvocar tanto daño físico o desequilibrio mental como el \ndado m a una persona a la que pueda verse directamente o \ntanto como el dado M a una persona en contacto físico.\n\tComunicarse verbalmente con criaturas no humanas o te-\nlepáticamente con seres humanos si se tiene contacto visual \ndirecto con el objetivo.\n\tTardar la mitad de lo normal en hacer una tarea habitual \npara el personaje o en recorrer una cierta distancia.\n\tPercibir si un objeto o lugar es mágico o si se ha usado ma-\ngia en un lugar en los últimos años.\n\tRealizar proezas físicas que están por encima de las capaci-\ndades naturales del personaje (romper una pared de ladrillo \nde un puñetazo, saltar o correr como un campeón olímpico, \naguantar la respiración durante quince minutos).\n\tDestruir o inutilizar un objeto pequeño de un material duro \n(como el hierro), mediano si es de un material menos con-\nsistente (como la madera) o provocar un fenómeno atmos-\nférico menor (como lluvia).\n\tAfectar a una persona o lugar pequeño (como una habi-\ntación), que el personaje pueda ver directamente, con un \naspecto temporal durante una escena.\n\tInducir a un personaje a realizar inmediatamente una ac-\nción que no reporte peligro para él ni sea contraria a sus \nprincipios morales (romper una carta que tiene en las ma-\nnos, decir que sí a una invitación para una fiesta o comerse \nun trozo de tarta que se le está ofreciendo).\n\tConvocar o controlar a una criatura que esté relativamente \ncerca, que como máximo provoque estupor (ver «Criaturas \nde los Mitos», página 162). Este uso no permite «traer» a la \ncriatura a través del espacio y el tiempo, sino solo atraer a \nuna criatura que pueda llegar en un tiempo razonable des-\nplazándose por sus propios medios.\nUn uso intermedio implica una manipulación de la reali-\ndad de manera evidentemente sobrenatural. Usar una ha-\nbilidad a este nivel requiere una prueba de Voluntad más \n a dificultad media y produce en quien la realiza una \npérdida de puntos de Estabilidad Mental igual al dado C, \naunque si se activa un aspecto al utilizarla el desequilibro \nsufrido será de dos puntos (reducidos por la Degeneración \ndel personaje del modo habitual). Quienes presencien un \nuso de este nivel deberán realizar una prueba de Entereza \na dificultad 12, y perderán el dado m si la fallan y un punto \nsi tienen éxito.\nEstos son algunos ejemplos de usos intermedios:\n\tProvocar daño físico o desequilibrio mental mM a una per-\nsona que pueda verse, CM si está en contacto físico o C has-\nta a diez personas que pueda verse directamente.\n\tEliminar una secuela temporal.\n\tComunicarse mentalmente con criaturas no humanas, \nsiempre que estén a la vista.\n\tInvocar, atar o expulsar criaturas que provoquen miedo (ver \n«Criaturas de los Mitos» en la página 162), aunque cada una \nde estas acciones requerirá su propia prueba y no todas tie-\nnen por qué realizarse con la misma habilidad arcana.\n\tTeletransportarse bajo ciertas condiciones, como haber es-\ntado previamente en el lugar de destino, tener una imagen \ndel mismo o que se dé una alineación estelar adecuada.\n\tVer cosas invisibles o percibir la verdadera naturaleza de \nalgo oculto bajo un disfraz mágico (ver «Duelo de poderes», \nen la página 188).\n\tRealizar proezas físicas impropias de un humano pero po-\nsibles en la naturaleza, tales como saltar como un puma, \naguantar la respiración como un delfín, etcétera.\n\tDestruir o inutilizar un objeto mediano de un material \nduro (como el hierro), grande si es de uno menos consisten-\nte (como la madera) o provocar un fenómeno atmosférico \no geológico violento (como una tormenta eléctrica, vientos \nfuertes o un temblor de tierra).\n\tAfectar a una persona o lugar pequeño con un aspecto tem-\nporal durante varios días (una aventura completa) si está a \nla vista o durante una escena si solo se tiene algún tipo de \nvínculo indirecto con ellos (como un mechón de pelo o una \nfotografía), o afectar a un grupo de hasta media docena de \npersonas o un lugar grande (como un edificio de seis plan-\ntas) durante una escena si están a la vista.\n\tInducir a una persona a realizar inmediatamente una ac-\nción arriesgada o contraria a sus principios morales o in-\ntereses (como desnudarse en público, engañar a su pareja \n185",
+    "characters_total": 5750
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

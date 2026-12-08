@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:42:20+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 195,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "tipo de enajenación mental. Da igual lo repulsivo que el perso-\nnaje pueda ser para otros, este poder hace que esa percepción \nresulte encantadora y maravillosa a los demás. Esta especie \nde «seducción» no está restringida por sexos ni por especies, \naunque en ningún caso se trata de un control mental. La vícti-\nma seguirá teniendo capacidad de decisión, aunque tenderá a \nsatisfacer a la maravillosa criatura que tiene ante él.\nTocado por Nodens\nEl personaje cuenta con el favor de Nodens, bien porque le sirva \ny rinda culto, bien porque ha sido elegido por el propio Nodens. \nSu favor puede manifestarse de formas muy diferentes según \nlo que espere de su seguidor. Normalmente este poder permite \nintentar establecer una comunicación elemental con Nodens, \nsobre todo cerca del mar, compartir la sabiduría del mar, enten-\nder, llamar o controlar a sus criaturas, o incluso poder convocar \nángeles descarnados para que cumplan su voluntad.\nToque de Azathoth\nLa degeneración inevitable de un sistema, a veces mal llamada \n«entropía», se considera una manifestación omnipresente del \npoder de Azathoth. Si se canaliza este poder puede acelerarse \nla degeneración natural de un objeto o ser. Sin embargo, servir \nde canal para esta energía es perjudicial para un ser humano, \ny la entropía puede afectarle a él también.\nViaje onírico\nEl personaje podrá emplear este poder para viajar a las Tierras \ndel Sueño a voluntad sin necesidad de estar dormido, sino \nsolo en trance. También podrá enviar su mente a explorar lu-\ngares lejos de su cuerpo, pero a los que debe saber llegar. En \neste estado,  solo ciertas criaturas y hechizos pueden detectar \nla mente del personaje, y su cuerpo solo sufrirá daño que ten-\nga un origen mágico. Además, no podrá interaccionar con el \nmundo físico, solo con las Tierras del Sueño.\nVoces en el vacío\nPor alguna extraña razón, el cerebro de quien posee esta \nhabilidad es capaz de captar e interpretar las señales elec-\ntromagnéticas empleadas por la tecnología humana de co-\nmunicaciones: televisión, radio, móviles, redes wifi, satélites \nde comunicaciones, etcétera. El problema es que muchos de \nestos flujos de información son demasiado vastos, y filtrar la \ninformación deseada de entre toda la demás no es una tarea \ntrivial, sobre todo si no se sabe qué se busca: es como escuchar \nuna conversación sobre un fondo de cientos o miles de otras \nconversaciones y de estática.\nPoderes superiores\nExisten poderes mayores incluso que lo abarcado por las ha-\nbilidades arcanas: convocar o expulsar dioses o primigenios, \ndevolver la vida a los muertos, viajar miles de años en el tiem-\npo o a otras dimensiones, provocar fenómenos de destrucción \nabsoluta, desintegrar a una persona, crear vida, terribles mal-\ndiciones familiares, crear objetos mágicos… Estos poderes no \nse encuentran del todo fuera del alcance de los estudiosos de \nlos Mitos, aunque son tremendamente complicados de ejecu-\ntar y siempre tienen un alto precio. En términos de juego, los \npoderes exteriores no se engloban dentro de una habilidad ar-\ncana, sino que son extrañas y exigentes fórmulas, complicados \nrituales que solo pueden realizarse siguiendo instrucciones \nmuy precisas y bajo condiciones muy concretas: cuando las \nestrellas estén alineadas, tras el sacrificio de un ser querido, \ndespués de un mes de ayuno, sumergido en sangre de cien \nvírgenes, en lo más alto de una antiquísima torre en medio de \nla Antártida, etcétera.\nEn primer lugar, las instrucciones deberán estudiarse y enten-\nderse, puede que incluso descifrarse si es que están descritas \nmediante oscuras referencias o claves arcanas. Después, debe-\nrán seguirse al pie de la letra, lo que implica que deberá po-\nderse acceder a ellas en todo momento del proceso. Emplear-\nlas de memoria es demasiado complicado y arriesgado, ya \nque invocar el poder siempre conllevará un largo y complejo \nproceso que puede necesitar horas o incluso días. En términos \nde juego, esto quiere decir que estos poderes normalmente no \npueden aprenderse: el personaje solo tendrá acceso a ellos \nmientras conserve las instrucciones necesarias y haya sido ca-\npaz de entenderlas. Estas instrucciones pueden encontrarse \nen los tomos (ver página 210). No obstante, si un personaje \ndedica un tiempo considerable e intenso a estudiar y apren-\nder el poder (semanas o meses de trabajo) o si lo ha realizado \ncon éxito un número respetable de veces (al menos cuatro o \ncinco) puede terminar aprendiendo el poder. Considera que \npara memorizarlo, deberá asignársele un punto de habilidad, \nque tendrá que provenir de un cambio o mejora de personaje \n(ver página 61).\nEn cuanto a la ejecución del ritual, transcurrido el tiempo \nde preparación necesario, y si todas las instrucciones se han \ncumplido de manera rigurosa, el personaje que lo lleva a cabo \npuede realizar una prueba de Voluntad más \n a dificultad \n25 (muy difícil). Esta prueba representa todo el proceso de \npreparación del poder, aunque la tirada no se realiza hasta el \nmomento final. Si el director de juego lo considera necesario, \nlos preparativos pueden requerir alguna prueba adicional de \nhabilidades concretas. Si el poder superior está vinculado de \nalguna manera a una habilidad arcana del personaje, dicha \nhabilidad puede utilizarse en lugar de \n en la prueba de rea-\nlización del ritual.\nInvocar un poder superior tiene asociada siempre una com-\nplicación particular que dependerá del poder en cuestión. \nUn ejemplo de ello podría ser «Jugar con poderes que no se \ncomprenden», que el director de juego podría activar si se \nsiente especialmente malicioso.\nSi el ritual tiene éxito, en el mejor de los casos todos los par-\nticipantes sufrirán una pérdida mC de puntos de Estabilidad \nMental (con la reducción habitual debida a la Degeneración \nde cada personaje). Dependiendo del ritual esta pérdida pue-\nde ser mayor y, además, puede haber otras perdidas asociadas \na la preparación. Quien simplemente lo presencie se verá ex-\n193",
+    "characters_total": 5973
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

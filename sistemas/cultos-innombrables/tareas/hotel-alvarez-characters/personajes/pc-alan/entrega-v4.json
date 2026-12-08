@@ -1,0 +1,52 @@
+{
+  "revision": 4,
+  "date": "2026-12-07",
+  "character_id": "pc-alan",
+  "player_name": "Joan Carles",
+  "status": "requested_arcane_change_applied",
+  "artifacts": {
+    "personaje.json": "690415130ba65f6752e4d33372ad602be32a5537218078febbec8b23d148dc2d",
+    "personaje-v3.json": "9592ce1b8382f75c042d8df47d66aae7005c8baee496f2b74c6fd086b438efb8",
+    "ficha-alan-v4.pdf": "852af54b67d0890e16f915e0f7ed732b9ad7f2f659598c5ad610218fdb31ae35",
+    "introduccion-jugador-v4.md": "1baddd982f1fdb175b7609f7df243c4ecb8bbf7f92a64ef55dc0ea5276e239e4",
+    "dossier-dj-v4.md": "01ef810b46888e0536a4f8e3804dbff0dc5ed23df5e3fb8850dcfd163fd7eaed",
+    "revision-v4.md": "304cc7ef3de68300d23a4f784edd066b163ca8273ab7407db4ce0d6441e264af",
+    "validacion-v4.json": "b69bf684d7534139ee619ee2771c4ef25c4f08af3e0a726dbdf0500aed127be8",
+    "generacion-v4.json": "a512fb6fde606ff9b1e797dde013348fed0314021f3c39b8732d08c05eb7ef6b"
+  },
+  "rules_engine": {
+    "authority": "gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "source_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "source_status": "available_hash_matches",
+    "checked_at": "2026-12-07T14:47:10+00:00"
+  },
+  "source_pages_pdf": [
+    28,
+    29,
+    187,
+    189,
+    190,
+    194
+  ],
+  "approval_scope": "Signo de Koth 1, Análisis de datos 5 to 4, player-facing summary in arcane area",
+  "checks": {
+    "pages": 1,
+    "unique_fields": 226,
+    "unique_widgets": 226,
+    "canonical_values_match_widgets": true,
+    "filled_text_appearances_present": true,
+    "header_rectangles_preserved": true,
+    "visual_review": "Full Poppler page inspected: legible, no clipping or overlap",
+    "player_boundary_reviewed": true,
+    "validation_errors": 0,
+    "unit_tests_passed": 21,
+    "template_sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26",
+    "previous_revision_preserved": true
+  },
+  "source_limitations": [
+    "Original manual PDF hash declared by engine; official extraction checked, no visual verification of manual.",
+    "Only the requested arcane change is approved; other pending character choices retain their state."
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "id": "hotel-alvarez-spell-options-occultism-1",
+  "status": "proposal_not_applied",
+  "created_at": "2026-12-07T14:44:22.157130+00:00",
+  "date_local": "2026-12-07",
+  "scope": {
+    "system": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "expansions": []
+  },
+  "proposal": {
+    "path": "propuesta.md",
+    "sha256": "90857dcb1c62493817a86a46fb169abdf72f4cc7644477fd835041f7512e2908"
+  },
+  "character_inputs": [
+    {
+      "id": "pc-isidora",
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-isidora/personaje.json",
+      "sha256": "9e18799eb0be3fe934d0c7563b572d4c9b5ae2b6494cb0f468ac5a907de77708",
+      "role": "existing_character_draft"
+    },
+    {
+      "id": "pc-alan",
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/personaje.json",
+      "sha256": "9592ce1b8382f75c042d8df47d66aae7005c8baee496f2b74c6fd086b438efb8",
+      "role": "existing_character_draft"
+    }
+  ],
+  "arithmetic_checks": [
+    {
+      "character_id": "pc-isidora",
+      "status": "proposed_not_applied",
+      "reduce_skill": {
+        "name": "Póker",
+        "from": 4,
+        "to": 3
+      },
+      "add_arcane_skill": {
+        "name": "Susurros",
+        "score": 1
+      },
+      "proposed_skill_total": 40,
+      "proposed_initial_degeneration": 0
+    },
+    {
+      "character_id": "pc-alan",
+      "status": "proposed_not_applied",
+      "reduce_skill": {
+        "name": "Análisis de datos",
+        "from": 5,
+        "to": 4
+      },
+      "add_arcane_skill": {
+        "name": "Signo de Koth",
+        "score": 1
+      },
+      "proposed_skill_total": 40,
+      "proposed_initial_degeneration": 0
+    }
+  ],
+  "evidence": [
+    {
+      "path": "evidencia/cotejo-pantalla-p1.json",
+      "sha256": "1fc70bcf56e44fb506ade98aa8b22061d9854ac52777016b51f7a8c5f71ac204",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 1,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:39+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p186.json",
+      "sha256": "474fbcb1cc0f4c3abd6d040dd3b51387e9b62bdc6d0d18215eab1f006ff1f8b9",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 186,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:41:57+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p187.json",
+      "sha256": "1f1126f7f7256515de771f6336faaa879abe6b04e5ea5f7948abd0902f62d397",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 187,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:41:57+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p188.json",
+      "sha256": "ba0b4800e68fe7cb3b7dd682715431098c86aad22e71bca20477183990dbae52",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 188,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:02+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p189-tail.json",
+      "sha256": "110d0d49a25546aa6712526d965765fb76aa857932c0452670e9fc7beeeab799",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 189,
+        "offset": 6000,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:39+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p189.json",
+      "sha256": "87543f4468629022746a44766f973175b9d7fd0a78a9feaff2e7068415f20d94",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 189,
+        "offset": 0,
+        "next_offset": 6000
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:02+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p190.json",
+      "sha256": "2048e97e9674e0c659c855a3c74abf69c02003f3305cb97ddb4970f0752284fc",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 190,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:02+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p191.json",
+      "sha256": "6992bd22cc7f655bff0fea8b6628798144503758aad427890cee744795994503",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 191,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:20+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p192.json",
+      "sha256": "83b847d8890f0b019950cafe576da7063165a605c610a225c3d939d9b185ebf1",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 192,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:02+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p193.json",
+      "sha256": "c344dfbf78548a333edd94c09f156c5eeab414e5436a32b7413da19be0abaa4c",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 193,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:05+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p194.json",
+      "sha256": "9d9bc43c4cf03d1e273703dbc9cd365e63e06c71696c3072fd225d1620c4b68c",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 194,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:20+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p195.json",
+      "sha256": "b58e0ac54ac74a519d37d8e5cc96afd60b1d68e177bc784cd896161d32cbdaa1",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 195,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:20+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p28.json",
+      "sha256": "2fe757cc77216cf3da2dde3ef91eada0a8bbf5eb400c3ff8cc1b1e8ddf9c5803",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 28,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:41:57+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p29.json",
+      "sha256": "a84c06b4e5a85547363ef9e36449c258e1c4e00f66aad72273aa41ebac48fd9c",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 29,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:41:57+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p40.json",
+      "sha256": "581fbd4327d7ec1ed8fa5d8bcefecc0ef747463829a9ed1f106428feeddda401",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 40,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:43:05+00:00"
+      }
+    },
+    {
+      "path": "evidencia/manual-es-p41.json",
+      "sha256": "8510af9cbf5a1cc8c576070753d1c038e1205839a0b259cee5b8fd0e13e27312",
+      "status": "evidence_retrieved",
+      "locator": {
+        "page_pdf": 41,
+        "offset": 0,
+        "next_offset": null
+      },
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:43:05+00:00"
+      }
+    },
+    {
+      "path": "evidencia/search-dificultad.json",
+      "sha256": "5aa2ac49699795dd8e61a9873ccd3455472cee73378b0514d634ddad388029be",
+      "status": "evidence_retrieved",
+      "locator": null,
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:39+00:00"
+      }
+    },
+    {
+      "path": "evidencia/search-requisitos.json",
+      "sha256": "cfcca4c2dc05d31cc483b66f9739e4374e26aa1339947d8ccf57c69e1c1c43c1",
+      "status": "evidence_retrieved",
+      "locator": null,
+      "engine": {
+        "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+        "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+        "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+        "captured_at": "2026-12-07T14:42:39+00:00"
+      }
+    }
+  ],
+  "limitations": [
+    "Official extraction verified against engine manifest; original PDF hash declared, without visual inspection.",
+    "Specific beginner applications, narrative origins and reallocations are proposals for game master review.",
+    "No character records, sheets, campaign canon or player exports changed."
+  ]
+}

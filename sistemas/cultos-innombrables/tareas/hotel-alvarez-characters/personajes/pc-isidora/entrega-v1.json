@@ -1,0 +1,53 @@
+{
+  "character_id": "pc-isidora",
+  "revision": 1,
+  "date": "2026-12-07",
+  "status": "gm_review",
+  "player_id": "player-paula",
+  "exported_to_player": false,
+  "files": [
+    {
+      "filename": "concepto-original.md",
+      "sha256": "e4a71fa53032248041034ca035143a8d6799ccd995969d7ad2d34f55aa0868b0"
+    },
+    {
+      "filename": "dossier-dj-v1.md",
+      "sha256": "dabddb0477787fe00a167e6e46b87c9fb2350d8bcb93c1ab6b227eb2bced2ba7"
+    },
+    {
+      "filename": "evidencia-reglas-v1.json",
+      "sha256": "69a74b796f1897616ece3205f3ce1e5d6f522c3ee6526802c653b7769823e31d"
+    },
+    {
+      "filename": "ficha-isidora-v1.pdf",
+      "sha256": "56f514fdf8442102823689c54ae8d6619841bcee1a31a5718d6e455cf6902b1e"
+    },
+    {
+      "filename": "introduccion-jugador-v1.md",
+      "sha256": "f2459d1aab008d69c86d1f5c09cd3ff057fe574df20080da0a34adb5956194f1"
+    },
+    {
+      "filename": "personaje.json",
+      "sha256": "9e18799eb0be3fe934d0c7563b572d4c9b5ae2b6494cb0f468ac5a907de77708"
+    },
+    {
+      "filename": "revision-v1.md",
+      "sha256": "acc5d52819f089da5372ea7a46f3a61a1fc099368b578a0b95d6e2fffb9825c8"
+    },
+    {
+      "filename": "validacion-v1.json",
+      "sha256": "76f239e63e5223185aed31d01bfb0446a0f2aabd3bb7b70c3d13100bcffd99ab"
+    }
+  ],
+  "checks": {
+    "validation": "valid_pending_game_master_review",
+    "pages": 1,
+    "unique_fields": 226,
+    "unique_widgets": 226,
+    "editable": true,
+    "visual_review": "all_pages_passed",
+    "player_spoiler_review": "passed",
+    "source_concept_hash": "matches",
+    "dependencies": "unchanged"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "report_version": 1,
+  "created_at": "2026-12-07T14:31:25+00:00",
+  "character_id": "pc-isidora",
+  "character_file": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\aventuras-rol\\sistemas\\cultos-innombrables\\tareas\\hotel-alvarez-characters\\personajes\\pc-isidora\\personaje.json",
+  "character_sha256": "9e18799eb0be3fe934d0c7563b572d4c9b5ae2b6494cb0f468ac5a907de77708",
+  "validation": {
+    "status": "valid_pending_game_master_review",
+    "system": "cultos-innombrables",
+    "character_id": "pc-isidora",
+    "errors": [],
+    "warnings": [
+      "Revisar la cobertura de las ocho habilidades básicas: la extracción consultada pierde iconos de categoría.",
+      "Revisar manualmente prerrequisitos, efectos y términos de cualquier habilidad arcana o equipo; el motor solo recupera evidencia."
+    ],
+    "rules_engine": {
+      "capability": "read_only_evidence_retrieval",
+      "mechanical_certification": false
+    }
+  }
+}

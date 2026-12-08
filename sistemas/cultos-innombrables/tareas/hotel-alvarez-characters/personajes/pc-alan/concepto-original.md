@@ -1,0 +1,2 @@
+Mi idea es jugar a un científico sin escrúpulos, que no tiene problemas en experimentar incluso con personas\
+Su motivación es conseguir dinero para llevar a cabo sus experimentos clandestinos. Nombre: Alan

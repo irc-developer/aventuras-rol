@@ -1,0 +1,55 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:42:39+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "cotejo-pantalla",
+    "source_title": "Cotejo de discrepancias entre pantalla y manual",
+    "authority": "elaborado",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 1,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\cotejo-pantalla.json",
+    "sha256": "496e53e21ef12bca8f66104d215939c56052922687f459cee31edc5a4bca6731",
+    "manifest_sha256": "496e53e21ef12bca8f66104d215939c56052922687f459cee31edc5a4bca6731",
+    "original_pdf": null,
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Cotejo de discrepancias entre pantalla y manual",
+        "pages": [
+          1,
+          7
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "# Orden de iniciativa y secuencia de combate\n\nProcedencia: cotejo elaborado; no es una fe de erratas oficial. Estado: source-conflict.\n\nPantalla, página PDF 7: El paso 4 dice orden creciente de Iniciativa. El resumen también abrevia la sorpresa y la segunda prueba de iniciativa.\n\nManual, páginas PDF 47: La secuencia del manual dice orden decreciente, tanto en sorpresa como en asalto normal. Tras la sorpresa solo tiran quienes no hicieron la prueba. La sorpresa depende de que haya combatientes no conscientes de sus oponentes.\n\nTratamiento del cotejo: Usar la secuencia desarrollada del manual. El resumen de combate de la pantalla no se incorpora al índice de tablas verificadas; no se presenta la diferencia como errata oficial.",
+    "characters_total": 734
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

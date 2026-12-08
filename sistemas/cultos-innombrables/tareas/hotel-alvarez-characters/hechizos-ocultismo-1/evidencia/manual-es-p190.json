@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:42:02+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 190,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "se ven afectados, ya que el resultado de la prueba es 25. El \ndaño de este uso del poder es el valor M (12), por tanto, cada \nuno de ellos recibe 12 puntos de daño.\nEl quinto miembro del grupo, el cabecilla, es un excomba-\ntiente de Irak, un tipo duro con una voluntad de hierro. De \nhecho, tiene Voluntad 6, que sumada a la dificultad general \nde la acción (20) da un total de 26. Por tanto, mientras sus \ncuatro compañeros se retuercen de dolor ante los destellos \nrojos del símbolo que ha dibujado en el aire el Dr. Roberts, \nél consigue resistirse.\nPor otro lado, hay que comprobar la pérdida de puntos de \nEstabilidad Mental que sufre cada uno de los presentes. El \ndirector de juego decide que los matones que están retor-\nciéndose de dolor al borde de la muerte ya están fuera de \ncombate, y no pierde tiempo calculando si les afecta men-\ntalmente.\nEl Dr. Roberts, que ha ejecutado su habilidad arcana en un \nnivel superior, que perdería tantos puntos de Estabilidad \nMental como el valor M de la tirada, pero como ha activado \nun aspecto sufre solo 3 puntos de desequilibrio, que al res-\ntar su Degeneración (que, recordemos, acababa de subir a \n4) quedan reducidos a 0: el Dr. Roberts sonríe poderoso, \najeno al sufrimiento que está causando y sin darse cuenta \nde que los horrores que manipula lo están transformado \nen algo que definitivamente no es humano.\nAndrea y el cabecilla han contemplado cómo el Dr. Ro-\nberts dibujaba en el aire un brillante símbolo rojo del \ncual surgían aullidos de dolor y zarcillos carmesíes que \nse enredaban alrededor de las cabezas de los matones. \nTodo este espectáculo es extremadamente perturbador y, \nen términos de juego, cada uno tendrá que realizar una \nprueba de Entereza a dificultad 15. Andrea la supera con \nuna tirada de 5, 8 y 9, por lo que pierde solo el valor me-\nnor (5), que se reducen a 4 puntos tras restar su punto de \nDegeneración). En cambio, el cabecilla falla con una ti-\nrada de 3, 3 y 8, por lo que pierde mC, es decir 3 + 5, = 11 \npuntos de Estabilidad Mental. Esto es superior a su valor \nde Entereza (7), por lo que tiene que hacer una prueba a \ndificultad 12 para no sufrir un trauma. El director de jue-\ngo tira los dados y obtiene 1, 3, 4. Horrorizado por lo que \nha visto, el cabecilla de los matones cae de rodillas tapán-\ndose el rostro y se balancea mientras murmura incohe-\nrencias. Parece que después de todo no será una amenaza \npara nuestros protagonistas.\nPREPARACIÓN\nLa mayor parte de las habilidades arcanas pueden utilizarse \nen unos segundos, empleando solo la fuerza de voluntad del \ncultista y superando la prueba necesaria. Sin embargo, en la \ndescripción de su habilidad arcana el jugador puede optar por \nincluir la necesidad de componentes, gestos u otras restriccio-\nnes para que su habilidad funcione. Este tipo de restricciones \nson un foco.\nLas habilidades que disponen de un foco son más fáciles de \nutilizar que el resto, pero no pueden emplearse sin él. En tér-\nminos de juego, el foco es un aspecto que puede activarse al \nutilizar la habilidad arcana, lo que incluye el efecto beneficioso \nhabitual sobre la tirada, pero que el director de juego u otros \njugadores pueden activarlo también como una complicación \n(los componentes del conjuro se han terminado y el conjuro \nno puede realizarse ya que el personaje atado no puede hacer \nlos gestos, por ejemplo).\nRITUALES\nAunque, como ya se ha dicho, basten unos segundos para \ndesatar el poder los Mitos, los magos especialmente cuidado-\nsos pueden destinar tiempo adicional a la preparación de sus \nefectos. Cualquier uso de una habilidad arcana puede exten-\nder su preparación hasta una escena.\nEsta escena puede equivaler a unos minutos u horas de tiem-\npo de juego, pero en todo caso debería requerir que el cultis-\nta se prepare con cuidado para su tarea, sin intromisiones ni \nmolestias, con el silencio o sonido ambiental apropiado, con \nmateriales y medios suficientes, con la ayuda de otras perso-\nnas o con otros elementos que lo ayuden a concentrarse. Esto \nconsistirá frecuentemente en terribles cánticos y fórmulas que \nlo prepararán para el uso de su habilidad arcana, aunque re-\nquiera más tiempo. Dicho de otra forma, se puede ritualizar \nel uso de la habilidad arcana.\nRitualizar siempre dará lugar a un aspecto temporal que pue-\nde activarse o agotarse en la propia ejecución de la habilidad \narcana, proporcionando las ventajas habituales asociadas a \nactivar un aspecto.\nDUELOS DE PODERES\nA veces los efectos de dos habilidades arcanas se enfrentan \ndirectamente: «Signo de Voor» contra «Ofuscación de Yig», \n«Signo de Koth» enfrentado a «Llamada al infinito», «Salva-\nguarda contra lo arcano» contra cualquier otro poder «agre-\nsivo», etcétera. En estos casos, haz la correspondiente prueba \nenfrentada entre ambos poderes. Quien saque el resultado \nmás alto, gana el duelo, como de costumbre en una tirada en-\nfrentada, pero en este caso también debe superarse la dificul-\ntad impuesta por el tipo de uso (menor, intermedio o mayor) \npara que ocurra el efecto deseado.\nEjemplo: Mónica Alemán Flores ha recibido la informa-\nción de que un grupo de hombres serpiente habita en algún \nlugar de Zapopan, México. Tras una larga investigación, \nllega a la conclusión de que pueden ser los trabajadores \nde un zoológico de la ciudad, así que pretende utilizar su \nhabilidad arcana \n «Signo de Voor» 4 para comprobar si \nel jardinero bizco que está evitándola es en realidad un \nhombre serpiente disfrazado. El jardinero, que es, efecti-\nvamente, un hombre serpiente, se ha percatado de su pre-\nsencia, por lo que intentará «defenderse» utilizando su ha-\nbilidad arcana \n «Ofuscación de Yig» 6. Se produce, así, \nun duelo de poderes.\nLa jugadora de la Srta. Alemán obtiene un 3, 6 y 8 en \nsu tirada. Su Voluntad (3) sumada al dado C (6) y a su \nhabilidad (4) da un resultado de 13. Por otro lado, el di-\nrector de juego obtiene 4, 5 y 9 en su tirada. La Volun-\ntad del hombre serpiente (3) sumada al dado C (5) y a la \n188\n188",
+    "characters_total": 5993
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

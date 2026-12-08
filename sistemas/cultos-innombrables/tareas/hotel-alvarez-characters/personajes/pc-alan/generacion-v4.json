@@ -1,0 +1,41 @@
+{
+  "validate": {
+    "status": "valid_pending_game_master_review",
+    "system": "cultos-innombrables",
+    "character_id": "pc-alan",
+    "errors": [],
+    "warnings": [
+      "Revisar la cobertura de las ocho habilidades básicas: la extracción consultada pierde iconos de categoría.",
+      "Revisar manualmente prerrequisitos, efectos y términos de cualquier habilidad arcana o equipo; el motor solo recupera evidencia."
+    ],
+    "rules_engine": {
+      "capability": "read_only_evidence_retrieval",
+      "mechanical_certification": false
+    },
+    "report_path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\aventuras-rol\\sistemas\\cultos-innombrables\\tareas\\hotel-alvarez-characters\\personajes\\pc-alan\\validacion-v4.json"
+  },
+  "sheet-pdf": {
+    "status": "draft_rendered",
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\aventuras-rol\\sistemas\\cultos-innombrables\\tareas\\hotel-alvarez-characters\\personajes\\pc-alan\\ficha-alan-v4.pdf",
+    "format": "pdf",
+    "audience": "player_character_sheet",
+    "layout": "official-acroform",
+    "editable": true,
+    "pages": 1,
+    "template_sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26",
+    "validation_status": "valid_pending_game_master_review",
+    "continuations": 0,
+    "header_layout": "above-lines",
+    "extra_skill_icon_category": "profession"
+  },
+  "player-md": {
+    "status": "draft_rendered",
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\aventuras-rol\\sistemas\\cultos-innombrables\\tareas\\hotel-alvarez-characters\\personajes\\pc-alan\\introduccion-jugador-v4.md",
+    "audience": "player_allowlist"
+  },
+  "gm-md": {
+    "status": "private_draft_rendered",
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\aventuras-rol\\sistemas\\cultos-innombrables\\tareas\\hotel-alvarez-characters\\personajes\\pc-alan\\dossier-dj-v4.md",
+    "audience": "game_master_only"
+  }
+}

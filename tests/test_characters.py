@@ -207,7 +207,9 @@ class CharacterTests(unittest.TestCase):
             self.assertEqual("official-acroform", result["layout"])
             self.assertTrue(result["editable"])
             filled, blank = PdfReader(output), PdfReader(template)
-            self.assertEqual(blank.pages[0].get_contents().get_data(), filled.pages[0].get_contents().get_data())
+            blank_artwork = blank.pages[0].get_contents().operations
+            filled_artwork = filled.pages[0].get_contents().operations
+            self.assertEqual(blank_artwork, filled_artwork[1:1 + len(blank_artwork)])
             self.assertEqual(blank.pages[0].mediabox, filled.pages[0].mediabox)
             fields = filled.get_fields()
             self.assertEqual(226, len(fields))
@@ -215,8 +217,11 @@ class CharacterTests(unittest.TestCase):
             self.assertEqual("14", fields["Defensa_1"]["/V"])
             self.assertEqual(data["mechanics"]["complication"], fields["Complicacion"]["/V"])
             self.assertEqual(data["mechanics"]["quote"], fields["Cita"]["/V"])
-            citation = next(x.get_object() for x in filled.pages[0]["/Annots"] if x.get_object().get("/T") == "Cita")
-            self.assertEqual((663.8, 674.6), (float(citation["/Rect"][1]), float(citation["/Rect"][3])))
+            for name in ("Nombre", "Concepto", "Culto", "Cita"):
+                original_widget = next(x.get_object() for x in blank.pages[0]["/Annots"] if x.get_object().get("/T") == name)
+                filled_widget = next(x.get_object() for x in filled.pages[0]["/Annots"] if x.get_object().get("/T") == name)
+                self.assertEqual(original_widget["/Rect"], filled_widget["/Rect"])
+            self.assertEqual("profession", result["extra_skill_icon_category"])
             self.assertEqual("/Yes", fields["Degeneracion_01"]["/V"])
             for name in ("Defensa_2", "Estado", "Herido_01", ".Pto_Drama_01"):
                 # Names are normalized to their original widget /T names.
@@ -227,6 +232,34 @@ class CharacterTests(unittest.TestCase):
             self.assertNotIn("Complicacion", filled.pages[1].extract_text())
             self.assertNotIn("PRIVATE_SENTINEL", str(fields) + " ".join(p.extract_text() for p in filled.pages))
             self.assertEqual(original_hash, hashlib.sha256(template.read_bytes()).hexdigest())
+        finally:
+            output.unlink(missing_ok=True)
+
+    def test_single_arcane_summary_uses_spare_editable_rows_without_extra_scores(self):
+        from pypdf import PdfReader
+
+        data = make_character([5, 5, 5, 5, 5, 5, 4, 5])
+        summary = "Introduce una idea simple en alguien que veas.\nDebe ser creíble; el objetivo puede resistirse."
+        data["mechanics"]["skills"].append({
+            "name": "Susurros", "category": "arcana", "score": 1,
+            "player_summary": summary, "gm_only": "PRIVATE_ARCANE_SENTINEL",
+            "rule_refs": ["manual-skills", "manual-skill-categories", "manual-skill-arcane"],
+        })
+        output = characters.ROOT / "sistemas/cultos-innombrables/tareas/generador-personajes/.test-arcane-summary.pdf"
+        try:
+            result = characters.character_sheet_pdf(data, output)
+            reader = PdfReader(output)
+            fields = reader.get_fields()
+            self.assertEqual(1, result["pages"])
+            self.assertEqual(226, len(fields))
+            self.assertEqual("Susurros", fields["Arcanas_01"]["/V"])
+            self.assertEqual("1", fields["Arcanas_01_Num"]["/V"])
+            for row, line in enumerate(summary.splitlines(), 2):
+                self.assertEqual(line, fields[f"Arcanas_{row:02}"]["/V"])
+                self.assertIn(fields[f"Arcanas_{row:02}_Num"].get("/V"), (None, ""))
+            player_text = characters.player_markdown(data)
+            self.assertIn(summary.replace("\n", " "), player_text)
+            self.assertNotIn("PRIVATE_ARCANE_SENTINEL", player_text + str(fields))
         finally:
             output.unlink(missing_ok=True)
 

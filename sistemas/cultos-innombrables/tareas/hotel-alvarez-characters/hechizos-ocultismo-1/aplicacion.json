@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "status": "applied_to_character_drafts",
+  "approval_source": "Iván requests adding the chosen spells and summaries to both sheets.",
+  "outputs": [
+    {
+      "character_id": "pc-isidora",
+      "sheet": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-isidora/ficha-isidora-v2.pdf",
+      "sha256": "489814fe22409ac730864b6f830a89f9f467a31a5e664dd04401c9d467420254",
+      "receipt": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-isidora/entrega-v2.json",
+      "predecessor_snapshot": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-isidora/personaje-v1.json"
+    },
+    {
+      "character_id": "pc-alan",
+      "sheet": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/ficha-alan-v4.pdf",
+      "sha256": "852af54b67d0890e16f915e0f7ed732b9ad7f2f659598c5ad610218fdb31ae35",
+      "receipt": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/entrega-v4.json",
+      "predecessor_snapshot": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/personaje-v3.json"
+    }
+  ],
+  "generator": {
+    "path": "tools/characters.py",
+    "sha256": "2c42fede2b3e7ebcb10fcf00c247e9fdd107da495eda0f3a7fcf7cba6ca47523"
+  },
+  "tests": {
+    "command": "python -B -m unittest tests.test_characters",
+    "passed": 21
+  },
+  "historical_proposal_manifest": "manifest.json",
+  "historical_hash_resolution": "Character hashes in the proposal manifest resolve to the preserved predecessor snapshots, not the revised current records."
+}

@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-07T14:42:20+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 191,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "habilidad «Ofuscación de Yig» (6) da un resultado de 14, \nque supera al 13 de la Srta. Alemán. Al fijarse mejor, esta \nse da cuenta de que el jardinero tiene una mirada per-\nfectamente normal y simplemente estaba buscando sus \nherramientas de trabajo.\nLa Srta. Alemán, pese a no haber descubierto el disfraz del \nhombre serpiente, ha hecho un uso menor de una habili-\ndad arcana, por lo que pierde tantos puntos de Estabilidad \nMental como el dado m de su tirada (3) menos su puntua-\nción de Degeneración (1), es decir, 3 – 1 = 2. Como no puede \nsaber que el hombre serpiente ha utilizado su habilidad \nde ofuscación no tiene que realizar ninguna prueba más \n(además, su puntuación en Degeneración anularía la \npérdida máxima de esa prueba, 1). Por su parte, el hom-\nbre serpiente tampoco tiene que realizar ninguna prueba \npuesto que es una criatura de los Mitos, perfectamente \nconsciente de la existencia de estos poderes.\nALTERADO\nTRASTORNADO\nENLOQUECIDO\nESTABILIDAD MENTAL\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\n\t1\t 2\t 3\t 4\t 5\t 6\t 7\t 8\t 9\t 10\t 11\t 12\t 13\t 14\t 15\nLOCURA Y MAGIA\nAl contrario de lo que sucede con el resto de acciones, el uso \nde la magia de los Mitos no se ve perjudicado por el estado \nmental del personaje. Ignora las penalizaciones por encon-\ntrarse alterado o trastornado cuando un personaje realice \npruebas que involucren habilidades arcanas o utilice la habili-\ndad \n (por ejemplo, los usos de poderes superiores descritos \na partir de la página 193). Las penalizaciones por el estado \nfísico sí se aplican normalmente a estas pruebas.\nSUGERENCIAS PARA  \nHABILIDADES ARCANAS\nCada habilidad sobrenatural debe escogerse con cuidado \ny pactando sus posibles efectos con el director de juego, \nque es quien tiene la última palabra sobre su conveniencia. \nLa habilidad deberá tener un carácter lo suficientemente \nespecífico para no ser un cajón de sastre en el que quepa \ncualquier efecto, así como tener su propia y particular idio-\nsincrasia, pero al mismo tiempo ha de ser suficientemente \nflexible como para que pueda utilizarse de diversas maneras \ndurante el juego.\nA continuación se detallan algunos ejemplos de habilida-\ndes arcanas, pero la magia de los Mitos debería ser ines-\nperada, mutable y personal, ya que se trata de la materia-\nlización de lo imposible enfocada por la lente de la mente \nsubjetiva del cultista. Se invita a los jugadores y al direc-\ntor de juego a no quedarse en las ideas propuestas, sino a \nusarlas como trampolín e inspiración para la creación de \nlas suyas propias, adaptadas al personaje y al tipo de par-\ntida que deseen jugar.\nBebedor de auras\nEl personaje puede tantear con la mente las auras vitales \nque rodean a otros seres vivos, especialmente seres inteli-\ngentes. El aura da información sobre el estado emocional, \nlas intenciones y los impulsos más primarios o no raciona-\nles del ser. Sin embargo, tantear el aura la drenará poco a \npoco, como si se saboreara mientras se bebe, lo que puede \ndebilitar, dejar inconsciente o incluso llegar a matar al ob-\njetivo. Este drenaje se traduce en un daño físico producido \nal blanco.\n189",
+    "characters_total": 3167
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}
