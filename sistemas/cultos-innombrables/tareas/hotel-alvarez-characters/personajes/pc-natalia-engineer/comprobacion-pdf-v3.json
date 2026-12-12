@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "name": "Valeria Tuercas",
+  "character_id": "pc-natalia-engineer",
+  "fields": 226,
+  "widgets": 226,
+  "pages": 1,
+  "mechanics_unchanged": true,
+  "field_widget_values_match": true,
+  "filled_appearances_present": true,
+  "javascript_absent": true,
+  "source_record_sha256": "5413bc62dee138e28fdb88ed94e19ed602aa6bca9310f06a6e3fcce0bfe27e41",
+  "pdf_sha256": "6f15455d9b80e547bc670161e75ce48219d1e3f0fcf63f0bb40a96bf1ca2ff98"
+}

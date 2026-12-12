@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:40:17+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 28,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "En las páginas 24 y 25 se listan unas cuantas habilidades de \nprofesión a modo de muestra, describiendo los principales, \npero no los únicos, usos de las mismas. Los jugadores son li-\nbres de inventar nuevas habilidades de profesión siempre que \ncuenten con el beneplácito del director de juego.\n\tOcultismo: En Cultos Innombrables los personajes viven \ncasi a diario con lo desconocido, lo sobrenatural. Eso se refleja \nen una habilidad concreta que les otorga conocimiento sobra \nla Verdad oculta tras el velo. Puede tratarse de conocimiento \nacadémico, adquirido de viejos y mohosos volúmenes en-\ncuadernados en piel humana, de historias oídas de labios de \nun abuelo poco prudente y algo loco o ser el resultado de ex-\ntraños sueños, enviados por criaturas de otra dimensión. En \ntodo caso, esta habilidad refleja auténtico conocimiento sobre \nlo sobrenatural, aunque pueda estar mezclado con superche-\nría o disfrazado como leyenda. Los puntos asignados a esta \nhabilidad cuentan para el total de conocimientos sobrenatu-\nrales que determinan la puntuación inicial de Degeneración \ndel personaje (ver página 27).\n\tHabilidad arcana: Un personaje de Cultos Innombrables \npuede empezar el juego con una o más habilidades arcanas. \nUna habilidad arcana es un poder sobrenatural o el reflejo \ndel conocimiento de una serie de conjuros relacionados. Du-\nrante la creación del personaje deberán destinarse puntos de \nhabilidad de manera normal si se desea comenzar el juego \ncon capacidades de este tipo. Consulta el capítulo «Magia» \n(página 184) para más información y para ejemplos de habi-\nlidades arcanas que los jugadores pueden escoger.\n5. CITA: ESCOGE UNA\nEscoge la frase que define la forma de pensar y actuar de tu per-\nsonaje, el tipo de frase lapidaria que tu personaje dice en situa-\nciones dramáticas: «Volveré», «Cuanto más pierdes, más ganas», \n«Me encanta que los planes salgan bien»… A todos los efectos, \ntrata la cita como un aspecto, con la condición de que el perso-\nnaje tendrá que decir la frase para activarlo.\n6. DRAMA: COMIENZAS  \nCON 5 PUNTOS\nEl atributo de Drama da una medida relativa del nivel de po-\nder del personaje manteniendo su equilibrio en la historia. Si el \npersonaje es más poderoso, tendrá una puntuación en Drama \nmenor, pudiendo influir menos en la narración y dependiendo \nmás de sus puntuaciones. En cambio, si el personaje es compara-\ntivamente menos poderoso, tendrá una puntuación superior en \nDrama, lo que le permitirá modificar más la historia, que com-\npensa sus atributos con puntuación baja. Al comienzo de cada \nsesión de juego, un personaje tendrá tantos puntos dramáticos \ncomo su puntuación de Drama.\nDurante el juego, los jugadores pueden utilizar puntos dramáti-\ncos para activar aspectos o evitar su activación (ver página. 42), \nlo que les permite influir en la historia mejorando sus posibili-\ndades de éxito en ciertas acciones o influyendo negativamente \nen las de otros personajes. Por otro lado, las complicaciones y \notros aspectos adversos pueden proporcionar puntos dramá-\nticos adicionales al personaje cuando sean activados por el di-\nrector de juego (u otro personaje) durante la partida. Por tanto, \nes una buena idea tener ciertos aspectos negativos que puedan \naparecer con facilidad en la historia. Si un personaje jugador re-\ncibe puntos adicionales durante el juego, su total de puntos dra-\nmáticos puede superar su puntuación de Drama. Sin embargo, \nal comienzo de la siguiente sesión recuperará todos los puntos \ngastados y perderá cualquier exceso de puntos dramáticos que \ntuviera, y empezará con tantos como su puntuación de Drama. \nEl uso de puntos dramáticos se describe más extensamente en el \ncapítulo «Sistema» (ver página 42).\nUn personaje jugador normal comienza con una puntuación de \nDrama 5. Sin embargo, los jugadores pueden modificarla, con \nel permiso del director de juego, para comenzar con personajes \nde mayor o menor poder. Para ello considera que un punto de \nDrama puede cambiarse por dos puntos de característica o cua-\ntro puntos de habilidades, o un punto de característica más dos \npuntos de habilidades. También puede hacerse el cambio inver-\nso para tener mayor puntuación en Drama. Tanto si se aumen-\nta como disminuye la puntuación, un personaje \ndebe empezar el juego con una puntuación de \nDrama entre 1 y 10.\n7. OTRAS PUNTUACIONES:  \nHAZ LOS CÁLCULOS\nTodos los personajes tienen unas puntuaciones \nque utilizarán a lo largo del juego y que se calculan \nde la siguiente manera:\n\tAguante: Tu Aguante es igual a la suma de tu \nFortaleza más la mitad de tu Voluntad.\n\tResistencia: El total de tus puntos de Resisten-\ncia es tu Aguante multiplicado por 3.\n\tDefensa: Tu Defensa es igual a la característica \nReflejos más la habilidad más alta entre forma \nfísica y combate más 5. Tu Defensa estando des-\nprevenido es tu Defensa menos 3.\nEjemplos de citas\nNunca pienso en el futuro: ya llegará.\nPiensa mal y acertarás.\nSoy el mejor en lo que hago, pero lo que hago no es muy agradable.\nNo te preocupes, todo saldrá bien.\nSiempre estoy preparado para lo peor.\nSi necesitas una segunda oportunidad, estás muerto.\nLa pluma es más fuerte que la espada.\nEl conocimiento es poder.\nLos susurros del abismo me advierten…\nPuedes correr pero no esconderte.\nEn esta votación yo tengo dos votos: el mío y el de mi pistola.\nCarpe diem.\nEncontraré a ese malnacido.\nLa curiosidad mató al gato, pero ellos tienen siete vidas.\n26",
+    "characters_total": 5419
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

@@ -1,0 +1,115 @@
+{
+  "revision": 2,
+  "escenas": 12,
+  "orden": [
+    "S00 — El encargo de Mara",
+    "S01 — Llegada y primera lectura del hotel",
+    "S02 — El hotel habitado",
+    "S03 — Trato con Elvira y transferencia",
+    "S04 — Indicios de vigilancia y preparación",
+    "S05 — Absalón y la melodía",
+    "S06 — Operación de la Fraternita",
+    "S07a — Los retoños oscuros despiertan",
+    "S07b — Incendio y evacuación",
+    "S08 — Respuesta a la crisis",
+    "S09 — Consecuencias inmediatas y salida",
+    "S10 — Informe al Coro y epílogo"
+  ],
+  "palabras_cuerpo_e_indice": 8172,
+  "criterio_recuento": "Palabras del cuerpo, índice y tablas OOXML; excluye encabezado y pie. Puede diferir del contador de Word.",
+  "paginas_verificadas": null,
+  "campos_pagina": "13 PAGEREF (12 escenas y reparto), PAGE en pie y STYLEREF en encabezado; requieren actualización en Word",
+  "enlaces_internos": 13,
+  "fichas_reparto": 12,
+  "imagenes_incrustadas": 0,
+  "tablas": 2,
+  "integridad_zip": true,
+  "reapertura_python_docx": true,
+  "sha256_docx": "74eaa760bdb04e3573389f6567ab36074d74c8c5c10b1d171a9407c864d9e175",
+  "fichas_reparto_verificadas": 12,
+  "escenas_sin_cambios_respecto_a_v1": true,
+  "cobertura_dialogos": [
+    {
+      "fuente": "tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 63,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": [
+        "extremadamente difícil"
+      ]
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S01/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 2,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S02/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 5,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S03/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 3,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S04/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 3,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S05/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 3,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S06/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 2,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S07a/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 0,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S07b/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 2,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S08/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 1,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S09/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 3,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    },
+    {
+      "fuente": "tareas/guiones-restantes/S10/guion-direccion-v2.md",
+      "fragmentos_entre_comillas_o_dialogados": 7,
+      "faltan_dialogos": [],
+      "etiquetas_no_dialogadas_no_reproducidas": []
+    }
+  ],
+  "fragmentos_verificados": 94,
+  "integridad_original_y_extraccion": true,
+  "integridad_recurso_R05": true,
+  "recibos_mecanicos_heredados": 20,
+  "renderizado_disponible": false,
+  "motivo_renderizado": "El renderizador empaquetado falla: LibreOffice soffice.exe was not found on PATH. Word.Application tampoco está registrado.",
+  "paginacion_visual_verificada": false,
+  "pdf_final_generado": false
+}

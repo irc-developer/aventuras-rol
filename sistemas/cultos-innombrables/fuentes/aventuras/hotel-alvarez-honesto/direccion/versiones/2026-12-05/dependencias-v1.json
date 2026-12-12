@@ -1,0 +1,304 @@
+{
+  "id": "hotel-consolidated-gm-script-review-v1",
+  "revision": 1,
+  "estado": "edicion-de-revision-no-definitiva",
+  "publico": "dj",
+  "edicion_fuente": "unknown",
+  "alcance": "Publicación editorial derivada; no modifica fuentes, canon ni decisiones creativas.",
+  "orden_escenas": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07a",
+    "S07b",
+    "S08",
+    "S09",
+    "S10"
+  ],
+  "entradas": [
+    {
+      "ruta": "aventura.md",
+      "sha256": "0c996a60ed75e429cfbd6171d6ab7d46e1403c4a5ba7b793bf0eb1cca1fa7758"
+    },
+    {
+      "ruta": "extracciones/c55841dd79d269df.json",
+      "sha256": "7004d3fea2c104d7bf5d0adee07c5ad18a0a921d23c69e5a5de949f7e8cfd2c5"
+    },
+    {
+      "ruta": "originales/c55841dd79d269df-hotel.pdf",
+      "sha256": "c55841dd79d269df3cf8f94f9fdf03b59249f82c3ccea2e247526eff17fc099e"
+    },
+    {
+      "ruta": "reglas.md",
+      "sha256": "93bc82f7b5ffd057c018ac20261c4085ae2c73df9d54ccc70bbe0aaa6a60d302"
+    },
+    {
+      "ruta": "sesiones/01/preparacion.md",
+      "sha256": "cbbb96f093d502f3d920c767d38311a6576ab640664565acd82c2419697e13a1"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/areas.md",
+      "sha256": "ddc5c130db98a8711e0067c20ca56c3bafd6ba52ab5fa06dc387233b2ec65b87"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/decisiones.md",
+      "sha256": "0c33da79c1fde2c1967c5a65f313b129ce76a383fd640ec7dcfbe631f3d9f6e3"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/distribucion-base.md",
+      "sha256": "d645ebd8b67e3c324320b1227eb3f608e60f0a591ba1ead14ec8e389ef0f6f68"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/guia-visual.md",
+      "sha256": "772a10b63cf068263c4e4b8a568e44643b82bc7f28c4d521bdd2ad6334424aff"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/mapa-orientacion-jugadores-v1.png",
+      "sha256": "22c0f6eb41e61c1671945656c7473ab96c88790f202e73d8eab5afbe311d183b"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/plano-esquematico.svg",
+      "sha256": "1dce84506c8b8e840506e62b66c9d1088a316252f1d94bbde64444eddf5b96ff"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/prompt-mapa-jugadores.md",
+      "sha256": "7841afbdf4a448b603b9ea106a1601f17f03b4c667e129fae14e3d78a63f9a0e"
+    },
+    {
+      "ruta": "tareas/desarrollo-escenario/recursos.md",
+      "sha256": "bab314f8f2c6fac1e275e4683e31eebcd0537d14b6161342bdb17bb4aae83f19"
+    },
+    {
+      "ruta": "tareas/descomposicion-escenas/fichas-base-escenas.md",
+      "sha256": "c6deb1a7f2e872356fed7b8a78542e9369dbf01baa2d8061bf6a27200c7d6896"
+    },
+    {
+      "ruta": "tareas/descomposicion-escenas/propuesta-estructura.md",
+      "sha256": "1dee01ce6cd8236a81716a9beea76468a9df1e3d052fe2c54672631147b2f3e9"
+    },
+    {
+      "ruta": "tareas/descomposicion-escenas/S00-encargo-mara/dependencias-v2.json",
+      "sha256": "386c539e230e69cdf98f05a942314fae2340280b903192beb70df7fe11018061"
+    },
+    {
+      "ruta": "tareas/descomposicion-escenas/S00-encargo-mara/entrega-v2.json",
+      "sha256": "15a4cc466630c744cfdef2406047bc87595c09b4ac3c8de53592de3702800195"
+    },
+    {
+      "ruta": "tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
+      "sha256": "b496b32c990951d41b996c9c6ed613f0dbde380c102461c7d7004e57c8ce801c"
+    },
+    {
+      "ruta": "tareas/descomposicion-escenas/S00-encargo-mara/referencias-reglas-v2.json",
+      "sha256": "3c6aa7ceec49f46c043f7ebbc576ea232aecd9020361188a198c98836dc14bb1"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/indice-v2.md",
+      "sha256": "fee0057dc74006d0fd9f602078454c56a8a5458506ced5ffac5d349208686417"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/revision/auditoria.md",
+      "sha256": "e28ea6e93f90e7af950c2e888dd81279209b06d5e5e9afca32f4d9c7e27bed71"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/revision/lecturas-manual.json",
+      "sha256": "50947d37623b908ab5fe5eafd4c9b97aba83a3175f7dd2bafe66af05228f2c92"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/revision/tiradas.md",
+      "sha256": "2b3e26b8bfea5d0a165342e48ac21d8baf9af917413adbec73ac344778c87e75"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S01/guion-direccion-v2.md",
+      "sha256": "3dea7db8b62422d310f290ec1dde24bf8bab30d6d5ba2cac822f3d15ff409623"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S01/hoja-direccion-v2.md",
+      "sha256": "3268f42fd5f4815836a432dadc5d860ef8789f7bec9799c0ce26941233607239"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S02/guion-direccion-v2.md",
+      "sha256": "f3964ffb9a6f4556e14bc65eab71e60c75705b191380a169110ad83085f2d2b8"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S02/hoja-direccion-v2.md",
+      "sha256": "34d9c98e2febdf749bc47f048dea2f7347bd95829e69bd6cb07488eb98e640ed"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S03/guion-direccion-v2.md",
+      "sha256": "e237e710bf7e6e90525da2a8e906a6fe8174fa2d6f5b0fbddd0720badd5b97fa"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S03/hoja-direccion-v2.md",
+      "sha256": "e82f0ba094bd13fbcd45faf74e0c84316825538b869d3e1431f5fab23c89e873"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S04/guion-direccion-v2.md",
+      "sha256": "269b3950cebb4c1061d2135875d6263159ac3c9c01da53c7cb1f11a8d11a75fc"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S04/hoja-direccion-v2.md",
+      "sha256": "f5253e43777f9e19cf0e086b13c95cb4e4b37ce2a39da966de869dbe762a37b8"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S05/guion-direccion-v2.md",
+      "sha256": "6a48aef9b7699b68929040da8e8cf1e42f5d8846fda8e3cd63deeb131dcfae4d"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S05/hoja-direccion-v2.md",
+      "sha256": "fb5f7532d56baa8b114b8d970924cf270ad1a0869f777f28ae1d419ee4a18499"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S06/guion-direccion-v2.md",
+      "sha256": "97db8f11edd5c94f5c89a0828541d93f40b919a4a527ced171152ae3fe531ee9"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S06/hoja-direccion-v2.md",
+      "sha256": "7ac20fdfd41ab831ff904f864938c126ade56ba0dc78343e5160ba960ee798f4"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S07a/guion-direccion-v2.md",
+      "sha256": "97562e8bc63a03a93c458900dea19cfe9aee9f36453a3456790784c6493acc15"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S07a/hoja-direccion-v2.md",
+      "sha256": "30018f7c7a1f8da392c4f77c60709e7057932eb7bff3d593d0cd89daccb668e4"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S07b/guion-direccion-v2.md",
+      "sha256": "837ed4666aa47108b72f49727d5a2b8a964113dabe53ab9629e392b4b1a90da3"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S07b/hoja-direccion-v2.md",
+      "sha256": "2ab75cda2967727b83457483bd17bd4d27104498943fb08c505486cffc08e094"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S08/guion-direccion-v2.md",
+      "sha256": "080c7df1fcb528980b603ae9626f0d9c6126e891fc0d7a3d9b0a75e5fedb6e80"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S08/hoja-direccion-v2.md",
+      "sha256": "2bd2aeeea667cc9594d38eeed6744a6c673ef60e6e592219d205d11cc26aa5c3"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S09/guion-direccion-v2.md",
+      "sha256": "844407c79d85f73cc74849b28f56f4487103cbfccd5ccccf8f68e0bda84534df"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S09/hoja-direccion-v2.md",
+      "sha256": "3024eed9f6411802d7488b4c8bcc9a3406b768db9d611e65e88037a67705fcf8"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S10/guion-direccion-v2.md",
+      "sha256": "a8e1f7511b76a1a90f254d77ba7f7492f68760e03377431c305bc95527f2e4e5"
+    },
+    {
+      "ruta": "tareas/guiones-restantes/S10/hoja-direccion-v2.md",
+      "sha256": "2d15b043eb9c35634140d05c76aeec8c56f1c29d7b655b634c2ad3ebe1a17ac0"
+    }
+  ],
+  "correspondencia": [
+    {
+      "escena": "S00",
+      "guion_vigente": "tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S01",
+      "guion_vigente": "tareas/guiones-restantes/S01/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S02",
+      "guion_vigente": "tareas/guiones-restantes/S02/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S03",
+      "guion_vigente": "tareas/guiones-restantes/S03/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S04",
+      "guion_vigente": "tareas/guiones-restantes/S04/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S05",
+      "guion_vigente": "tareas/guiones-restantes/S05/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S06",
+      "guion_vigente": "tareas/guiones-restantes/S06/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S07a",
+      "guion_vigente": "tareas/guiones-restantes/S07a/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S07b",
+      "guion_vigente": "tareas/guiones-restantes/S07b/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S08",
+      "guion_vigente": "tareas/guiones-restantes/S08/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S09",
+      "guion_vigente": "tareas/guiones-restantes/S09/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    },
+    {
+      "escena": "S10",
+      "guion_vigente": "tareas/guiones-restantes/S10/guion-direccion-v2.md",
+      "localizadores": "Ver referencias mecánicas junto al pasaje; aventura PDF 1–4 / pp. 20–23.",
+      "criterio": "Selección de contenido jugable; narración y diálogo conservados; instrucciones comunes consolidadas; metadatos e historial omitidos."
+    }
+  ],
+  "salidas": [
+    {
+      "ruta": "guion-completo.docx",
+      "sha256": "9a62276597e1310285d6776971d8797fbda504c599e201091bdf5fe27faac409"
+    },
+    {
+      "ruta": "contenido-editorial.json",
+      "sha256": "e7cae3cf7137166725c9b80d0f0187ce89fedcabb1e0e232444b3b49a8b278df"
+    },
+    {
+      "ruta": "preparar-contenido.py",
+      "sha256": "883967f94e58091f3e3bda47408d0a0b63596b0c21fd5211eca4a10f0e191de3"
+    },
+    {
+      "ruta": "generar-guion.py",
+      "sha256": "1a81312b978c34caf19d32effcc1f9782943730c35e3775789cfade9bfbc757f"
+    },
+    {
+      "ruta": "validar-guion.py",
+      "sha256": "ebe00d915f627f6f73cbdde1de26b218f4cef9b40b111a43fc4fa95ea436a541"
+    }
+  ],
+  "recursos_separados": {
+    "R05": "tareas/desarrollo-escenario/mapa-orientacion-jugadores-v1.png",
+    "R01": "tareas/desarrollo-escenario/plano-esquematico.svg"
+  }
+}

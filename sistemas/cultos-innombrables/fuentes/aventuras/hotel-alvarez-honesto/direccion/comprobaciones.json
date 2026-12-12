@@ -1,4 +1,5 @@
 {
+  "revision": 3,
   "escenas": 12,
   "orden": [
     "S00 — El encargo de Mara",
@@ -14,16 +15,18 @@
     "S09 — Consecuencias inmediatas y salida",
     "S10 — Informe al Coro y epílogo"
   ],
-  "palabras_cuerpo_e_indice": 7794,
+  "palabras_cuerpo_e_indice": 8230,
   "criterio_recuento": "Palabras del cuerpo, índice y tablas OOXML; excluye encabezado y pie. Puede diferir del contador de Word.",
   "paginas_verificadas": null,
-  "campos_pagina": "12 PAGEREF, PAGE en pie y STYLEREF en encabezado; requieren actualización en Word",
-  "enlaces_internos": 12,
+  "campos_pagina": "13 PAGEREF (12 escenas y reparto), PAGE en pie y STYLEREF en encabezado; requieren actualización en Word",
+  "enlaces_internos": 13,
+  "fichas_reparto": 12,
   "imagenes_incrustadas": 0,
-  "tablas": 3,
+  "tablas": 2,
   "integridad_zip": true,
   "reapertura_python_docx": true,
-  "sha256_docx": "9a62276597e1310285d6776971d8797fbda504c599e201091bdf5fe27faac409",
+  "sha256_docx": "20d4ee93f22c7bd5453807f4c35da5b94a52a2479016e735ccf093f48771efee",
+  "fichas_reparto_verificadas": 12,
   "cobertura_dialogos": [
     {
       "fuente": "tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
@@ -107,5 +110,8 @@
   "renderizado_disponible": false,
   "motivo_renderizado": "El renderizador empaquetado falla: LibreOffice soffice.exe was not found on PATH. Word.Application tampoco está registrado.",
   "paginacion_visual_verificada": false,
-  "pdf_final_generado": false
+  "pdf_final_generado": false,
+  "unico_cambio_respecto_a_v2": "Nota de dirección privada en S00: trasfondo aprobado de Mara sobre Bohdan.",
+  "trasfondo_fuera_de_dialogos_y_narracion": true,
+  "reparto_sin_cambios": true
 }

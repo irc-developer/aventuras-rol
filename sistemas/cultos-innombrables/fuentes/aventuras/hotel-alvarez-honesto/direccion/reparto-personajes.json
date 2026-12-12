@@ -1,0 +1,93 @@
+{
+  "revision": 2,
+  "fecha": "2026-12-09",
+  "publico": "dj",
+  "titulo": "Personajes: guía de interpretación",
+  "criterio": "Resumen editorial de fuentes existentes; no desarrolla rasgos, objetivos ni decisiones nuevas.",
+  "entradas": [
+    {
+      "nombre": "Mara Vesper",
+      "descripcion": "La Directora, voz del Coro en el encargo.",
+      "comportamiento": "Cálida, precisa y práctica; ante lo imprevisto se vuelve analítica. Su interés por el riesgo precede sutilmente al consuelo.",
+      "objetivo": "Recuperar el Sillón y recibir observaciones; busca conocimiento y rupturas. Usarlo es opcional; desconoce los planes del hotel.",
+      "fuentes": [{"ruta": "tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md", "localizador": "Interpretar a Mara durante esta reunión; conocimiento y límites; momentos B1–B3"}]
+    },
+    {
+      "nombre": "Elvira Ramírez",
+      "descripcion": "Traficante de antigüedades, menuda y con ojo para los negocios.",
+      "comportamiento": "Nerviosa, cauta, poco valiente; oculta sus intenciones y quiere irse pronto. No ha usado el Sillón.",
+      "objetivo": "Concluir la entrega al destinatario del Coro y reducir su exposición. La compra ya está cerrada.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 1, 3–4 / páginas impresas 20, 22–23: gancho, sucesos y ficha de Elvira"}, {"ruta": "tareas/guiones-restantes/S03/guion-direccion-v2.md", "localizador": "PNJ y diálogo; compra cerrada a cargo del Coro"}]
+    },
+    {
+      "nombre": "Absalón ben Eleazar",
+      "descripcion": "Mago cabalístico; delgado, cadavérico e inquietante. Se presenta como turista israelí; habla español con fluidez.",
+      "comportamiento": "Alerta, reservado y habituado a la magia; sonríe torvamente. Toca la flauta y espera aprovechar el caos.",
+      "objetivo": "Robar el Sillón. Cree que está en reuniones hasta averiguar otra cosa; solo puede huir con él si lo alcanza.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 2–4 / páginas impresas 21–23: llegada, sucesos y ficha de Absalón"}, {"ruta": "tareas/guiones-restantes/S05/guion-direccion-v2.md", "localizador": "PNJ y diálogo; situación e información"}]
+    },
+    {
+      "nombre": "Miguel",
+      "descripcion": "Militar de permiso, alojado desde hace dos días; infiltrado de la Fraternita.",
+      "comportamiento": "Callado; apenas disimula su desprecio por la magia. Fotografía discretamente edificio, entorno y ocupantes.",
+      "objetivo": "Vigilar y dar la señal del ataque. Oculta su función; los demás huéspedes no conocen su plan.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 2 / página impresa 21: personajes presentes, sospechas y sucesos"}]
+    },
+    {
+      "nombre": "Laura Álvarez-Honesto",
+      "descripcion": "Recepcionista e hija menor de la familia.",
+      "comportamiento": "Recibe, orienta y responde desde lo que sabe; puede avisar de una llegada o preguntar por un peligro observado.",
+      "objetivo": "Atender la recepción. No se ha establecido una agenda personal adicional ni conocimiento del Sillón.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 2 / página impresa 21: personajes presentes"}, {"ruta": "tareas/guiones-restantes/S01/guion-direccion-v2.md", "localizador": "PNJ y diálogo; partitura flexible"}]
+    },
+    {
+      "nombre": "Eneko Álvarez-Honesto",
+      "descripcion": "Padre de Laura y Aitor, cocinero del hotel.",
+      "comportamiento": "Su actividad de referencia es el trabajo en cocina; responde a lo que presencie, sin conocer por defecto el objeto ni el ataque.",
+      "objetivo": "Sostener el servicio de cocina. No tiene una agenda individual adicional definida.",
+      "fuentes": [{"ruta": "tareas/descomposicion-escenas/fichas-base-escenas.md", "localizador": "S02: situación y objetivos de los presentes; Eneko"}, {"ruta": "tareas/desarrollo-escenario/areas.md", "localizador": "A06: cocina y zona de servicio"}]
+    },
+    {
+      "nombre": "Blanca Álvarez-Honesto",
+      "descripcion": "Madre de Laura y Aitor, administradora del hotel.",
+      "comportamiento": "Atiende la administración; su ubicación depende de la situación. No comparte automáticamente los secretos de Elvira o Miguel.",
+      "objetivo": "Mantener la actividad del hotel. No tiene una agenda individual adicional definida.",
+      "fuentes": [{"ruta": "tareas/descomposicion-escenas/fichas-base-escenas.md", "localizador": "S02: situación y objetivos de los presentes; Blanca"}]
+    },
+    {
+      "nombre": "Aitor Álvarez-Honesto",
+      "descripcion": "Hermano mayor de Laura, camarero y chico para todo.",
+      "comportamiento": "Ayuda con la descarga y puede orientar sobre lo que haya presenciado. Solo conoce la caja después de descargarla; no explica sus poderes.",
+      "objetivo": "Atender tareas del hotel y la logística de la entrega; ante peligro puede ofrecer ayuda.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 2 / página impresa 21: familia y descarga"}, {"ruta": "tareas/guiones-restantes/S01/guion-direccion-v2.md", "localizador": "Respuesta a la intervención"}, {"ruta": "tareas/guiones-restantes/S09/guion-direccion-v2.md", "localizador": "PNJ y diálogo"}]
+    },
+    {
+      "nombre": "Marcos y Carlos",
+      "descripcion": "Jóvenes ejecutivos y amantes; familias conservadoras y adineradas. Llegaron en coches distintos y ocupan habitaciones separadas.",
+      "comportamiento": "Alegan un viaje de negocios; se ponen nerviosos ante miradas o preguntas personales. Temen detectives enviados por sus familias.",
+      "objetivo": "Estar juntos con discreción. Su secreto no se relaciona con el Sillón.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 2 / página impresa 21: personajes presentes y sospechas"}]
+    },
+    {
+      "nombre": "Beatriz",
+      "descripcion": "Fotógrafa profesional de vacaciones; vino en moto a fotografiar el paisaje.",
+      "comportamiento": "Sociable y curiosa: inicia conversación, pregunta y puede coquetear si alguien le atrae.",
+      "objetivo": "Disfrutar sus días libres y fotografiar el entorno. No es espía ni conoce el plan de las facciones.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 2 / página impresa 21: personajes presentes y sospechas"}]
+    },
+    {
+      "nombre": "Caballeros de la Fraternita Vera Lucis",
+      "descripcion": "Paramilitares fanáticos, entrenados, con armas silenciadas y protección.",
+      "comportamiento": "Parcos, coordinados y sin piedad con testigos; prefieren morir a retirarse. Una rendición no garantiza seguridad.",
+      "objetivo": "Eliminar a quienes consideran nigromantes y cualquier manifestación sobrenatural; también atacan a civiles presentes.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 3–4 / páginas impresas 22–23: operación, organización y ficha de Caballero"}, {"ruta": "tareas/guiones-restantes/S06/guion-direccion-v2.md", "localizador": "Respuesta a la intervención"}]
+    },
+    {
+      "nombre": "Retoños oscuros",
+      "descripcion": "Cuatro criaturas que, dormidas, parecen árboles del bosque.",
+      "comportamiento": "Si despiertan y llegan, atacan a quien ven salvo al portador de la flauta; obedecen mensajes tocados. No son aliados de la Fraternita.",
+      "objetivo": "Sin agenda personal desarrollada: siguen esa conducta y las órdenes efectivas. Callar la música no los duerme automáticamente.",
+      "fuentes": [{"ruta": "extracciones/c55841dd79d269df.json", "localizador": "PDF físico 3–4 / páginas impresas 22–23: despertar y flauta"}, {"ruta": "tareas/guiones-restantes/S07a/guion-direccion-v2.md", "localizador": "PNJ; conducta y control"}]
+    }
+  ]
+}

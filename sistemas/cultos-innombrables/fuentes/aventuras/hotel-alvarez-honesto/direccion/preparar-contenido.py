@@ -32,11 +32,15 @@ Recepción distribuye hacia las zonas comunes; enfrente está la escalera al pas
 El trato se celebra en la sala de reuniones, al final de un pasillo lateral corto. La caja del Sillón se guarda en la sala de estar, próxima pero distinta, cerrada y vigilada desde la descarga hasta la entrega. Quién custodia la llave y cómo se organiza esa vigilancia siguen por concretar; no añadas un guardia por defecto.
 Antes de cambiar de escena, sitúa a las personas, la caja y la flauta; distingue lo que cada cual vio, le contaron o supone. Presenta solo señales perceptibles. Los PNJ no recuperan información, posiciones ni recursos perdidos por pasar a otro apartado. Hablar, recibir información evidente y decidir no requieren tiradas.''')
 add('indice', 'Índice de escenas')
+cast = json.loads((BASE/'reparto-personajes.json').read_text(encoding='utf-8'))
+add('reparto', cast['titulo'], id='personajes', entradas=cast['entradas'])
 
 scene('S00', 'El encargo de Mara', 'Inicio; prescindible si se resume el encargo', 'Reunión presencial discreta con Mara antes del viaje. No presupongas que los protagonistas se sientan, escuchan o aceptan.')
 prose('''Mara empieza cálida, precisa y útil: la Directora. Una pregunta cada vez, sin metáforas teatrales constantes. Ante algo imprevisto puede pasar brevemente a la Analista: voz más neutra, pide un detalle y espera; después vuelve a la logística. Su atención al riesgo puede preceder al consuelo una vez, sin sonrisa cruel ni amenaza.
 Debe comunicar sin tirada: Elvira, objeto y hotel; compra cerrada a cargo del Coro; recogida e informe; promesa de conocimiento, coste peligroso y uso opcional. Si cortan la reunión, anota qué no llegaron a oír. El Sillón no está presente.
 Mara conoce el encargo y lo atribuido al objeto. No le atribuyas el asalto, Miguel, Absalón, la flauta ni los mecanismos exactos del Sillón. Reserva su objetivo secreto y la Audiencia del Telón. Ningún gesto suyo tiene efecto sobrenatural.''')
+background = json.loads((ADVENTURE/'tareas/trasfondo-mara-bohdan/decision-v1.json').read_text(encoding='utf-8'))
+add('direccion', '**Trasfondo reservado — Bohdan.** '+background['texto_guion'], id=background['id'])
 
 # Se conserva la conversación desarrollada. La selección elimina metadatos,
 # duplicaciones explicativas y notas sobre el proceso de desarrollo.
@@ -235,17 +239,6 @@ say('Mara, solo si el contacto quedó establecido','De acuerdo. Lo dejamos aquí
 transition('El informe puede ocurrir por partes o nunca. Termina con lo realmente comunicado, sin cambio automático de Metatrama.')
 
 add('seccion','Referencias compartidas',id='referencias')
-sub('Reparto esencial')
-add('tabla','',columnas=['Personaje','Interpretación y conocimiento'],filas=[
-['Mara Vesper','Voz del Coro. Cálida, precisa y práctica; breve registro analítico ante lo imprevisto. Quiere recogida e informe, no uso obligatorio. Sabe solo lo establecido o comunicado.'],
-['Elvira Ramírez','Traficante de antigüedades. Quiere terminar y marcharse. No ha usado el Sillón. Aitor puede conocer la logística que presenció.'],
-['Laura','Recepción, hija de Eneko y Blanca. Orienta y mantiene el servicio desde lo que sabe.'],
-['Eneko y Blanca','Cocinero y administradora. No conocen por defecto los secretos del objeto ni el plan de las facciones.'],
-['Aitor','Camarero y chico para todo. Conoce la caja y su ubicación solo tras ayudar a descargarla; no explica su naturaleza.'],
-['Marcos y Carlos','Ejecutivos, amantes alojados en cuartos separados. Buscan discreción y temen detectives de sus familias. Su secreto no se relaciona con el Sillón.'],
-['Beatriz','Fotógrafa de vacaciones, sociable y curiosa; puede iniciar charla. No es espía ni conoce el plan.'],
-['Miguel','Militar de permiso, infiltrado de la Fraternita; lleva dos días en el hotel. Callado, fotografía discretamente y desprecia la magia. No comparte sus secretos con otros huéspedes.'],
-['Absalón ben Eleazar','Hechicero que perdió la subasta. Quiere robar el Sillón y cree que está en reuniones. Música, desplazamientos y fuga dependen de medios y conocimiento reales.']])
 sub('Progresión independiente y ritmo')
 prose('''Sin intervención: vigilancia de Elvira y observación de Miguel; llegada y descarga de la caja; llamada y melodía casi simultáneas; sabotaje, bloqueo y toma de posiciones; irrupción si es viable; retoños solo si la flauta los despierta y llegan; intento de robo de Absalón solo si alcanza el objeto y conserva salida. El fuego no pertenece a un reloj automático. Cada fase cambia con la intervención del grupo.
 Si falta tiempo: comprime orientación y conversaciones ya resueltas; centra la presión en la prioridad que elijan los protagonistas. Simplifica consecuencias secundarias sin borrar preparativos exitosos ni imponer revelaciones. Reserva cierre para S09; S10 puede ser breve o quedar para después.''')
@@ -275,5 +268,5 @@ sub('Recursos y consulta de reglas')
 cue('R05 — Mapa de orientación para jugadores: mostrar cuando conozcan los espacios. No es táctico ni métrico y no revela posiciones. R01 — Plano esquemático: consulta privada del DJ, sin escala ni ventanas exactas. Ambos se conservan como archivos separados; el guion funciona sin mostrarlos.')
 prose('Reglas: Cultos Innombrables, edición desconocida, modo rol, sin expansiones. Se conservan las aplicaciones y los pendientes de la revisión v2. Manual oficial consultado previamente mediante el motor de reglas en solo lectura; referencias a PDF físico y página impresa junto a cada intervención. La aventura publicada, de Ricardo Dorda en Rol Gratis Volumen 1, ocupa PDF 1–4 / pp. 20–23. Integridad, correspondencia con los originales y notas de revisión se conservan aparte, fuera del texto jugable.')
 
-(BASE/'contenido-editorial.json').write_text(json.dumps({'version':1,'titulo':'Una noche en el hotel Álvarez-Honesto','bloques':blocks},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+(BASE/'contenido-editorial.json').write_text(json.dumps({'version':3,'titulo':'Una noche en el hotel Álvarez-Honesto','bloques':blocks},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(f'Contenido editorial: {len(blocks)} bloques, {sum(b["tipo"]=="escena" for b in blocks)} escenas')

@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "id": "pc-natalia-engineer",
+  "status": "gm_review",
+  "system": {
+    "id": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "expansions": []
+  },
+  "concept": {
+    "original": "Natalia quiere una ingeniera demente. Como no tenemos nadie que sepa pelear es una buena oportunidad para tener una, hazle la ficha. De momento no le ponemos nombre.",
+    "original_source": {
+      "filename": "concepto-original.md",
+      "sha256": "473ad000f9654cc430675d9f5b92878200af6768e8448f932e074ce73a89de1e",
+      "type": "player_concept_relayed_and_combat_request_by_ivan",
+      "received_on": "2026-12-09",
+      "locator": "Petición inicial de Iván en este chat.",
+      "preservation": "Mensaje íntegro en UTF-8; salto final editorial en el archivo."
+    },
+    "explicit_requests": [
+      "Natalia quiere una ingeniera demente.",
+      "Iván pide que cubra la capacidad de combate que falta en el grupo.",
+      "Crear la ficha y dejar el nombre sin asignar.",
+      "Iván confirma en este chat que también pertenece al Coro de la Última Escena para la partida del hotel.",
+      "Iván pide una versión más oscura que transmita el horror de su locura, porque la primera propuesta resulta insuficiente.",
+      "Iván confirma el nombre Valeria Tuercas y solicita guardarlo; sustituye la decisión temporal de dejarlo sin nombre."
+    ],
+    "interpretations": [
+      "La locura debe constituir el núcleo del horror del personaje: una convicción invasiva sobre cuerpos y mecanismos, con lenguaje y conductas inquietantes.",
+      "Se conserva el concepto de ingeniera y su capacidad efectiva de combate; el nombre confirmado es Valeria Tuercas.",
+      "Pertenecer al Coro no determina rango, recursos, iniciación ni conocimientos concretos.",
+      "La petición autoriza profundizar la oscuridad; la biografía concreta y la naturaleza de lo que percibe siguen propuestas, sin convertirlo en una revelación objetiva del mundo."
+    ],
+    "new_proposals": [
+      "Cree que los cuerpos son máquinas mal ensambladas y que el dolor señala piezas que deberían sustituirse.",
+      "Percibe un tic irregular en el silencio y teme que proceda de su propio cuerpo; no se establece una causa sobrenatural ni se le concede información verdadera mediante ese ruido.",
+      "Dibuja despieces de personas y estudia dónde interrumpir su movimiento; combate con precisión y sin alardes.",
+      "La Corrección es el nombre de un proyecto obsesivo en sus cuadernos, no una máquina funcional ni un artefacto concedido.",
+      "Reformular rasgos, nombres de habilidades, cuatro hitos, cita, complicación y conducta; conservar las puntuaciones de v1.",
+      "Su horror incluye reconocer que sus seres queridos están empezando a parecerle conjuntos de piezas. No se fija que haya operado, mutilado o asesinado a nadie."
+    ],
+    "clarification_questions": [
+      "Revisar con Natalia e Iván esta convicción, sus manifestaciones y el grado de horror corporal que quieren representar.",
+      "Revisar los cuatro hitos, los nombres como aspectos y la complicación propuestos.",
+      "Acordar qué diagramas justifican Ocultismo 1; la obsesión y el tic no otorgan conocimientos verdaderos por sí mismos.",
+      "Revisar equipo, alcance profesional y relación individual con el Coro antes de jugar."
+    ],
+    "summary": "Ingeniera demente"
+  },
+  "narrative": {
+    "name": "Valeria Tuercas",
+    "age": null,
+    "profession": "Ingeniera mecánica",
+    "appearance": "Propuesta: ropa de taller escrupulosamente limpia, uñas oscuras de grasa que no logra quitarse y herramientas envueltas por separado. Mientras escucha a alguien, sigue con la mirada sus articulaciones. A veces apoya dos dedos en su propia muñeca y espera; no parece estar contando el pulso. Edad y aspecto físico por decidir.",
+    "public_background": "BORRADOR v2. Se formó en ingeniería mecánica y trabajó reparando maquinaria industrial. Ahora está convencida de que un organismo es un mecanismo que alguien ensambló mal. Para ella, el dolor señala una pieza defectuosa; una voz quebrada, una vibración fuera de tolerancia. No lo dice para provocar. Le parece una explicación precisa y cada vez le cuesta más entender las objeciones. En el silencio percibe un tic irregular que no consigue localizar. A veces comprueba que las máquinas están apagadas y sigue oyéndolo. Ha empezado a temer que el ruido venga de dentro.\n\nSus cuadernos mezclan mecanismos con despieces de cuerpos. Junto a los dibujos de personas conocidas aparecen dos columnas: «conservar» y «sustituir». En el dibujo que hizo de sí misma apenas queda nada en la primera. Llama La Corrección a un proyecto inconcluso que nunca explica entero. Cuando alguien expresa dolor, su primer impulso es acercarse con la serenidad de quien ya sabe qué pieza falla. Todavía entiende por qué los demás retroceden. Le aterra que un día esa reacción deje de tener sentido para ella.\n\nLleva años entrenando defensa personal y conoce el peso y el alcance de sus herramientas. En combate busca apoyos, articulaciones y el punto que hace ceder al contrario; después puede quedarse mirando el movimiento que ha detenido. Pertenece a El Coro de la Última Escena para la partida del hotel. Su antigüedad y vínculos individuales siguen abiertos.",
+    "motivations": [
+      "Propuesta: localizar y acallar el tic antes de que su propio cuerpo le resulte completamente ajeno.",
+      "Propuesta: terminar La Corrección para demostrar que el sufrimiento puede eliminarse sustituyendo lo que falla.",
+      "Propuesta: conservar a sus compañeros tal como son, aunque su obsesión insiste en mostrarle cómo podrían funcionar mejor."
+    ],
+    "personality": [
+      "Propuesta: explica cosas atroces con un tono bajo, paciente y casi consolador.",
+      "Propuesta: evita palabras como herida o mutilación y habla de desgaste, ajustes y sustituciones.",
+      "Propuesta: cuando una persona se mueve, estudia el mecanismo; cuando permanece inmóvil, espera que algo vuelva a ponerse en marcha.",
+      "Propuesta: a veces dice «eso no debería moverse así» y tarda demasiado en aclarar a qué se refiere."
+    ],
+    "relationships": [
+      "El Coro de la Última Escena es su culto confirmado; no se atribuye al Coro el origen ni la aprobación de La Corrección.",
+      "Propuesta: sus compañeros son personas a las que quiere conservar y a quienes todavía escucha cuando le piden que deje las herramientas.",
+      "Propuesta opcional: una antigua colega dejó de visitarla después de encontrar su propio despiece entre los planos; sin nombre, denuncia ni consecuencias fijadas."
+    ],
+    "fears": [
+      "Propuesta: que el tic sea el sonido de algo que está aprendiendo a moverse dentro de ella.",
+      "Propuesta: descubrir que también ha empezado a considerar sustituible aquello que hace reconocible a una persona.",
+      "Propuesta: sentir alivio, en lugar de horror, la primera vez que alguien le pida que lo repare."
+    ],
+    "roleplay_tips": [
+      "Habla despacio y con precisión; deja una pausa incómoda antes de decir a qué cuerpo o mecanismo te refieres.",
+      "Escucha el silencio después de apagar una máquina. Si alguien pregunta qué ocurre, responde: «Sigue».",
+      "Ante alguien herido, ofrece ayuda con sinceridad, pero pregunta «¿desde cuándo te falla?» en lugar de «¿te duele?».",
+      "En combate, describe la búsqueda de un apoyo o una articulación y el silencio posterior; no hace falta recrearse en heridas.",
+      "Cuando un compañero te pide que pares, puedes cerrar la bolsa de herramientas con esfuerzo y pedirle que siga hablándote.",
+      "Natalia decide cuándo cede a una tentación o se resiste. La obsesión puede causar un revés, una demora o una revelación incómoda sin imponer agresiones contra compañeros."
+    ],
+    "player_equipment": [
+      "Propuesta para revisión del DJ: bolsa de herramientas mecánicas corrientes, multímetro, linterna, guantes y gafas de trabajo.",
+      "Propuesta: cada herramienta va envuelta por separado y ocupa una posición numerada; una funda vacía lleva la etiqueta «cuando haga falta».",
+      "Propuesta: cuaderno de La Corrección, con planos, despieces y anotaciones sobre cuerpos. Su contenido expresa la obsesión y no concede saber médico ni diseños sobrenaturales funcionales.",
+      "El DJ debe resolver el uso de herramientas como armas; no se concede protección, daño de arma ni bonificación de prototipos automáticamente."
+    ],
+    "player_text": [
+      "BORRADOR v3: Valeria Tuercas, nombre confirmado por Iván; pertenencia al Coro confirmada. Se conserva la revisión oscura. La biografía concreta sigue propuesta.",
+      "Conserva las puntuaciones de v1: Combate 7, Ingeniería mecánica 7, Defensa 18, Iniciativa 9 y Resistencia máxima 18.",
+      "La habilidad de Combate sirve con armas o sin ellas. Golpear las articulaciones es su aspecto específico; no permite desmembrar ni incapacitar automáticamente.",
+      "La convicción sobre los cuerpos, el tic y La Corrección no acreditan una verdad sobrenatural ni conceden poderes. Ocultismo 1 conserva una fuente documental pendiente de acordar.",
+      "Su Estabilidad Mental máxima sigue siendo 18 y su Degeneración 0. La oscuridad del retrato no añade daño mental ni modifica esas puntuaciones."
+    ],
+    "gm_only": [
+      "Iván pidió horror más oscuro. Esta revisión propone alienación corporal, convicción invasiva y amenaza de despersonalización; no diagnostica un trastorno real ni explica la violencia mediante uno.",
+      "No se establece que haya mutilado, operado o matado a nadie. Los cuadernos son inquietantes por lo que proponen y por su progresión, no prueba de crímenes pasados.",
+      "El tic es una percepción propuesta del personaje. Su origen se mantiene indeterminado: no introducir una criatura, implante, dios o revelación verdadera sin otro acuerdo.",
+      "La Corrección es un proyecto personal inconcluso. No la conviertas en artefacto del Coro ni en solución mecánica disponible.",
+      "Separar los diagramas de Ocultismo 1 de los despieces obsesivos. Solo el conocimiento documentado y acordado es verdadero; el resto no resuelve misterios ni identifica seres.",
+      "Interpretación de baja intensidad: planos, silencios y vocabulario. Intensidad mayor: tentación de corregir su propio cuerpo y dificultad para reconocer a sus compañeros como personas. No fijar una lesión o un acto sin elección de Natalia.",
+      "No constan límites concretos de Natalia o de la mesa para horror corporal. La propuesta permite dejar los detalles físicos fuera de escena y pausar o cambiar de intensidad cuando lo pidan.",
+      "La complicación puede causar una demora, que revele sus dibujos o que insista en una intervención inoportuna. No obliga a atacar a un PJ ni anula la decisión de retirarse.",
+      "Se conserva la aportación de combate del grupo y las restricciones de equipo de v1. No se revela información privada del hotel ni se actualiza canon."
+    ],
+    "pressure_notes": [
+      "Cuanto más dolor hay alrededor, más persuasiva le resulta la idea de que todo podría resolverse mediante una corrección mecánica.",
+      "Puede contener una amenaza con competencia y después necesitar que alguien le recuerde que ya ha terminado.",
+      "Puede apartarse, guardar una herramienta o pedir compañía para resistirse; ni sus emociones ni una agresión se deciden automáticamente por la etiqueta de locura."
+    ]
+  },
+  "mechanics": {
+    "characteristics": {
+      "fortaleza": 5,
+      "reflejos": 6,
+      "voluntad": 3,
+      "intelecto": 6
+    },
+    "characteristic_aspects": {
+      "fortaleza": "No suelta hasta que cede",
+      "reflejos": "Precisión de instrumental",
+      "voluntad": "El ruido no la deja pensar",
+      "intelecto": "Todo tiene un despiece"
+    },
+    "milestones": [
+      "Se tituló en ingeniería y reparó maquinaria industrial durante años.",
+      "Entrenó defensa personal hasta ejecutar los golpes sin vacilar.",
+      "Empezó a dibujar despieces de personas entre sus planos de máquinas.",
+      "Dejó su empleo para trabajar a solas en un proyecto: La Corrección."
+    ],
+    "hidden_milestones": [],
+    "omitted_basic_categories": [],
+    "skills": [
+      {
+        "name": "Mover maquinaria",
+        "category": "physical",
+        "score": 6,
+        "narrative_reason": "Acondicionamiento y trabajo físico constantes; cubre la categoría física, con aspecto ligado al taller.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Golpear las articulaciones",
+        "category": "combat",
+        "score": 7,
+        "narrative_reason": "Combate 7 conservado. Busca apoyos y articulaciones con entrenamiento práctico; no concede pericia médica ni incapacitación automática.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Hablar sin inmutarse",
+        "category": "interaction",
+        "score": 3,
+        "narrative_reason": "Interacción 3 conservada: expresión serena y perturbadora. No impone miedo ni concede una capacidad sobrenatural.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Detectar desajustes",
+        "category": "perception",
+        "score": 6,
+        "narrative_reason": "Atención entrenada a cambios, vibraciones y pequeños detalles; no diagnostica lo sobrenatural.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Ocultar lo que está haciendo",
+        "category": "subterfuge",
+        "score": 2,
+        "narrative_reason": "Subterfugio 2 conservado: intenta esconder sus cuadernos y preparativos, pero no es una buena mentirosa.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Formación científica",
+        "category": "culture",
+        "score": 5,
+        "narrative_reason": "Cultura general con aspecto científico; los usos especializados requieren la profesión pertinente.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Ingeniería mecánica",
+        "category": "profession",
+        "score": 7,
+        "narrative_reason": "Núcleo técnico del concepto: diseñar, analizar y reparar mecanismos con medios y tiempo adecuados.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-engineer",
+          "manual-quote_drama"
+        ]
+      },
+      {
+        "name": "Diagramas de lo imposible",
+        "category": "occultism",
+        "score": 1,
+        "narrative_reason": "Ocultismo 1 conservado: rudimentos verdaderos de una fuente documental por acordar. Su convicción sobre cuerpos y máquinas no se convierte en verdad por este nombre.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-quote_drama"
+        ]
+      },
+      {
+        "name": "Electrónica de taller",
+        "category": "profession",
+        "score": 3,
+        "narrative_reason": "Formación complementaria en circuitos corrientes e instrumentación; no concede pericia informática avanzada.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-engineer",
+          "manual-quote_drama"
+        ]
+      }
+    ],
+    "quote": "No te muevas. Todavía puedo arreglarte.",
+    "drama": 5,
+    "complication": "Ve averías donde los demás ven personas.",
+    "derived": {
+      "aguante": 6,
+      "resistencia": 18,
+      "defensa": 18,
+      "iniciativa": 9,
+      "entereza": 6,
+      "estabilidad_mental": 18,
+      "bonificacion_dano_distancia": 1,
+      "bonificacion_dano_cuerpo_a_cuerpo": 3,
+      "degeneracion": 0
+    },
+    "section_refs": {
+      "characteristics": [
+        "manual-characteristics"
+      ],
+      "milestones": [
+        "manual-milestones"
+      ],
+      "skills": [
+        "manual-skills",
+        "manual-skill-categories",
+        "manual-skill-functions",
+        "manual-engineer",
+        "manual-quote_drama"
+      ],
+      "quote_drama": [
+        "manual-quote_drama"
+      ],
+      "derived": [
+        "manual-quote_drama",
+        "manual-derived",
+        "manual-health"
+      ],
+      "equipment": [
+        "manual-equipment",
+        "manual-damage"
+      ]
+    },
+    "gm_approvals": []
+  },
+  "rules_references": [
+    {
+      "id": "manual-concept",
+      "rule": "concept",
+      "label": "Concepto y enfoque",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 19,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-characteristics",
+      "rule": "characteristics",
+      "label": "Características y rasgos",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 20,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-milestones",
+      "rule": "milestones",
+      "label": "Hitos",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 21,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skills",
+      "rule": "skills",
+      "label": "Habilidades",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 22,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-quote_drama",
+      "rule": "quote_drama",
+      "label": "Cita y Drama",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 28,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-derived",
+      "rule": "derived",
+      "label": "Puntuaciones derivadas y complicación",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 29,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-health",
+      "rule": "health",
+      "label": "Resistencia",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 54,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-equipment",
+      "rule": "equipment",
+      "label": "Equipo",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 63,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-categories",
+      "rule": "skills",
+      "label": "Categorías básicas de habilidades",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 23,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-examples",
+      "rule": "skills",
+      "label": "Ejemplos de habilidades básicas",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 24,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-functions",
+      "rule": "skills",
+      "label": "Funciones de las categorías y alcance del combate",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 25,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-engineer",
+      "rule": "skills",
+      "label": "Ingeniero: especificar especialidad",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 26,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-damage",
+      "rule": "equipment",
+      "label": "Daño y armas",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 49,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    }
+  ],
+  "rules_engine": {
+    "authority": "gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "source_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "source_status": "available_hash_matches",
+    "checked_at": "2026-12-09T14:27:47+00:00"
+  },
+  "cult": {
+    "id": "faction-coro-ultima-escena",
+    "name": "El Coro de la Última Escena",
+    "player_name": "El Coro de la Última Escena",
+    "relationship": "Pertenencia confirmada por Iván; relación individual pendiente.",
+    "campaign_decision": "Iván responde: Sí, también es del Coro. Confirmación limitada a esta pertenencia y la partida del hotel."
+  },
+  "adventure": {
+    "id": "aventura-hotel-alvarez-honesto",
+    "requirements": [],
+    "fit_notes": [
+      "Puede analizar mecanismos, proponer reparaciones y ayudar a mover obstáculos; cada uso depende de medios, tiempo y situación.",
+      "Combate 7 cubre la carencia señalada por Iván sin fijar una estrategia o desenlace.",
+      "No se concede conocimiento previo de los secretos del hotel ni de los planes de los antagonistas."
+    ],
+    "reference_paths": [
+      "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/aventura.md"
+    ]
+  },
+  "party": {
+    "reference_ids": [
+      "pc-alan",
+      "pc-isidora"
+    ],
+    "complementarity_notes": [
+      "Comparación con las fichas actuales: Alan tiene Combate 2 e Isidora Combate 1; la ingeniera propone Combate 7, Forma física 6 y capacidades sobre máquinas."
+    ],
+    "overlap_notes": [
+      "Comparte formación científica con Alan, con especialidad mecánica frente a investigación biomédica. La coincidencia no exige cambiar ningún concepto."
+    ]
+  },
+  "decisions": [
+    {
+      "id": "engineer-scope-v1",
+      "status": "requested",
+      "source": "Petición inicial de Iván",
+      "decision": "Personaje de Natalia, ingeniera demente con capacidad de combate y sin nombre.",
+      "name_decision_superseded_by": "engineer-name-v3"
+    },
+    {
+      "id": "engineer-cult-v1",
+      "status": "approved",
+      "source": "Respuesta de Iván a la pregunta de afiliación en este chat",
+      "decision": "Miembro del Coro de la Última Escena para la partida del hotel; sin rango, recursos ni iniciación deducidos."
+    },
+    {
+      "id": "engineer-build-v1",
+      "status": "proposed",
+      "source": "Desarrollo desde el concepto y reglas leídas",
+      "decision": "Distribución, especialidad, rasgos, hitos, cita, complicación y equipo pendientes de revisión de Natalia e Iván.",
+      "superseded_by": "engineer-horror-v2"
+    },
+    {
+      "id": "engineer-horror-v2",
+      "status": "proposed",
+      "source": "correccion-original-v2.md: petición expresa de Iván de intensificar el horror",
+      "decision": "Sustituir el retrato excéntrico por una obsesión invasiva de reparación corporal; reformular texto y aspectos sin redistribuir puntos ni conceder poderes, heridas, crímenes o hechos de campaña."
+    },
+    {
+      "id": "engineer-name-v3",
+      "status": "approved",
+      "source": "nombre-confirmado-v3.md: petición expresa de Iván en este chat",
+      "decision": "Asignar y guardar el nombre Valeria Tuercas. Se conserva el identificador pc-natalia-engineer; esta aprobación no cambia el estado de las demás propuestas."
+    }
+  ],
+  "document_revisions": [
+    {
+      "version": 2,
+      "date": "2026-12-09",
+      "reason": "Horror de la locura solicitado por Iván",
+      "previous_record": "personaje-v1.json",
+      "pdf": "ficha-cultos-v2.pdf",
+      "status": "draft_for_review"
+    },
+    {
+      "version": 3,
+      "date": "2026-12-09",
+      "reason": "Nombre Valeria Tuercas confirmado por Iván",
+      "previous_record": "personaje-v2.json",
+      "pdf": "Valeria-Tuercas-ficha-v3.pdf",
+      "status": "draft_with_approved_name"
+    }
+  ],
+  "player": "Natalia",
+  "dependencies": [
+    {
+      "path": "concepto-original.md",
+      "sha256": "473ad000f9654cc430675d9f5b92878200af6768e8448f932e074ce73a89de1e",
+      "kind": "concept"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/personaje.json",
+      "sha256": "690415130ba65f6752e4d33372ad602be32a5537218078febbec8b23d148dc2d",
+      "kind": "party_comparison"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-isidora/personaje.json",
+      "sha256": "cb425ec493b8989002911e4541dd116bf646d55b43c459674ccc6c335393ef9e",
+      "kind": "party_comparison"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/aventura.md",
+      "sha256": "0c996a60ed75e429cfbd6171d6ab7d46e1403c4a5ba7b793bf0eb1cca1fa7758",
+      "kind": "adventure_context"
+    },
+    {
+      "path": "personaje-v1.json",
+      "kind": "previous_revision",
+      "sha256": "f5ffca8ba7d1a4bb259bdb3f784f0d27b8340da976e92c863fd11b88349dac0e"
+    },
+    {
+      "path": "correccion-original-v2.md",
+      "kind": "user_correction",
+      "sha256": "7da505c2c1953d5fc1745a14611d99c440412c95a7e10712d494c5f9cf1e51c3"
+    },
+    {
+      "path": "personaje-v2.json",
+      "kind": "previous_revision",
+      "sha256": "2ba6dda4904f325e36e59ccfe26642e0df3f3dd36c8218a08b7f3f3d2c7e5bd2"
+    },
+    {
+      "path": "nombre-confirmado-v3.md",
+      "kind": "user_name_confirmation",
+      "sha256": "38e2cbe03b5a2633a703a3712b88f9643e8f59ef66b937e15c5a9650d992eacf"
+    }
+  ],
+  "source_review": {
+    "primary": "Extracción oficial manual-es; páginas físicas indicadas en rules_references y recibos evidencia/.",
+    "problems": [
+      "El PDF original del manual no está disponible en el motor para cotejo visual; se conserva su hash declarado en cada recibo.",
+      "La extracción pierde glifos de categorías: se han leído las funciones textuales y se conserva la categoría en cada habilidad.",
+      "La tabla de profesiones extrae algunas etiquetas separadas de sus filas; se usa la indicación explícita de especializar al ingeniero y se somete el alcance al DJ."
+    ],
+    "audience": "gm"
+  },
+  "revision": 3
+}

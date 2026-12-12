@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "pages": 1,
+  "fields": 226,
+  "widgets": 226,
+  "name_blank": true,
+  "cult_present": true,
+  "header_rectangles_original": true,
+  "field_widget_values_match": true,
+  "filled_appearances_present": true,
+  "extra_skill_category": "profession",
+  "metadata_reviewed": true,
+  "spoiler_terms_absent": true,
+  "scores_unchanged_from_v1": true,
+  "pdf_sha256": "3defccc2dc909d4279e5a408b1a238dade45192679eab1816809a01b63020947"
+}

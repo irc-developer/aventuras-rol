@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:39:55+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 21,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Para más detalles de esto, ve a la página 42, donde se explican los \naspectos con más detalle.\n3. HITOS: ESCOGE CUATRO \nLos hitos nos dicen cosas de la vida del personaje y nos ayudan a \nentender cómo ha llegado a ser quien es. Cada hito es una frase \ndescriptiva sobre el personaje que representa un momento clave \nen su historia. No se trata de cualidades positivas o negativas, \nsino de acontecimientos que marcaron al personaje, definiendo \nquién es ahora, y que pueden tanto beneficiarlo como perjudi-\ncarlo. Los hitos son un tipo de aspecto.\nLos hitos definen facetas de la personalidad del personaje, así \ncomo nos informan de lo que sabe o no sabe hacer, pero en todo \ncaso son siempre biográficos. Por ejemplo, lo correcto es «Li-\ncenciado con deshonor por insubordinación» en lugar de sim-\nplemente «Rebelde».\nHITOS OCULTOS\nSi el director de juego lo autoriza, un personaje puede co-\nmenzar con hasta dos hitos «ocultos». Sencillamente hay \ndos momentos clave de la vida del personaje que aún no \nconocemos y que se descubrirán durante la historia. Al \ncrear el personaje elige solo dos hitos en lugar de los cua-\ntro habituales. Los dos restantes serán los hitos ocultos. En \ncualquier momento durante el juego que quieras activar un \naspecto (ver página 42) y no tengas uno apropiado para la \nsituación, puedes «desvelar» uno de los hitos ocultos del \npersonaje: escoge en ese momento un hito apropiado para \nla situación e introdúcelo en la historia como si se hubiera \nrealizado en ese momento una revelación sobre el pasado \ndel personaje.\nTuvo que dejar la universidad y ponerse a \ntrabajar cuando murió su padre.\nDesde pequeño ha tenido pesadillas muy ví-\nvidas sobre un hombre sin ojos.\nIntentó suicidarse tomando pastillas cuando \nsu novia lo dejó.\nSobrevivió al accidente de coche en el que \nmurieron su marido y sus hijos.\nCombatió en la Segunda Guerra del Golfo.\nHa dado tres veces la vuelta al mundo.\nHeredó una apartada mansión de un tío le-\njano.\nSu madre murió en extrañas circunstancias.\nCumplió condena por un asesinato que no \ncometió.\nConcursó en Gran Hermano.\nHa estado en presencia del Faraón Negro.\nLe diagnosticaron cáncer hace unos meses.\nSu carrera como deportista profesional se \ntruncó cuando se lesionó la rodilla.\nEs adoptado.\nSu padre mató a su madre y luego se suicidó. \nDelante de él.\nFue la primera de su promoción en el Instituto \nTecnológico de Massachusetts.\nPertenece a una larga estirpe de policías.\nDe pequeño, su abuela le contaba extrañas \nhistorias sobre seres de otros mundos.\nNunca ha conseguido vender ninguno de sus \ncuadros.\nHa ganado el premio gordo de la lotería dos \nveces.\nPerdió su casa y casi todas sus pertenencias \ndebido al huracán Katrina.\nSe hizo rico gracias a las «.com».\nConoció a su pareja trabajando en Médicos \ndel Mundo.\nEs incapaz de recordar nada de antes de \ntener diez años.\nEstá obsesionada con el bebé que perdió en \nun aborto natural.\nMataron a su compañero durante un tiroteo en \nlos barrios bajos.\nSu abuelo le leía pasajes del Necronomicón.\nPermaneció en coma durante dos años, pero \nél recuerda que los pasó en un extraño lugar.\nSobrevivió al genocidio de Ruanda.\nEl psiquiatra le recetó medicación para evitar \ntener «esas alucinaciones».\nHasta los quince años tenía un amigo ima-\nginario que vivía en las esquinas y rincones.\nEstuvo clínicamente muerto durante un minuto a \nconsecuencia de un accidente.\nSu primer asesinato no le causó ninguna \nemoción.\nLe fue retirada su licencia médica por su com-\nportamiento poco ético.\nLe robaron la patente de su invento, que ha \nresultado dar millones.\nRecuerda que fue abducido por unos alie-\nnígenas que le colocaron algo dentro de la \ncabeza.\nEn un ataque de rabia mató a su psiquiatra.\nEncontró una extraña piedra tallada en una \nexpedición  en el Amazonas.\nSu primer mejor amigo fue un gato.\nEstudió  Derecho porque es lo que querían sus \npadres, no ella misma.\nBañarse desnudo en el mar de noche le mar-\ncó profundamente y ahora es una obsesión. \nNunca ha perdido un pleito.\nHa cumplido diez años de condena por ne-\ngarse a delatar a un amigo.\nSe ha pasado los últimos dos años haciendo \nzapping dieciocho horas al día.\nEs el mayor de cinco hermanos.\nEjemplos de hitos\n19",
+    "characters_total": 4207
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

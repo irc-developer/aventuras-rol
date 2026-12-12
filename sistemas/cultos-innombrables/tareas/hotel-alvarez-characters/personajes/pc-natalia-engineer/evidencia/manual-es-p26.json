@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-09T09:45:41+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 26,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Ejemplos de habilidades de profesión y sugerencias de uso\nAbogado.\t\nContactos en el mundo legal. Posiblemente tenga bastante dinero. Influencia sobre la gente que \ndepende de él o a la que ha ayudado. Conocimientos de leyes. Capacidad de negociación.\nArqueólogo.\t\nConocimientos de historia, mitología y lenguas muertas. Sabe cómo llevar una excavación  o preparar \nuna expedición. Acceso al material de museos y universidades que no está al alcance de todos.\n\t\nContactos en el mundo del arte, museos, mecenas, fundaciones, etc. Conocimientos de su campo \nartístico. Probablemente haya viajado. Capaz de analizar con gran detalle la obra de otros en su \nmismo campo.\nAsistente de vuelo.\t\nFacilidad de desplazamiento a lugares lejanos. Acceso a zonas restringidas de los aeropuertos. \nConocimiento de muchos lugares diferentes. Posiblemente atractivo o con don de gentes.\nBibliotecario.\t\nSabe buscar información eficientemente y manejarse en archivos. Acceso a ciertas bibliotecas y \nsu material restringido. Puede conocer obras infrecuentes, dónde encontrarlas y otros detalles sobre \nellas.\nBombero.\t\nBien entrenado físicamente. Capaz de mantener la cabeza fría en situaciones de riesgo o tensión. \nDe reacción rápida. Sabe cómo afrontar situaciones problemáticas, como incendios o inundaciones.\n\t\nConocimiento de ciencias de su rama. Acceso a material de trabajo, así como a instalaciones, \nlaboratorios y universidades, bien de su entorno de trabajo, bien de otros colegas dispuestos a \ncolaborar. Puede experimentar o intentar racionalizar en parte todo lo que tenga que ver con \nlos Mitos.\n\t\nInfluencia en su empresa. Grandes recursos económicos. Contactos comerciales o personas influyentes \nde su nivel social. Conocimientos de gestión y leyes. Capacidad de negociación.\n\t\nConocimientos avanzados sobre lo que estudie. Acceso limitado a la universidad. Amigos y contactos \nen el campus.\n\t\nConocimientos de matemáticas y programación. Búsqueda de información rara o difícil de encontrar \nen la red. Hacking y sistemas de seguridad informáticos.\nLoco del tunning.\t\nSabe de mecánica y electricidad del automóvil. La conducción temeraria no le es algo ajeno, incluso \npuede ser algo habitual para él. Tiene contactos en el mundillo: sabe de carreras ilegales, dónde \nconseguir buenas piezas, etc. Conocerá bien el área por la que suela moverse (ciudad y extrarra-\ndio), así como atajos o escondites para su vehículo.\nMarino.\t\nConocimiento del mar. Manejo de embarcaciones. Conocimiento de los puertos y ciudades que haya \nvisitado. Contactos entre colegas y conocidos, esparcidos por todo el mundo.\nMatón, Mercenario.\t\nCapaz de luchar. Contactos en el mundo del hampa. Intimidante. No se amedrenta ni se impresio-\nna fácilmente. Acceso limitado a armas. Contactos en su mundillo y «colegas» que pueden deberle \nun favor.\nMédico.\t\nConocimientos sobre medicina, anatomía y medicamentos. Capacidad de hacer diagnósticos, pri-\nmeros auxilios y, dependiendo de su especialidad, atención profesional de daños graves. Acceso a \nzonas restringidas de los hospitales y a material médico.\nCientífico o Ingeniero \n(especificar el tipo: \nde robótica, de \ntelecomunicaciones, biólogo, \nmatemático, etc.).\nArtista (especificar el tipo: \npintor, diseñador gráfico, \nescultor, escritor, actor, etc.).\nEstudiante universitario \n(especificar la carrera: \nBiología, Filología, etc.).\nHacker, Informático, \nProgramador.\nEjecutivo de una \nmultinacional.\n24",
+    "characters_total": 3437
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

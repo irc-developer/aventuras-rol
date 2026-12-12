@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:40:07+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 25,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Asimismo, en Cultos Innombrables los poderes arcanos y los \nconjuros funcionan como si fueran habilidades normales a efec-\ntos de coste de adquisición. Revisa el capítulo «Magia» (página \n184) para más información, pero de momento ten en cuenta \nque tu personaje puede adquirir uno o más poderes arcanos \ndestinándoles puntos de habilidad.\n\t Forma física: Correr, saltar, trepar, nadar o aguantar la \nrespiración son acciones a las que un cultista tiene que en-\nfrentarse tarde o temprano. Esta habilidad representa pre-\ncisamente las condiciones atléticas del personaje. Se utili-\nzará para cualquier situación física que exija buena forma, \naguante, velocidad o fuerza, y que no requiera entrenamien-\nto marcial (para eso está la habilidad de \n).\n\t Combate: El submundo cultista es un sitio peligroso, y el \npersonaje necesitará una habilidad para atacar y defender-\nse. En principio, una única habilidad sirve para reflejar todo \nel entrenamiento marcial del personaje en armas cuerpo a \ncuerpo, a distancia y lucha sin armas, pero puedes escoger \nhabilidades diferenciadas si quieres hacer énfasis en los dis-\ntintos dominios del personaje, disponiendo así de varios as-\npectos diferentes para activar durante un combate.\n\tInteracción: Tratar con otros personajes es parte fun-\ndamental de un juego de rol. Aunque la interpretación \nresolverá la mayoría de las situaciones, todo personaje \nnecesitará una habilidad que nos indique lo bien que se \ndesenvuelve en las situaciones sociales, la fuerza de su ca-\nrácter, el magnetismo de su personalidad o su capacidad \nde manipulación. En resumen, la misma frase dicha por \ndos personajes diferentes puede provocar un efecto com-\npletamente opuesto. Esto será especialmente útil para \ndeterminar la impresión que causa el personaje sobre an-\ntagonistas y secundarios. Si quieres, puedes hacer énfa-\nsis en las capacidades sociales del personaje adquiriendo \ndistintas habilidades de interacción.\n\tPercepción: Continuamente suceden cosas a nuestro alre-\ndedor y tenemos que estar preparados para darnos cuenta \nde ellas. El personaje necesitará una habilidad que le sirva \npara detectar los cambios en su entorno, darse cuenta de las \nintenciones de otros, buscar objetos escondidos o evitar las \nemboscadas. Como siempre, puedes escoger varias habilida-\ndes de percepción para diferenciar las capacidades del per-\nsonaje y disponer de diferentes aspectos.\n\tSubterfugio: La gente miente, se esconde, oculta cosas e in-\ntenta pasar desapercibida. Los personajes a menudo querrán \nhacer estas y otras cosas y para ello necesitarán una habili-\ndad de subterfugio. La habilidad podrá utilizarse para cual-\nquier situación en la que el personaje intente ocultar sus in-\ntenciones o acciones así como transmitir información falsa \nque pueda pasar por veraz.\n\tCultura: Todos los personajes habrán recibido una educación \nmás o menos básica, por lo que algo sabrán sobre geografía, \nciencias, historia y lo que ocurre por el mundo actualmente. \nUna habilidad de cultura da al personaje información sobre \ntodos estos temas y le permite, entre otras muchas cosas, re-\nconocer y ubicar un acento, identificar a una persona famosa, \nrecordar la dirección de una vieja librería o conocer el medi-\ncamento habitual para el tratamiento de una enfermedad fre-\ncuente. La habilidad de \n del personaje solo puede utilizarse \npara conocimientos generales y no debe confundirse con la \nhabilidad de \n. Y, por supuesto, no proporciona ningún co-\nnocimiento sobre los Mitos: para eso está la habilidad de \n.\n\tProfesión: Las habilidades anteriores reflejaban capaci-\ndades que todos los personajes poseen en mayor o menor \ngrado: todo el mundo sabe, mejor o peor, relacionarse con \nlos demás, defenderse o darse cuenta de lo que pasa en su \nentorno. Sin embargo, hay otras capacidades que están res-\ntringidas únicamente a los que han recibido una formación \nespecífica. Por ejemplo, es cultura general saber \nque la aspirina es un anticoagulante, pero solo los \nque han recibido la enseñanza médica adecuada \nsaben curar las heridas y tratar a los enfermos. \nAnálogamente, todo el mundo puede tratar de \nencontrar algo en Google, pero solo los que tie-\nnen conocimientos profesionales suficientes po-\ndrán piratear la base de datos del Pentágono.\nDe este modo, dentro del término «profesión» \nse incluye una serie de capacidades que reflejan \nlos conocimientos específicos del personaje. \nCada personaje debería tener al menos una pro-\nfesión. Su nombre puede personalizarse como \ncualquier otra habilidad, sin embargo, debe \nprocurarse dejar claro con el director de juego \nlos usos adecuados. Si en una situación deter-\nminada la habilidad de profesión se solapa con \nalguna de las habilidades básicas, podrás elegir \nqué habilidad utilizar. Igualmente, si un perso-\nnaje posee dos o más habilidades de profesión \nque puedan aplicarse a un determinado caso, \nel jugador decidirá cuál de ellas emplear en \ncada caso, pero solo podrá usar una.\nEjemplos de habilidades de ocultismo\nArqueología de lo imposible.\nLo que me contó mi abuelo.\nConocimiento del más allá.\nSueños visionarios.\nEstudioso del Necronomicón.\nDiscípulo del Ídolo Rojo.\nExperto en leyendas y mitología.\nAficionado a viejos libros de \nocultismo.\nAlquimista autodidacta.\nSusurros desde la oscuridad.\nIntuición sobrenatural.\nViaja por las Tierras del Sueño \ncada noche.\nIniciado en la Sociedad del \nResurgir.\nSu padre era el guardián de las \ntradiciones secretas mayas.\nToma drogas alucinógenas \nmísticas.\nBusca la Verdad en Internet.\n23",
+    "characters_total": 5530
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

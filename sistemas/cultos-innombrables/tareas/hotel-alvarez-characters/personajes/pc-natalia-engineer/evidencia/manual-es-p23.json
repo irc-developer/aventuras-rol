@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-09T09:44:57+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 23,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "éxito o de resultados extraordinarios del personaje se incre-\nmentarán mientras use una pistola. Idealmente, deberías tratar \nde personalizar las habilidades con el significado que tienen \npara tu personaje, pero siempre procurando que no se pierda \nel referente, es decir, que esté claro para qué puede utilizarse \nla habilidad. El director de juego debe evitar que una misma \nhabilidad pueda usarse como aspecto para situaciones dema-\nsiado diversas, sobre todo si la estrategia del personaje ha sido \nprecisamente escoger pocas habilidades muy genéricas con \npuntuaciones altas. Además, conviene recordar que las habili-\ndades no son hitos ni rasgos, y que deben reflejar conocimien-\ntos o pericias adquiridas por el personaje.\nComo guía general, una habilidad cuyo nombre pueda enca-\njar con la función de dos o más habilidades básicas no debería \npermitirse. Asimismo, una habilidad cuyo nombre represente \nalgo que no puede haber sido aprendido o adquirido median-\nte entrenamiento seguramente no sea una buena idea para una \nhabilidad.\nEjemplo: «Entrenado por la CIA» no sería un buen nombre \npara una habilidad: no deja claro en qué sentido puede \nusarse (combate, sigilo, cultura… o en todas ellas al mis-\nmo tiempo), ya que es muy general. Esto sería más apro-\npiado como hito que como habilidad. Si quisiéramos usar \nalgo así para una habilidad, habría que ser más específico. \n«Entrenado por la CIA en la lucha sin armas» podría servir \ncomo habilidad de \n, mientras que «Entrenado como ana-\nlista de la CIA» sería una habilidad de \n aceptable.\nEjemplo: «Grande» como habilidad de \n o «Superdotado» \ncomo habilidad de \n no tienen mucho sentido. Un per-\nsonaje puede perder forma física pero no por ello dejar \nde ser grande, y un personaje que se dé un golpe en la \ncabeza y tenga amnesia no dejaría de ser superdotado. \nEstos nombres describen cosas inherentes del personaje, \nno destrezas adquiridas y, por tanto, son más adecuados \ncomo descripción de los rasgos del personaje que como \nhabilidades.\nLas habilidades básicas cubren la mayoría de las situaciones en \nlas que un personaje de Cultos Innombrables puede verse en-\nvuelto. Se recomienda, por tanto, que todo personaje tenga al \nmenos una puntuación de 1 en cada una de ellas. A discreción \ndel director de juego, un personaje podría tener 0 en alguna de \nestas habilidades básicas si su trasfondo lo justifica. Esto no de-\nbería permitirse en más de una habilidad, y nunca fuera de las \nhabilidades básicas. El director de juego debe tener en cuenta \nque cada habilidad, aunque tenga puntuación 0, sigue siendo un \naspecto activable, y por tanto no debe permitir que los jugadores \nabusen de ello poniéndose varias habilidades a 0 solo para tener \nmás aspectos activables.\nAdemás de las ocho habilidades básicas, un personaje puede \ntener más habilidades. Por ejemplo, puede tener una habilidad \nbásica duplicada para representar una mayor diferenciación, \npues cada habilidad es un aspecto que puede activarse duran-\nte el juego. Por ejemplo, puede tener dos habilidades con la \nfunción de \n, «Carterista» y «Pasos silenciosos», para poder \nbeneficiarse de tales aspectos en diferentes ocasiones. Ahora \nbien, la puntuación de cada una de esas habilidades se adquie-\nre de forma independiente, ya que son habilidades diferentes.\nPor otro lado, pueden proponerse otras habilidades para activi-\ndades que no estén cubiertas por las habilidades básicas, siempre \nque al director de juego le parezcan útiles o interesantes para el \njuego en general o su campaña en particular. Antes de lanzarte \na generar nuevos tipos de habilidades piensa si no serían casos \nparticulares del tipo \n.\nLAS HABILIDADES  \nQUE NO TIENES\nSeguro que estás preguntándote por algunas habilidades \ntípicas en un juego de rol de ambientación contemporá-\nnea, tales como Conducir, Informática o similares. ¿No \nsaben los personajes de Cultos Innombrables hacer es-\ntas cosas? La respuesta es sí, pero…\nLos personajes sabrán conducir un coche y usar un or-\ndenador de la manera en que cualquier usuario medio \npuede hacerlo. Pueden viajar con el coche, aparcarlo y \nhacer cualquier maniobra cotidiana. Con el ordenador \nenviarán correos electrónicos, buscarán en Google y es-\ncribirán documentos de texto. No necesitan habilidades \npara eso, igual que no las necesitan para emplear un bolí-\ngrafo o para caminar por la calle sin caerse.\nCuando usen el ordenador, las habilidades que empleen \ndependerán de lo que estén haciendo realmente con él: \n¿se trata de convencer a alguien en un chat o es una in-\nvestigación para averiguar dónde se encuentra un libro? \nLa acción concreta determinará la habilidad a emplear, \nsiendo el ordenador una simple herramienta. ¿Y qué su-\ncede si lo que el personaje quiere es algo eminentemente \nrelacionado con la informática, como romper una con-\ntraseña o programar un virus? Bueno, esas acciones no \nestán al alcance de cualquier persona, sino que es nece-\nsario ser un profesional de la informática para siquiera \nintentarlas: el personaje necesitará una habilidad de pro-\nfesión adecuada en estos casos.\nEn cuanto a la conducción, las personas normales saben \nmoverse con su coche pero poco más: no participan en \narriesgadas persecuciones, no hacen trompos en mitad \nde la calle ni saltan por rampas poniendo el coche a dos \nruedas. Los que hacen esto son los conductores profesio-\nnales, los locos de la velocidad o los miembros de cuer-\npos de seguridad que han recibido instrucción para ello. \nUn personaje cualquiera no tiene ni necesita una habili-\ndad de conducción: podrá manejar su coche de manera \nnormal sin ella. El que quiera realizar maniobras arries-\ngadas y peligrosas deberá tener la habilidad de profesión \nadecuada para ello. El que no lo sea, posiblemente podrá \nintentarlo…, pero esa es otra historia (mira el cuadro \n«¿Qué habilidad escoger?» en la página 40).\n21",
+    "characters_total": 5870
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

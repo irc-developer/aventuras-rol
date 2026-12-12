@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:40:24+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 54,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "habrá salido de la carretera o habrá chocado contra algo). \nAdicionalmente, el director de juego puede considerar que, \ndebido al accidente, el conductor y sus pasajeros sufren un \ndaño igual al valor M de la tirada.\nEjemplo: El todoterreno que persigue a Chad Landis va \na forzar la máquina intentando adelantar en zigzag a \nlos coches para ponerse a la altura del de Landis. Esto \nimplica una nueva prueba enfrentada. Los Reflejos 3 \nde Landis y el valor del dado C de la tirada que hace su \njugador (2, 7 y 8) hacen un resultado de 3 + 7 = 10. Los \nReflejos 3 y \n «Guardaespaldas» 3 del conductor del \ntodoterreno, junto con el valor del dado C de la tirada \nque hace el director de juego (3, 4 y 8) y el +3 por forzar \nla máquina, hacen un resultado de 3 + 3 + 4 + 3 = 13. Este \nresultado es mayor que el de Landis, pero como el con-\nductor ha forzado la máquina y el resultado es inferior \na 15, pierde el control del todoterreno, provoca un acci-\ndente y sufre 8 puntos de daño (el valor M de su prueba \nde conducción). Landis deja atrás el accidente y logra \nescapar por fin.\nA discreción del director de juego, esta regla también puede \naplicarse a las persecuciones a pie.\nSalud\nCada vez que un personaje es víctima de un ataque u otros \npeligros, sufre un daño que representa lo leve o grave que es \nla herida recibida. En términos de juego, el personaje dispone \nde dos atributos para representar su resistencia al daño: su \nAguante y su Resistencia.\nEl Aguante mide la dureza del personaje y su capacidad para \nsoportar heridas. Es igual a su Fortaleza más la mitad de su \nVoluntad, redondeando hacia abajo.\nLa Resistencia indica el estado de salud física actual del per-\nsonaje. Su valor indica el número inicial y máximo de puntos \nde Resistencia que tiene el personaje y que es igual al triple de \nsu Aguante. Si, debido a las heridas recibidas, un personaje \npierde todos sus puntos de Resistencia, caerá agonizante y se \nle considerará fuera de combate, a un paso de estar muerto.\nCada vez que un personaje es herido, se debe comparar el \nvalor de daño sufrido con su Aguante. Si es igual o superior, \nel personaje corre el riesgo de sufrir daño masivo, por lo que \ndebe hacer una prueba de Aguante a dificultad 12. Si falla, \npierde todos los puntos de Resistencia que le quedasen. Si el \npersonaje tiene éxito o si el daño sufrido era menor al Aguan-\nte, el personaje pierde tantos puntos de Resistencia como el \ndaño sufrido.\nPara representar el daño tacha con una barra diagonal (∕) \ntantos espacios en el medidor de puntos de Resistencia de \ntu hoja de personaje como puntos de daño haya sufrido tu \npersonaje. Recuerda que si el personaje ha sufrido daño \nmasivo debes tachar todos los puntos de Resistencia que le \nqueden.\nSi el personaje sufre más daño del que cabe en su medidor de \npuntos de Resistencia, los puntos que excedan consolidan el \ndaño existente (ver página 53): convierte en un aspa (×) una \nbarra existente del medidor por cada punto de daño extra \nque supere el total de puntos de Resistencia disponibles.\nESTADOS DE SALUD\nEn función del número de puntos de Resistencia que haya \nperdido un personaje, este se encontrará en un cierto esta-\ndo de salud. A peor estado de salud, mayores penalizaciones \ntendrá debido al dolor, la pérdida de sangre o de facultades \nfísicas.\nSano: El personaje ha perdido menos puntos de Resisten-\ncia que su puntuación de Aguante. En este caso solo tiene \ncontusiones leves o, en el peor de los casos, heridas poco \nprofundas.\nHerido: La pérdida de puntos de Resistencia del personaje \nes mayor o igual que su Aguante, pero menos que el doble. \nEl daño sufrido es doloroso e interfiere en el comporta-\nmiento del personaje, que quizás tenga algún hueso roto, \nhemorragias menores o una conmoción leve. Todas las \nacciones del personaje así como su Defensa tienen una \npenalización de –2.\nIncapacitado: El personaje ha perdido tantos puntos de Re-\nsistencia como el doble de su Aguante o más, pero aún le \nquedan puntos de Resistencia. El personaje sufre un dolor \nintenso e incapacitante que le impide actuar con normali-\ndad. Tal vez tenga graves fracturas, una hemorragia seria \no una conmoción severa. Todas sus acciones así como su \nDefensa tienen una penalización de –5.\nMoribundo: El personaje ha perdido todos sus puntos de Re-\nsistencia, se encuentra con un pie en la tumba. Puede tener \nun daño orgánico grave, una colección nutrida de fracturas \no hemorragias de diversa gravedad. El personaje cae y no \npuede actuar, aunque puede estar consciente si el director \nde juego lo considera oportuno. Cada turno que esté mo-\nribundo, incluyendo el mismo en el que quedó en ese es-\ntado, debe hacer una prueba de Aguante a dificultad 15. Si \nfalla, el personaje muere inmediatamente. Si el resultado es \nun crítico, el personaje se estabiliza y ya no necesita seguir \ntirando a no ser que sufra daño de nuevo. Un personaje \npuede estabilizarse también activando un aspecto adecua-\ndo (como «Duro de matar», por ejemplo).\nFinalmente, el personaje puede ser estabilizado por otro \npersonaje que lo atienda. Para ello, el personaje que lo \natiende debe tener éxito en una prueba de Intelecto más \nuna habilidad de atención médica (como \n «Médico») a \ndificultad 12. Una vez estabilizado, el personaje borra tan-\ntos puntos de daño como el resultado m de la tirada usada \npara estabilizarlo o el máximo número de puntos de daño \nque el personaje tenga sin consolidar (ver página 53), lo que \nsea menor, y se le considera incapacitado. Si todo el daño de \nun personaje en estado moribundo es daño consolidado, el \npersonaje solo puede recuperar un punto al estabilizarse y \nsufre una secuela permanente.\n52\n52",
+    "characters_total": 5681
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

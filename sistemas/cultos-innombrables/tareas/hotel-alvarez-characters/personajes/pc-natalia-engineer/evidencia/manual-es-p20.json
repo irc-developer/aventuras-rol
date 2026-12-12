@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-09T09:44:47+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 20,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "2. CARACTERÍSTICAS:  \nREPARTE VEINTE PUNTOS \nLas características son las capacidades primarias del personaje \nque nos dicen cómo es. Son cuatro: dos físicas y dos mentales. \nCada una engloba realmente un buen número de cualidades \ndistintas, pero en aras de la abstracción vamos a considerar cada \nuna como un todo uniforme, asignando una única puntuación \na cada característica:\n\tFortaleza: Representa la fuerza, el aguante, la resistencia. Los \npersonajes con mayor Fortaleza serán habitualmente más \ngrandes y duros que el resto, más peligrosos cuando luchan \nsin armas y más difíciles de tumbar.\n\t Reflejos: Es la rapidez de reacción, la coordinación y tam-\nbién la habilidad manual. Los personajes con mayores Re-\nflejos reaccionan antes, tienen movimientos más precisos y \nmejor equilibrio.\n\tVoluntad: Esta característica se refiere a la presencia, el por-\nte, del personaje, su autoconfianza y seguridad, y también su \ntesón y aplomo. Los personajes con una gran Voluntad re-\nsultan magnéticos para los demás y son capaces de resistir \ngrandes presiones físicas y mentales.\n\t Intelecto: Refleja la inteligencia del personaje, su capacidad \nde razonamiento, pero también su astucia y su capacidad \nde memoria. Los personajes con un Intelecto superior \naprenden más rápido y adquieren conocimientos más fá-\ncilmente. También la percepción depende del Intelecto.\nReparte veinte puntos entre las cuatro características. Para \ncada una de ellas el mínimo es 1 y el máximo es 10. La me-\ndia para una persona normal está en 3 puntos, pero el per-\nsonaje jugador es un cultista, alguien que ha consagrado su \nvida a conocer una Verdad, terrible y aterradora, y a servir \na poderes que van más allá de la comprensión humana. \nUna persona, en definitiva, que tiende a estar por encima \nde la media… a veces.\nValores de las características\n 1\t Bastante por debajo de la media. Destacadamente \nbajo.\n 2\t Bajo pero dentro de la media. No llama la atención.\n 3\t Valor medio de una persona adulta en circunstan-\ncias normales.\n 4\t Algo por encima de la media, pero nada destacable.\n 5\t Bastante por encima de la media. Entra dentro de lo \nnormal, pero llama la atención.\n 6\t Muy por encima de la media. Destaca mucho y es \nmás que posible que tenga una cierta fama.\n 7\t Muy destacado, y sin duda famoso por ello.\n 8\t Élite mundial. La Fortaleza de un culturista pre-\nmiado o el Intelecto de alguien que haya recibido \nel premio Nobel de Física.\n 9\t Pasará a la historia. Los Reflejos de Bruce Lee, el \nIntelecto de Einstein o la Voluntad de Gandhi.\n10\t Uno de los mejores de la historia, no solo de la ac-\ntualidad. Algo legendario.\nPara cada característica, escoge un rasgo descriptivo, una frase \no palabra que ilustre cómo se ve tu personaje debido a su pun-\ntuación en la característica. Este sirve para describir al personaje \ny dar una imagen de sus características sin aludir a los valores \nnuméricos, para insuflarle vida más allá de las estadísticas de \njuego. Además, cada rasgo actúa como un aspecto. Al director \nde juego le resultará especialmente útil para describir a los PNJ \ny permitir que los jugadores se hagan una idea de ante quiénes \nse encuentran.\nComo puede verse, no todas las descripciones son «positivas». \nAlgunas de ellas claramente aluden a puntuaciones bajas. Tales \ndescripciones pueden parecer contraproducentes, y en cierta \nmanera lo son, pues permitirán a otros jugadores o al director \nde juego activarlas como aspectos negativos. Ahora bien, tales \nactivaciones significarán que el personaje ganará puntos dra-\nmáticos, que podrá usar más adelante para salir airoso de futu-\nros trances. En resumen, las debilidades de un personaje serán \nfuente de desventajas, pero también permitirán que el personaje \npueda obtener resultados extraordinarios con mayor frecuencia. \nEjemplos de rasgos\nRasgos de Fortaleza\nMúsculos de gimnasio.\nComplexión fuerte.\nFibroso.\nEspaldas anchas.\nMuy delgado.\nEntrado en carnes.\nClaramente sedentario.\nInfatigable.\nPequeño pero matón.\nDelicado.\nDébil.\nEsmirriado.\nRasgos de Reflejos\nDedos ágiles.\nFelino.\nFlexible.\nBien coordinado.\nParkinson.\nMovimientos torpes.\nImposible cogerlo por \nsorpresa.\nIlusionista profesional.\nNunca ha tropezado.\nSe piensa cada \nmovimiento.\nBuena puntería.\nPies ligeros.\nRasgos de Voluntad\nTartamudea al hablar.\nTerco.\nVoluble.\nCarismático.\nResuelto.\nMirada fría.\nCreyente devoto.\nPertinaz.\nLíder nato.\nChaquetero.\nSupersticioso.\nConstante. \nRasgos de Intelecto\nMirada despreocupada.\nCalculadora humana.\nImpulsivo.\nSin imaginación.\nMemoria prodigiosa.\nOído fino.\nDistraído.\nCapta todos los detalles.\nConcentración \nimperturbable.\nSoñador.\nIntolerante.\nSabelotodo.\n1818",
+    "characters_total": 4653
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

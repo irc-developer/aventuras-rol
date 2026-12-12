@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "character_id": "pc-bohdan",
+  "revision": 2,
+  "pages": 1,
+  "fields": 226,
+  "widgets": 226,
+  "expected_field_values_match": true,
+  "field_widget_values_match": true,
+  "filled_appearances_present": true,
+  "all_four_milestones_present": true,
+  "header_rectangles_match_template": true,
+  "extra_skill_icon_category": "profession",
+  "javascript_absent": true,
+  "embedded_files_absent": true,
+  "input_dependencies_hashes_match": true,
+  "previous_revision_hashes_match": true,
+  "visual_review": {
+    "reviewed_pages": [
+      1
+    ],
+    "renderer": "Poppler pdftoppm",
+    "result": "Página completa inspeccionada: sin recortes ni solapamientos, hito familiar legible en dos líneas y cabecera e iconos correctos.",
+    "warnings": "Avisos de fuentes de sustitución de la plantilla; sin defectos visibles."
+  },
+  "source_record_sha256": "233038e8272ea1446696d84d37784df74362aa7cd5871285f41c5ae291565736",
+  "pdf_sha256": "e55156dd32a30d1fc18c7e4ba22d179f49b7d2baf4ef25b4bac4038147b99684",
+  "audience": "Borrador privado para Pedro e Iván"
+}

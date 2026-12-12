@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:40:13+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 27,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Mendigo.\t\nConocimiento de la ciudad y sus aspectos más turbios. Contactos entre otros marginados. Pasar \ndesapercibido. Supervivencia en las calles.\nMilitar, Exmilitar.\t\nEntrenamientos físico y de combate avanzados (sabe cómo manejar armamento poco habitual \ne incluso cómo manejar vehículos de combate). Posible acceso a armas. Amigos duros dispuestos \na jugarse la vida por un viejo compañero. Posible experiencia en regiones de conflicto. Conoci-\nmientos de supervivencia y geografía de los lugares en los que haya estado.\nMotero.\t\nConocimientos de mecánica y de carretera (lugares buenos para pasar una noche, para es-\nconderse, para conseguir armas o gasolina barata…). Intimidante y difícil de intimidar. Muy \nprobablemente pertenezca a un club de moteros, que seguramente pueden dar la cara por \nél en una pelea e incluso lo ayuden en actos criminales. Realizar maniobras de conducción \npeligrosas con una moto.\n\t\nSegún su tipo, acceso a herramientas, materiales e instalaciones de reparación. Puede reparar \no hacer funcionar dispositivos a los que esté habituado. Contactos en el gremio.\nPandillero.\t\nConocimiento de las calles. Acceso a trapicheos, informadores y mercado negro. Es posible que \ntenga amigos dispuestos a arriesgarse por él en situaciones fuera de la legalidad.\nPeriodista.\t\nContactos en diferentes grupos sociales, lugares u organizaciones. Red de informadores. Bús-\nqueda de información en la red. Acceso limitado a ciertos lugares restringidos al público. Cultura \nde actualidad.\n\t\nSangre fría. Supervivencia. Contactos en zonas de conflicto (militares, otros periodistas, fuer-\nzas de seguridad, etc.). Conocimiento sobre los conflictos en los que haya estado. Conocimiento \nde la geografía de zonas de guerra. Capacidad de negociación.\nPolicía.\t\nAcceso a armas de fuego. Entrenamiento de combate. Apoyo (hasta cierto punto) de las fuerzas \nde seguridad. Acceso a lugares restringidos gracias a su autoridad. Capacidad para intimidar \no coaccionar, hasta cierto punto. Conocimiento básico de leyes. Tendrá contactos, informantes o \nconocerá a gente útil relacionada con su puesto concreto (no es lo mismo patrullero de carretera \nque detective de homicidios o de narcóticos).\nPolítico.\t\nInfluencia sobre la administración pública. Poder y recursos dentro del área de la que esté \na cargo. Puede tener bastante dinero. Contactos entre las personas influyentes de su nivel \n(otros políticos, empresarios, mafia, banqueros, etc.). Labia, capacidad de mentir y caris-\nma. Influir, coaccionar o amenazar a gente por debajo de su nivel social. Conocimientos \nde gestión. Acceso a lugares restringidos en su área de influencia.\nTaxista.\t\nSabe conducir bien y callejear. Conocimiento de rumores de la ciudad y del tráfico. Facilidad \npara sociabilizar. Puede estar al tanto de lo que ocurre en toda la ciudad gracias a sus com-\npañeros.\nTraficante, Camello.\t Conocimiento de las calles, de trapicheos, de cómo esconder la droga. Sabe callejear en su \nzona, tiene contactos en el mundo del crimen y acceso a drogas. Probablemente alguna gente \nle deba dinero o favores. Puede tener un conocimiento muy básico de leyes. Dada su clientela \nhabitual, puede saber de intimidación.\nOperario de \nmantenimiento  \n(especificar el tipo: mecánico, \nelectricista, fontanero, etc.).\nPeriodista de zonas \nen conflicto.\n25",
+    "characters_total": 3329
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

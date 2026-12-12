@@ -1,0 +1,1619 @@
+{
+  "version": 2,
+  "titulo": "Una noche en el hotel Álvarez-Honesto",
+  "bloques": [
+    {
+      "tipo": "titulo",
+      "texto": "Una noche en el hotel Álvarez-Honesto"
+    },
+    {
+      "tipo": "subtitulo_documento",
+      "texto": "Guion de dirección · edición de revisión · uso exclusivo del DJ"
+    },
+    {
+      "tipo": "seccion",
+      "texto": "La aventura de un vistazo",
+      "id": "panorama"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "El Coro de la Última Escena ha cerrado la compra del Sillón del Diablo a Elvira Ramírez. Mara Vesper propone a los protagonistas recogerlo en un hotel rural de Aralar y contar lo que observen. Usarlo es voluntario y tiene un coste peligroso. El grupo no aporta el precio de compra."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Elvira quiere entregar el objeto y marcharse con la menor exposición posible. La Fraternita Vera Lucis la vigila y prepara una operación contra quienes considera nigromantes, incluidos los testigos civiles. Su infiltrado, Miguel, observa desde el hotel. Absalón ben Eleazar perdió la subasta y busca apoderarse del Sillón aprovechando el caos que puede provocar con su flauta y los retoños oscuros."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "El Coro se interesa por el conocimiento y las rupturas. Mara quiere la recogida y un relato de lo observado; no ha organizado los peligros del hotel ni exige experimentar con el artefacto. Los protagonistas pueden negociar, investigar, pedir ayuda, proteger a otros, retirarse o rechazar el encargo."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No hay una duración acordada. El orden del índice sirve para consultar la aventura: las conversaciones y los indicios pueden intercalarse; las amenazas actúan solo mientras conserven medios y oportunidad. S07b permanece como variante pendiente. Las líneas y acotaciones de los guiones v2 se reúnen aquí para revisión; su inclusión no supone aprobar las propuestas todavía abiertas."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "El hotel y el estado de la situación"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Caserío reformado de dos plantas, operativo, acogedor y tradicional; temporada baja. La carretera termina en un pequeño aparcamiento. El pueblo más cercano está a más de media hora. Hay bosque cercano y un claro abierto alrededor de la casa."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Recepción distribuye hacia las zonas comunes; enfrente está la escalera al pasillo de veinte habitaciones. El comedor comunica con el jardín lateral y la cocina. Detrás quedan las dependencias de servicio y la salida posterior. Los tres accesos son entrada principal, puerta del comedor al jardín y salida posterior de servicio. No hay ventanas tácticas ni salidas adicionales establecidas."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "El trato se celebra en la sala de reuniones, al final de un pasillo lateral corto. La caja del Sillón se guarda en la sala de estar, próxima pero distinta, cerrada y vigilada desde la descarga hasta la entrega. Quién custodia la llave y cómo se organiza esa vigilancia siguen por concretar; no añadas un guardia por defecto."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Antes de cambiar de escena, sitúa a las personas, la caja y la flauta; distingue lo que cada cual vio, le contaron o supone. Presenta solo señales perceptibles. Los PNJ no recuperan información, posiciones ni recursos perdidos por pasar a otro apartado. Hablar, recibir información evidente y decidir no requieren tiradas."
+    },
+    {
+      "tipo": "indice",
+      "texto": "Índice de escenas"
+    },
+    {
+      "tipo": "reparto",
+      "texto": "Personajes: guía de interpretación",
+      "id": "personajes",
+      "entradas": [
+        {
+          "nombre": "Mara Vesper",
+          "descripcion": "La Directora, voz del Coro en el encargo.",
+          "comportamiento": "Cálida, precisa y práctica; ante lo imprevisto se vuelve analítica. Su interés por el riesgo precede sutilmente al consuelo.",
+          "objetivo": "Recuperar el Sillón y recibir observaciones; busca conocimiento y rupturas. Usarlo es opcional; desconoce los planes del hotel.",
+          "fuentes": [
+            {
+              "ruta": "tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
+              "localizador": "Interpretar a Mara durante esta reunión; conocimiento y límites; momentos B1–B3"
+            }
+          ]
+        },
+        {
+          "nombre": "Elvira Ramírez",
+          "descripcion": "Traficante de antigüedades, menuda y con ojo para los negocios.",
+          "comportamiento": "Nerviosa, cauta, poco valiente; oculta sus intenciones y quiere irse pronto. No ha usado el Sillón.",
+          "objetivo": "Concluir la entrega al destinatario del Coro y reducir su exposición. La compra ya está cerrada.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 1, 3–4 / páginas impresas 20, 22–23: gancho, sucesos y ficha de Elvira"
+            },
+            {
+              "ruta": "tareas/guiones-restantes/S03/guion-direccion-v2.md",
+              "localizador": "PNJ y diálogo; compra cerrada a cargo del Coro"
+            }
+          ]
+        },
+        {
+          "nombre": "Absalón ben Eleazar",
+          "descripcion": "Mago cabalístico; delgado, cadavérico e inquietante. Se presenta como turista israelí; habla español con fluidez.",
+          "comportamiento": "Alerta, reservado y habituado a la magia; sonríe torvamente. Toca la flauta y espera aprovechar el caos.",
+          "objetivo": "Robar el Sillón. Cree que está en reuniones hasta averiguar otra cosa; solo puede huir con él si lo alcanza.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 2–4 / páginas impresas 21–23: llegada, sucesos y ficha de Absalón"
+            },
+            {
+              "ruta": "tareas/guiones-restantes/S05/guion-direccion-v2.md",
+              "localizador": "PNJ y diálogo; situación e información"
+            }
+          ]
+        },
+        {
+          "nombre": "Miguel",
+          "descripcion": "Militar de permiso, alojado desde hace dos días; infiltrado de la Fraternita.",
+          "comportamiento": "Callado; apenas disimula su desprecio por la magia. Fotografía discretamente edificio, entorno y ocupantes.",
+          "objetivo": "Vigilar y dar la señal del ataque. Oculta su función; los demás huéspedes no conocen su plan.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 2 / página impresa 21: personajes presentes, sospechas y sucesos"
+            }
+          ]
+        },
+        {
+          "nombre": "Laura Álvarez-Honesto",
+          "descripcion": "Recepcionista e hija menor de la familia.",
+          "comportamiento": "Recibe, orienta y responde desde lo que sabe; puede avisar de una llegada o preguntar por un peligro observado.",
+          "objetivo": "Atender la recepción. No se ha establecido una agenda personal adicional ni conocimiento del Sillón.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 2 / página impresa 21: personajes presentes"
+            },
+            {
+              "ruta": "tareas/guiones-restantes/S01/guion-direccion-v2.md",
+              "localizador": "PNJ y diálogo; partitura flexible"
+            }
+          ]
+        },
+        {
+          "nombre": "Eneko Álvarez-Honesto",
+          "descripcion": "Padre de Laura y Aitor, cocinero del hotel.",
+          "comportamiento": "Su actividad de referencia es el trabajo en cocina; responde a lo que presencie, sin conocer por defecto el objeto ni el ataque.",
+          "objetivo": "Sostener el servicio de cocina. No tiene una agenda individual adicional definida.",
+          "fuentes": [
+            {
+              "ruta": "tareas/descomposicion-escenas/fichas-base-escenas.md",
+              "localizador": "S02: situación y objetivos de los presentes; Eneko"
+            },
+            {
+              "ruta": "tareas/desarrollo-escenario/areas.md",
+              "localizador": "A06: cocina y zona de servicio"
+            }
+          ]
+        },
+        {
+          "nombre": "Blanca Álvarez-Honesto",
+          "descripcion": "Madre de Laura y Aitor, administradora del hotel.",
+          "comportamiento": "Atiende la administración; su ubicación depende de la situación. No comparte automáticamente los secretos de Elvira o Miguel.",
+          "objetivo": "Mantener la actividad del hotel. No tiene una agenda individual adicional definida.",
+          "fuentes": [
+            {
+              "ruta": "tareas/descomposicion-escenas/fichas-base-escenas.md",
+              "localizador": "S02: situación y objetivos de los presentes; Blanca"
+            }
+          ]
+        },
+        {
+          "nombre": "Aitor Álvarez-Honesto",
+          "descripcion": "Hermano mayor de Laura, camarero y chico para todo.",
+          "comportamiento": "Ayuda con la descarga y puede orientar sobre lo que haya presenciado. Solo conoce la caja después de descargarla; no explica sus poderes.",
+          "objetivo": "Atender tareas del hotel y la logística de la entrega; ante peligro puede ofrecer ayuda.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 2 / página impresa 21: familia y descarga"
+            },
+            {
+              "ruta": "tareas/guiones-restantes/S01/guion-direccion-v2.md",
+              "localizador": "Respuesta a la intervención"
+            },
+            {
+              "ruta": "tareas/guiones-restantes/S09/guion-direccion-v2.md",
+              "localizador": "PNJ y diálogo"
+            }
+          ]
+        },
+        {
+          "nombre": "Marcos y Carlos",
+          "descripcion": "Jóvenes ejecutivos y amantes; familias conservadoras y adineradas. Llegaron en coches distintos y ocupan habitaciones separadas.",
+          "comportamiento": "Alegan un viaje de negocios; se ponen nerviosos ante miradas o preguntas personales. Temen detectives enviados por sus familias.",
+          "objetivo": "Estar juntos con discreción. Su secreto no se relaciona con el Sillón.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 2 / página impresa 21: personajes presentes y sospechas"
+            }
+          ]
+        },
+        {
+          "nombre": "Beatriz",
+          "descripcion": "Fotógrafa profesional de vacaciones; vino en moto a fotografiar el paisaje.",
+          "comportamiento": "Sociable y curiosa: inicia conversación, pregunta y puede coquetear si alguien le atrae.",
+          "objetivo": "Disfrutar sus días libres y fotografiar el entorno. No es espía ni conoce el plan de las facciones.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 2 / página impresa 21: personajes presentes y sospechas"
+            }
+          ]
+        },
+        {
+          "nombre": "Caballeros de la Fraternita Vera Lucis",
+          "descripcion": "Paramilitares fanáticos, entrenados, con armas silenciadas y protección.",
+          "comportamiento": "Parcos, coordinados y sin piedad con testigos; prefieren morir a retirarse. Una rendición no garantiza seguridad.",
+          "objetivo": "Eliminar a quienes consideran nigromantes y cualquier manifestación sobrenatural; también atacan a civiles presentes.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 3–4 / páginas impresas 22–23: operación, organización y ficha de Caballero"
+            },
+            {
+              "ruta": "tareas/guiones-restantes/S06/guion-direccion-v2.md",
+              "localizador": "Respuesta a la intervención"
+            }
+          ]
+        },
+        {
+          "nombre": "Retoños oscuros",
+          "descripcion": "Cuatro criaturas que, dormidas, parecen árboles del bosque.",
+          "comportamiento": "Si despiertan y llegan, atacan a quien ven salvo al portador de la flauta; obedecen mensajes tocados. No son aliados de la Fraternita.",
+          "objetivo": "Sin agenda personal desarrollada: siguen esa conducta y las órdenes efectivas. Callar la música no los duerme automáticamente.",
+          "fuentes": [
+            {
+              "ruta": "extracciones/c55841dd79d269df.json",
+              "localizador": "PDF físico 3–4 / páginas impresas 22–23: despertar y flauta"
+            },
+            {
+              "ruta": "tareas/guiones-restantes/S07a/guion-direccion-v2.md",
+              "localizador": "PNJ; conducta y control"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "escena",
+      "texto": "S00 — El encargo de Mara",
+      "id": "S00",
+      "clase": "Inicio; prescindible si se resume el encargo"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Reunión presencial discreta con Mara antes del viaje. No presupongas que los protagonistas se sientan, escuchan o aceptan."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Mara empieza cálida, precisa y útil: la Directora. Una pregunta cada vez, sin metáforas teatrales constantes. Ante algo imprevisto puede pasar brevemente a la Analista: voz más neutra, pide un detalle y espera; después vuelve a la logística. Su atención al riesgo puede preceder al consuelo una vez, sin sonrisa cruel ni amenaza."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Debe comunicar sin tirada: Elvira, objeto y hotel; compra cerrada a cargo del Coro; recogida e informe; promesa de conocimiento, coste peligroso y uso opcional. Si cortan la reunión, anota qué no llegaron a oír. El Sillón no está presente."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Mara conoce el encargo y lo atribuido al objeto. No le atribuyas el asalto, Miguel, Absalón, la flauta ni los mecanismos exactos del Sillón. Reserva su objetivo secreto y la Audiencia del Telón. Ningún gesto suyo tiene efecto sobrenatural."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Apertura"
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "A. La reunión empieza en mesa"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Usa esta apertura si el grupo todavía no ha conversado con Mara. La mesa, el papel y el bolígrafo son utilería verbal propuesta, no recursos gráficos ni pistas. Si en juego se ha establecido otro mobiliario, adapta esos detalles."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "La puerta cierra con un clic suave y las voces del otro lado quedan amortiguadas. Mara está junto a una mesa. Tiene una hoja en blanco y un bolígrafo, pero los deja a un lado cuando empieza a hablar."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Elvira Ramírez tiene algo que queremos recoger. Lo llama el Sillón del Diablo.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[PAUSA]** Espera un momento antes de continuar."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "La compra está cerrada. El Coro se hace cargo. La entrega será en el hotel Álvarez-Honesto, en Aralar. Quiero proponeros que vayáis a buscarlo.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[PAUSA]** Deja intervenir. Mira a quien hable. El silencio no es consentimiento ni una señal para añadir inmediatamente otro párrafo. Si nadie interviene tras unos segundos, entra en el momento B2 con «Antes de que decidáis…»."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "B. La conversación ya está empezada"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DESENCADENANTE]** La partida abre con preguntas o preparativos, o Iván ha resumido el contacto previo sin haberlo jugado."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** No repitas la puerta ni la presentación del objeto. Usa solo lo que falte por comunicar:"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Antes de que decidáis cómo hacerlo, hay una cosa que quiero dejar clara. Recogerlo es el encargo. Sentarse en él queda fuera. Usarlo tiene un coste peligroso.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Pasa a B2 o responde a la pregunta en curso. Esta variante no afirma que los personajes ya aceptaron. Si se estableció que la reunión ya ocurrió, resume únicamente la información que realmente recibieron; no inventes una escena retrospectiva nueva."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Conversación flexible"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** La secuencia normal es petición → riesgo → interés → condiciones → decisión. Si preguntan primero por dinero o por el Coro, sigue esa conversación. No necesitas representar todas las líneas. Una interrupción puede suprimir un momento entero."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "B1 — Dar un encargo concreto"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DESENCADENANTE]** Tras la apertura, o cuando pregunten qué hay que hacer."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Quiero que os hagáis cargo del Sillón y que después me contéis qué habéis observado. Desde que lo recibáis hasta que podamos revisarlo. Si solo hay una entrega y un viaje de vuelta, también me sirve saberlo.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Si el grupo ya resumió el encargo, basta con «Sí. Eso es». No concretes cantidad, banco, justificante ni quién efectuó el pago."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Interacción:** pueden pedir detalles, cuestionar la elección del grupo, organizarse, pedir recursos o rechazar. La localización del encuentro es información del encargo, no una pista que deban arrancar a Mara."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Respuesta práctica al pago:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Del precio se encarga el Coro. Vosotros vais a recogerlo. Si Elvira intenta cambiar el acuerdo, me avisáis antes de aceptar nada nuevo.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Respuesta a «¿por qué nosotros?»:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Elvira ya tiene contacto con gente del Coro. Podemos hacer la recogida por esa vía. Pero necesito saber si os interesa haceros cargo.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[CONDICIONAL]** Si un personaje ya conoce personalmente a Elvira, Mara puede reconocer ese dato expresado por el jugador. Si nadie la conoce, no contradigas a los jugadores para imponer amistad; la premisa también permite que el contacto previo sea del culto."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[TRANSICIÓN]** B2 antes de cualquier compromiso definitivo. Si ya interrogan sobre el peligro, entra directamente ahí."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "B2 — Advertir del riesgo sin revelar mecanismos"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DESENCADENANTE]** Antes de que el grupo dé por cerrada su decisión; antes si pregunta por el nombre, las propiedades o el peligro."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Al Sillón se le atribuye la capacidad de dar conocimiento a quien se sienta en él. También sabemos que usarlo tiene un coste peligroso. No puedo deciros qué os ocurriría a vosotros. No os estoy pidiendo que lo probéis.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[PAUSA]** Deja que formulen su respuesta. Mara no rebaja la advertencia con una broma. Si alguien la llama evasiva, deja hablar a esa persona antes de contestar."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si piden una garantía:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "No puedo aseguraros que recogerlo sea inocuo. El riesgo de usarlo es una cosa; lo que pueda pasar durante la recogida, otra. Si necesitáis garantías para aceptar, tenemos que hablar de cuáles.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si preguntan exactamente cuál es el coste:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Sé que el coste es peligroso. No tengo una explicación lo bastante segura como para daros instrucciones de uso. Prefiero que contéis con esa incertidumbre antes de decidir.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No recites daños, horas, tortura, degeneración ni pruebas de estabilidad: son información privada del objeto. Si cambia lo que Mara sabe, revisa su respuesta."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si alguien quiere probarlo de todas formas:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Qué querrías averiguar?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "No hace falta que tomes esa decisión ahora. El encargo sigue siendo recogerlo.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Preguntar no activa el objeto ni concede un beneficio. No recompenses automáticamente la propuesta con aprobación afectuosa, recursos o un ascenso. Si el jugador descarta usarlo, acepta el cambio de opinión sin insistir."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[TRANSICIÓN]** B3 si interesa por qué el Coro lo quiere; B4 si el grupo ya pasa a condiciones; B5 si decide terminar."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "B3 — Dejar ver qué le interesa al Coro"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DESENCADENANTE]** Preguntan para qué lo quieren, por qué asumir el coste o qué observaciones espera Mara. También puede ofrecer una sola explicación breve cuando ya se ha entendido el encargo."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Nos interesan las rupturas. Lo que pasa cuando alguien descubre algo que ya no puede encajar con lo que creía. Un objeto que promete conocimiento y exige un precio merece que lo estudiemos.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Da una frase y espera. Si nadie quiere hablar de la doctrina, vuelve al trabajo. El discurso no convierte en propiedad comprobada del Sillón que provoque la ruptura que Mara busca."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si piden un ejemplo cotidiano de «ruptura»:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Alguien lleva años diciendo que nunca traicionaría a otra persona. Un día tiene que elegir entre esa persona y algo que no soporta perder. Me interesa qué hace después. También lo que se cuenta para explicarlo.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si preguntan si quiere verlos sufrir:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Quiero entender qué cambia en una persona cuando sus certezas dejan de servirle. Entiendo por qué lo preguntas. Y prefiero que decidas con eso sobre la mesa.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Respuesta propuesta, franca en el interés y escasa en consuelo. No añadas una sonrisa cruel. Si exigen una posición ética más clara, permite que la conversación se tense; no fuerces que su explicación convenza a nadie."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si quieren saber qué contar al volver:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Qué habéis visto vosotros, qué os ha contado Elvira y qué os parece que significa. Por separado. Si alguien nota algo, me interesa saber qué estaba ocurriendo en ese momento. No hace falta provocar nada para tener algo que contar.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Es una propuesta concreta de informe, sin imponer grabación continua ni vigilancia entre PJ. Pueden tomar notas, recordar, callarse cosas o proponer otro método. La aventura no depende de presentar un informe perfecto."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Momento sutil opcional:** si preguntan «¿y si alguien sale mal parado?», Mara se detiene en el detalle antes de ofrecer apoyo:"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Durante la recogida o después de usarlo?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[PAUSA]** Una breve espera, sin mirar un reloj ni sonreír. Luego:"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Si ocurre algo, contactad conmigo y contadme qué está pasando. Veremos qué ayuda hace falta.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La ayuda no queda negada ni garantizada. El interés por precisar el caso precede al consuelo; ese orden basta para insinuar su prioridad. Usa este momento una vez, solo si encaja con la intervención del jugador."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[TRANSICIÓN]** Si les basta, B4. Si el desacuerdo cambia el objetivo de la reunión, consulta las ramas de desconfianza, negociación o rechazo."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "B4 — Escuchar condiciones y volver práctica la relación"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DESENCADENANTE]** Piden transporte, dinero, ayuda, información, otro plan o un límite a su exposición."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Decidme qué os hace falta para la recogida.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Espera una petición concreta. No recites un catálogo de recursos. La dirección vigente permite decidir qué moviliza Mara cuando lo necesite la escena; no ha confirmado un vehículo, un escolta, una cobertura ni un rescate."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si proponen cambiar cómo o quién recoge:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Si podéis recogerlo de esa manera, explicadme cómo queréis hacerlo. Veamos qué habría que cambiar con Elvira.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si piden apoyo inmediato:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Lo necesitáis antes de salir o durante la entrega?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Después de aclararlo, el DJ decide el apoyo concreto según la petición y la situación. Si concede algo, usa «De acuerdo. Puedo conseguir [apoyo acordado]» sustituyendo la indicación por el recurso que acaba de decidir. Es el único hueco deliberado de esta respuesta: el guion no preautoriza un recurso que aún no se ha pedido. Anota condiciones, disponibilidad y quién lo conoce."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si piden que Mara vaya con ellos:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Qué necesitaríais que hiciera allí?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** No cierres la opción con una agenda inventada. Es una bifurcación importante: si Mara acompaña, cambia el reparto de la aventura y requiere desarrollar esa variante con Iván. Puede concluirse la reunión dejando la petición pendiente. No prometas su presencia y después la borres al empezar S01."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si exigen una garantía de extracción:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Podéis recurrir a mí. No voy a prometeros cómo resolveré una situación que todavía no conocemos. Decidme qué condiciones necesitáis para aceptar esta.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No uses esa limitación como coacción. Pueden concluir que la respuesta no basta."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[TRANSICIÓN]** B5 cuando exista una decisión o una condición que impida decidir. Si la charla sigue abierta, deja de ofrecer nuevas condiciones por iniciativa de Mara."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "B5 — Devolver la decisión y cerrar"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DESENCADENANTE]** Los participantes han dicho suficiente, aceptan, rechazan, piden tiempo o cortan la reunión."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Eso es lo que os propongo. ¿Cómo lo veis?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Si ya dieron una respuesta, no vuelvas a preguntar. No exijas unanimidad ficticia ni hagas que quien guarda silencio obedezca a quien habló primero."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si aceptan:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "De acuerdo. Antes de salir, dejamos claros los datos de la entrega y cómo contactar conmigo. Si Elvira cambia algo, me avisáis.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Concreta los datos que la mesa necesite: cita, reconocimiento ante Elvira, destino tras recoger y contacto con Mara. Son logística pendiente, no obstáculos secretos. No des por existentes una clave, un teléfono o una reserva que no se hayan establecido. No hace falta escribirlos en un handout para que los personajes los conozcan."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Solo si se marchan tras aceptar:"
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Mara recoge el bolígrafo."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Cuando volváis, empezad por lo que os haya parecido normal. Lo demás suele ocupar toda la conversación.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "transicion",
+      "texto": "El viaje empieza cuando el grupo decida partir. Continúa en S01."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si aceptan con una condición pendiente:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Entonces lo dejamos pendiente de eso. Cuando esté claro, me decís si seguimos adelante.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Registra quién debe resolver la condición. No lances el viaje como si ya la hubieran satisfecho."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si aplazan:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Bien. ¿Qué necesitáis aclarar antes de responder?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Si ya lo han explicado, usa «Lo dejamos ahí por ahora». No inventes una fecha límite ni un enfado para acelerar la aceptación."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**Si rechazan:**"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Entendido. No cuento con vosotros para esta recogida. Si hay alguna condición que queráis dejar clara para otra ocasión, os escucho.",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** Di la primera frase sin ironía. La segunda es opcional: omítela si el rechazo es firme o quieren marcharse. No encadenes una emboscada, una amenaza de expulsión o una emergencia diseñada para hacerlos aceptar. El encargo termina o se reencuadra con Iván; no se pasa automáticamente al hotel."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Respuestas por temas"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Consulta estas respuestas además de B1–B5. El objetivo es poder soltar una línea y escuchar, sin recorrer una entrevista preparada."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Qué pregunta quieres que le hagamos?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«De momento, ninguna. Quiero que lo recojáis y me contéis qué observáis».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No fija una pregunta secreta ni una fase futura de experimentación obligatoria."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Por qué un hotel?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«Es el lugar de entrega de Elvira».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La fuente explica su uso habitual del hotel; no está fijado que Mara conozca sus negocios con la familia. No añadas una garantía de discreción."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Conoces bien a Elvira?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«Hay una relación previa con ella para estas cosas. Si quieres saber algo concreto, dime qué».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No resuelvas con esto una biografía compartida. Si preguntan por confianza, responde sobre el acuerdo, no sobre lealtad personal."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Es una trampa?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«No puedo garantizaros que todo vaya a salir como esperamos. ¿Qué queréis comprobar antes de ir?»",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No insinúa que conoce a las facciones. Tampoco niega un peligro que no se ha comprobado."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Y si Elvira no entrega?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«Me avisáis. No aceptéis nuevas condiciones en mi nombre».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Autoriza a contactar, no a coaccionar ni a pagar de su bolsillo."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Podemos examinarlo?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«Podéis pedir verlo antes de llevároslo. Elvira tendrá que ponerse de acuerdo con vosotros sobre cómo hacerlo».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No garantiza apertura de caja, acceso ni cooperación; corresponde al trato futuro."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Y si solo queremos transportarlo?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«Eso cumple el encargo. Contadme también cómo ha ido».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No añade una prueba o un contacto sobrenatural al transporte."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«No queremos grabarnos ni informar sobre los demás»."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«Contadme lo que queráis poner en común. Si algo no lo habéis visto, prefiero que lo digáis».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Respuesta propuesta; no impone dispositivos ni convierte rumores en hechos. Si rechazan todo informe, es renegociación del encargo."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Tienes pruebas de que funcione?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«Lo que se le atribuye basta para que nos interese. Para darlo por comprobado necesito más».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No inventa expedientes, víctimas conocidas o ensayos del Coro."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Qué ganamos nosotros?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«¿Qué necesitáis a cambio de haceros cargo?»",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Abre negociación; no hay salario, rango, deuda ni precio de obediencia previamente fijados."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "«¿Y si queremos quedárnoslo?»"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "«El Coro lo ha comprado. Si queréis otra cosa, tenemos que hablar de otro acuerdo».",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Conserva la compra; no presume que los PJ deban obedecer. Un cambio de propiedad sigue pendiente hasta acordarlo."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Ramas y consecuencias"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[DIRECCIÓN]** El entorno de esta reunión permanece ordinario en todas las ramas salvo que alguien lo cambie. La puerta no se bloquea, la habitación no amenaza y el Sillón no se manifiesta aquí."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "**C2 Desconfianza:** cuestionan lo que calla o si los está usando."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Os he dicho para qué queremos el Sillón. Si creéis que falta algo, preguntadme por eso",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La confianza puede empeorar. Pueden pedir límites, investigar por su cuenta, aplazar o rechazar. No hace falta una tirada para desconfiar."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "**C3 Negociación o negativa parcial:** aceptan recoger pero no usar o no informar."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Entonces cambia lo que os estoy pidiendo. ¿Qué sí estáis dispuestos a contar?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La negativa al uso no altera nada; la negativa al informe abre un nuevo acuerdo que aún puede fracasar."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "**C6 Confrontación:** acusan a Mara de indiferencia o exigen asumir el riesgo con ellos."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Lo que pueda pasaros importa en este acuerdo. Si mi respuesta no os basta, lo dejamos aquí",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Petición de ayuda, acompañamiento o rechazo. Si pretenden violencia o magia, pausa el guion y delimita la nueva situación antes de aplicar reglas."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "**[IMPROVISACIÓN]** Si solo parte del grupo acepta, pregunta quién asume la tarea y qué sabe cada personaje presente. No escribas la salida de los demás ni les asignes una motivación sustitutiva. Si aparece información nueva de una sesión anterior, contrástala antes de descartarla por no estar en este borrador."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La reunión no fija un reloj. Discutir o aplazar no acelera a las facciones; si cambia la cita, establece el tiempo de ficción antes de resolver qué sigue siendo viable. Si la conversación resulta incómoda fuera de ficción, pausa o resume con el procedimiento de la mesa."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Si solo parte del grupo acepta, anota quién asume la tarea y qué sabe cada cual. Un plan alternativo necesita acuerdo efectivo con Elvira; no modifica el hotel a distancia. La reunión puede terminar sin viaje."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "M1 — Solo ante un engaño operativo relevante, incierto y con consecuencias para un compromiso concreto: C + Intelecto + Subterfugio contra 30. Mara no tira ni necesita ficha. Adaptación de mesa autorizada para S00; no se extiende a negociación sincera, preguntas, desconfianza o rechazo. Éxito: admite esa afirmación para ese acuerdo. Fracaso: pide confirmación y mantiene disponible el encargo. Críticos y pifias, dentro de la acción declarada. Manual, PDF 25, 40–41 / pp. 23, 38–39."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "De acuerdo. Trabajemos con eso",
+      "personaje": "Mara, si el engaño tiene éxito"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Eso prefiero comprobarlo con Elvira antes de cambiar nada",
+      "personaje": "Mara, si el engaño fracasa"
+    },
+    {
+      "tipo": "recurso",
+      "texto": "R05 se reserva hasta que conozcan el hotel; no se presenta por defecto en este encargo. No hay un documento de encargo para entregar."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Antes de S01, concreta cita, reconocimiento ante Elvira, contacto con Mara y destino posterior; anota solo apoyos concedidos y condiciones aceptadas. Aplazamiento o rechazo no llevan automáticamente al hotel."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S01 — Llegada y primera lectura del hotel",
+      "id": "S01",
+      "clase": "Llegada; comprimible"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Al alcanzar el hotel. Elvira puede llegar antes, durante o después."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "La carretera termina en un pequeño aparcamiento. Un camino corto lleva a la entrada; la fachada queda a la vista. A un lado se abre el jardín, y el bosque rodea el claro sin cerrarse sobre la casa."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Buenas tardes. ¿Tienen reserva? Si buscan a alguien, puedo avisarle cuando llegue",
+      "personaje": "Laura"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Laura orienta por recepción, comedor y habitaciones desde lo que sabe. La sala de estar solo está cerrada desde que la caja se guarda allí. Si llegan con Elvira, Aitor puede ayudar con la descarga; antes de eso no conoce la caja. Da espacio para explorar, preguntar o retirarse."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Si quieren esperar, pueden hacerlo en el comedor. Les aviso cuando sepa algo",
+      "personaje": "Laura, si esperan"
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Llegada y orientación sin prueba. Si buscan indicios: P1, vehículos ocultos, dificultad 19; P2, figuras en el bosque, 21. Procedimiento en S04."
+    },
+    {
+      "tipo": "recurso",
+      "texto": "MOSTRAR MAPA R05: orientación del hotel, cuando lo consulten y conozcan esos espacios. Nunca el plano privado del DJ."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "S02 para conversar, S03 para el trato o S04 para inspeccionar, en cualquier orden. La retirada no desencadena el ataque."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S02 — El hotel habitado",
+      "id": "S02",
+      "clase": "Opcional y repetible"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Conversaciones u observación en recepción, comedor, jardín y zonas accesibles. Retoma solo los encuentros que interesen al grupo."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Desde el comedor llega el ritmo normal del servicio."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Los huéspedes tienen asuntos propios; nadie se presenta como pista. Consulta el reparto compartido para conocimientos y ocupaciones. Si cambia la situación, cada conversación parte de lo que ese PNJ pudo averiguar; Miguel no revela su papel solo por mostrarse nervioso."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿También han venido por el paisaje o les trae aquí otra cosa?",
+      "personaje": "Beatriz"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Nos conocemos? Si es por el trabajo, prefiero no hablarlo",
+      "personaje": "Marcos"
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Solo después de ayudar a descargar la caja:"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "La caja está guardada. Elvira pidió que no se abriera hasta el trato",
+      "personaje": "Aitor"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Hay gente que trae sus problemas y espera que los demás los llamemos milagros",
+      "personaje": "Miguel"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Bueno, les dejo con lo suyo. Si luego les apetece hablar, estaré por aquí",
+      "personaje": "Beatriz, al terminar la charla"
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Sin prueba para charla, preguntas o negativa. Si surge un engaño enfrentado relevante, consulta la referencia común; Miguel y los huéspedes carecen de perfil numérico cerrado."
+    },
+    {
+      "tipo": "recurso",
+      "texto": "R05 sirve para orientar; no muestra secretos ni posiciones de personajes."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Intercala con S03–S05. Las conversaciones pueden repetirse u omitirse; si una intervención ya ha empezado, atiende su estado real."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S03 — Trato con Elvira y transferencia",
+      "id": "S03",
+      "clase": "Central para la recogida"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Cuando Elvira y los protagonistas acuerdan reunirse. Trato en reuniones; caja en la sala de estar hasta el traspaso."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Elvira llega con prisa medida. Mira a cada persona antes de sentarse. Al hablar del trato, vuelve al mismo punto: que nadie haga perder tiempo ni cambie los términos."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Hay trato, ¿no? La compra está cerrada. ¿Quién se hace cargo de la caja?",
+      "personaje": "Elvira"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Elvira quiere concluir y reducir su exposición. Confirma la identidad de quien recibe. El Coro ya cerró la compra: no exijas otro pago ni inventes una transferencia. Se puede preguntar, examinar, negociar el modo de entrega, aplazar o rechazar."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "No me siento en cosas que no entiendo",
+      "personaje": "Elvira, si preguntan por qué no lo usó"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Acordad cómo se abre y traslada la caja. Custodio y llave siguen por concretar; no añadas vigilantes ni guardias. Actualiza la ubicación solo cuando el objeto se mueva, y el conocimiento de quienes lo presencien."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Si estamos de acuerdo, vamos a por la caja. Si necesitan aclarar otra cosa, díganlo ahora",
+      "personaje": "Elvira"
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Al ver el Sillón"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Madera y cuero en conservación sorprendente, de estilo muy antiguo. La madera imita escamas octogonales; los brazos parecen miembros momificados de una criatura antediluviana. El cuero tiene una tonalidad enfermiza. No revela su funcionamiento por el mero hecho de recibirlo. Descripción condensada de la aventura, PDF 1 / p. 20."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "P5 — Investigar la naturaleza o funcionamiento del Sillón verdadero: C + Intelecto + Ocultismo contra 22. Éxito: información pertinente del objeto, distinguiendo historia y mecánica. Fracaso: no obtiene esa explicación por esta vía; no exige probarlo ni invalida otras pruebas. Buscar información del falso sillón en internet es trivial y no usa P5. Aventura, PDF 1 / p. 20."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Engaño frente a Elvira: oposición de la referencia común. Combate con ella: discrepancias pendientes, sin corregir su ficha silenciosamente. Uso voluntario del Sillón: referencia final; nunca requisito de entrega."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Entrega: el grupo decide dónde guardar, examinar o transportar la caja. Aplazamiento o rechazo: no fuerces la adquisición. S02, S04 o las amenazas que sigan viables; S09 si concluyen y se marchan."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S04 — Indicios de vigilancia y preparación",
+      "id": "S04",
+      "clase": "Opcional; puede intercalarse"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Cuando observen camino lateral, bosque, fachada, antena o carretera. Cada señal necesita posición y fase compatibles."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Desde el camino, unas formas junto al bosque no destacan al principio."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Más tarde, solo si Miguel llama y hay alguien observable:"
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Una llamada breve de Miguel corta el silencio; a distancia, alguien se mueve donde cuesta distinguir personas de troncos."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Miguel fotografía discretamente casa, alrededores y ocupantes. Distingue la observación de vehículos o militares, la interpretación de espionaje y el conocimiento del ataque: una señal no revela el plan completo."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Me gusta saber dónde estoy",
+      "personaje": "Miguel, si preguntan por las fotos"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Jugar con fuerzas que no entienden tiene consecuencias",
+      "personaje": "Miguel, si confrontan su desprecio"
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "P1 — Camino lateral con posibilidad de ver vehículos ocultos: C + Intelecto + Percepción contra 19. Éxito: dos furgonetas y su posición observable, sin identificación automática de facción. Fracaso: no las distingue desde ese punto."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "P2 — Examinar el bosque con línea de visión: C + Intelecto + Percepción contra 21. Éxito: figuras militares visibles. Fracaso: no logra distinguirlas en ese intento; no demuestra que el bosque esté vacío. P1–P2: dificultades publicadas, combinaciones propuestas por DJ; aventura PDF 2 / p. 21, manual PDF 25 y 40."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Llamada, sabotaje y bloqueo son fases separadas. Si se impide una, registra qué medios conservan realmente los agentes. Un hallazgo tardío cambia la fase siguiente; no borra el hallazgo. No repitas P1–P2 sin cambio de posición, tiempo, medios o aproximación."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Qué han visto exactamente? ¿Dónde?",
+      "personaje": "Laura, si la avisan"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Transmite solo el dato que los protagonistas quieran compartir. Las inferencias del grupo no pasan al conocimiento de todos."
+    },
+    {
+      "tipo": "recurso",
+      "texto": "MOSTRAR MAPA R05 para accesos públicos conocidos; no indica atacantes."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Preparación, negociación, aviso, retirada o interceptación. No es necesario descubrir estos indicios para recoger el Sillón o abandonar el hotel."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S05 — Absalón y la melodía",
+      "id": "S05",
+      "clase": "Condicional"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Si Absalón actúa y su música es perceptible. Exterior, jardín o pasillo según su ubicación real; habitación sin número establecido."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Una melodía de flauta llega desde fuera. Entre las notas se oyen los sonidos del hotel. Cuando cesa, queda un breve silencio."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Les molesta la música? Creí que este lugar agradecería algo de compañía",
+      "personaje": "Absalón, bajando la flauta si se acercan"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "He venido por lo mismo que ustedes",
+      "personaje": "Absalón, si preguntan por el Sillón"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Absalón es el participante derrotado en la subasta; no añadas otro ladrón al duplicar esa mención. Quiere el Sillón y cree que está en reuniones hasta saber otra cosa. Puede tocar fuera y luego subir: registra el desplazamiento y lo que descubre."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "P3 — Sonido incierto por la distancia: C + Intelecto + Percepción contra 16. Éxito: oyen la melodía y, solo si la situación lo permite, su dirección. Fracaso: no la oyen desde esa posición; pueden acercarse o verla producirse. No se tira si el sonido es manifiesto. Aventura PDF 2 / p. 21; combinación propuesta por DJ."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "P4 — Perciben la melodía y buscan reconocerla: C + Intelecto + Ocultismo contra 18. Éxito: reconocen magia de los Mitos, sin saber automáticamente propósito, flauta o criaturas. Fracaso: no la identifican; no demuestra inocuidad. Aventura PDF 3 / p. 22, glifo cotejado en la revisión previa."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Si interrumpen la música antes del despertar:"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No actives los retoños por calendario. Las capacidades de la flauta requieren una aplicación pendiente; no resuelvas automáticamente que funciona siempre. Si calla o cambia de manos, tampoco presupongas sueño o desaparición de los retoños."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Me retiro. Buenas noches",
+      "personaje": "Absalón, si se retira"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Si lo siguen, reacciona al seguimiento que pueda detectar. Su intento de robo exige conocer la ubicación, alcanzar el objeto y conservar un medio de salida. Pasadizo y engaño están en las referencias compartidas."
+    },
+    {
+      "tipo": "recurso",
+      "texto": "No hay grabación preparada de la flauta; basta describir el sonido."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "S07a solo si la flauta despierta retoños cercanos; S08 ante oposición directa. La llamada de Miguel y la música pueden coincidir sin ser la misma señal."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S06 — Operación de la Fraternita",
+      "id": "S06",
+      "clase": "Condicional; fases independientes"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Cuando la Fraternita conserva objetivo, medios y oportunidad. Registra cada fase que realmente se produzca."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Si se producen la llamada y la melodía:"
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Un móvil vibra o suena. Casi a la vez, desde fuera llega una melodía."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "No expliques su relación. Después, solo si el plan sigue viable, el hotel pierde cobertura o la carretera queda bloqueada. Miguel da la señal; impedirlo no crea automáticamente un canal alternativo."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Plan y fases"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Veinte atacantes en el plan publicado: 4 bloquean la carretera con dos furgonetas, 4 tiradores cubren desde el bosque y 12 entran en tres grupos de cuatro. Miguel es el infiltrado aparte, sin duplicarlo entre posiciones. No hay balance confirmado para el grupo; cualquier cambio de efectivos requiere registrar una adaptación."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Primero la señal; después sabotaje de antena y bloqueo, aproximación y posiciones; finalmente, si pueden, irrupción por principal, comedor al jardín y servicio posterior. Buscan concentrarse en reuniones y subir a habitaciones. Su creencia sobre dónde está el Sillón puede ser errónea; no traslades la caja para que acierten."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Usan armas silenciadas, reservan granadas para situaciones desesperadas y prefieren morir antes que retirarse. Buscan eliminar o controlar a quienes consideran nigromantes y también a testigos civiles. Una orden de rendición no garantiza salvoconducto. Negociación, distracción, rescate o retirada tienen efectos causales según actores y posiciones."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Dejen el objeto y salgan",
+      "personaje": "Agente, si exige entrega"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¡Las manos donde podamos verlas!",
+      "personaje": "Agente, si pide rendición"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Describe posición y cobertura antes de resolver la respuesta del grupo. Cada fase puede prevenirse, retrasarse o volverse irrelevante. Retira los medios neutralizados del estado activo."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Combate, perfil de Caballero, explosiones y auxilio: referencias compartidas. Miguel no recibe automáticamente la ficha de Caballero. Granadas: tratamiento pendiente; no superpongas cálculos ni las conviertas en causa automática de incendio."
+    },
+    {
+      "tipo": "recurso",
+      "texto": "CONSULTAR PLANO R01, solo DJ, para conexiones; R05 para orientar a jugadores. Ninguno es un mapa táctico."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "S08 si la oposición alcanza al grupo. Negociación, salida o rescate también pueden resolver la fase sin combate."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S07a — Los retoños oscuros despiertan",
+      "id": "S07a",
+      "clase": "Condicional; puede solaparse con S06 y S08"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Solo si la flauta despierta retoños próximos y estos llegan. La publicación sitúa su llegada unos minutos después de la irrupción, supeditada a esa causalidad."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Al principio parece un crujido lejano. El mismo crujido vuelve con un ritmo demasiado parejo. En el borde del claro, aquello que parecía tronco se desplaza hacia la casa."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Cuatro retoños según la fuente. Atacan a cualquiera que vean salvo al portador de la flauta y obedecen mensajes tocados. No son aliados conscientes de la Fraternita. Si son visibles, no exijas cuatro pruebas para percibirlos. Conserva posiciones, portador y mensajes que realmente pueda tocar."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Retoño: Iniciativa C+5; Defensa 14; Aguante 18; Resistencia 54; RD 10; inmunidad al fuego. Aplastar C+9, daño CM+5. Manual PDF 154 / p. 152."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Al contemplarlo como criatura de los Mitos: Entereza + C contra 15, Miedo; pérdida de Estabilidad Mental m si supera, M si falla, reducida por Degeneración, mínimo 0. Si el desequilibrio alcanza o supera Entereza: Entereza + C contra 12; fallo, trauma y pérdida del resto de Estabilidad Mental. No repitas por releer su descripción ni prescribas emociones o acciones del jugador. Manual PDF 58–59 y 154 / pp. 56–57 y 152."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Si alguien reconoce la flauta:"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Describe que una orden parece cambiar la dirección de un retoño solo si el control se resolvió; deja actuar. El silencio o la pérdida de la flauta no significan sueño, muerte o desaparición. Cambiar de portador no concede conocer el mensaje. La aplicación completa sigue pendiente."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Huir, proteger, ocultarse, atacar, atraerlos o buscar a Absalón son opciones. S08 si los alcanzan. Si no despiertan, esta escena no ocurre."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S07b — Incendio y evacuación",
+      "id": "S07b",
+      "clase": "Variante pendiente; inactiva"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "No activar hasta decidir origen, zona, propagación y margen de reacción. El original menciona el incendio sin resolver esos datos."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Solo si el incidente y estas señales se han establecido:"
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Un olor acre llega desde el pasillo. Sobre una puerta empieza a formarse una hebra de humo."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Dónde está el fuego? ¿Quién necesita ayuda?",
+      "personaje": "Personal, si puede saberlo"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Oler humo no revela su causa. Identifica qué puede verse, qué rutas permanecen abiertas y la exposición real de cada persona. No añadas fuego para impedir una salida ganada. El mapa no determina propagación ni el fuego vuelve vulnerables a los retoños."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Queda alguien arriba?",
+      "personaje": "Personal, solo si tiene motivos para preguntar"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La pregunta no crea una víctima atrapada. Sin decisión sobre el incidente, no lo uses como reloj secreto."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Persona en llamas: C + Reflejos + habilidad adecuada al método, dificultad según circunstancias. Exposición menor: daño 1/C; media: C/mM; mayor: mM/mCM (superar/fallar). Superar reduce exposición un nivel; crítico extingue; pifia aumenta un nivel. Ayudantes tiran cada asalto a la misma dificultad; su fallo no añade daño a la víctima. Faltan nivel y dificultad para el caso concreto. Esta tabla no apaga un edificio. Manual PDF 52 / p. 50."
+    },
+    {
+      "tipo": "recurso",
+      "texto": "R05 orienta sobre espacios conocidos; no es un plano de evacuación ni indica zonas de fuego."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Solo un incendio decidido y activo puede afectar S08–S09. La variante se conserva íntegra para revisión, sin convertirla en evento obligatorio."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S08 — Respuesta a la crisis",
+      "id": "S08",
+      "clase": "Convergencia condicional; no presupone combate"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Una amenaza u oposición alcanza a los protagonistas. Usa el lugar y los actores reales del encuentro."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Solo si se han establecido un golpe y una petición de ayuda:"
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Al otro lado de la puerta se oye un golpe. Una voz pide ayuda."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Sitúa actores, objetivos, personas en peligro, caja y rutas. Fraternita busca eliminar/controlar; Absalón, el objeto; retoños, blancos que perciben salvo portador. Personal y huéspedes responden desde lo que ven. No mezcles facciones de lugares distintos en una sola iniciativa."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Pregunta qué pretenden los protagonistas: objeto, personas, escape, negociación o investigación. Ante ataque, negociación, rescate, separación, rendición o improvisación, resuelve reacciones coherentes de los presentes. Si logran salir o negociar, retira la amenaza resuelta. Que los retoños ataquen a la Fraternita no los hace aliados del grupo. Una rendición no garantiza seguridad."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Usa combate, terror, auxilio y Pasadizo de las referencias compartidas, además de la ficha de retoño en S07a. Flauta y granadas conservan sus pendientes. No recuperes posiciones o recursos perdidos para sostener el conflicto."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Si una amenaza ha cesado y la puerta sigue abierta:"
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Por aquí ya no viene nadie. La puerta sigue abierta"
+    },
+    {
+      "tipo": "recurso",
+      "texto": "R05 orienta sobre rutas generales; no posiciona combatientes. R01 solo para el DJ."
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Cuando baja la presión o salen, S09. Una amenaza ausente no entra por cronograma."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S09 — Consecuencias inmediatas y salida",
+      "id": "S09",
+      "clase": "Cierre abierto"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Cuando baja la presión, el grupo abandona el hotel o decide retirarse."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "El ruido disminuye. Quedan preguntas inmediatas: quién necesita ayuda, qué se llevaron y qué quedó atrás."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Deja un breve silencio y pregunta qué hacen. Comprueba quién está dónde, daños constatados, quién vio el objeto y qué rutas pudieron recorrer. Una persona ausente no está muerta por falta de escena."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿La caja está con ustedes?",
+      "personaje": "Elvira, si está presente"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Puedo ayudar a los demás?",
+      "personaje": "Aitor, si está presente y consciente"
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Resuelve moribundos y efectos activos antes del epílogo. La atención médica no pausa las pruebas de la víctima si fracasa. Si se usó el Sillón, conserva hora, deuda de daño y vencimiento: terminar la escena no extingue el efecto."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Ubica el Sillón y quién puede reclamarlo; separa testimonio, suposición y hecho presenciado. Recuperación, abandono, destrucción, pérdida, custodia disputada, retirada sin objeto o supervivencia con coste dependen de lo ocurrido. Búsqueda y captura en Europa es una posibilidad del original, no consecuencia automática."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Cuando sepan qué van a hacer con la caja, avísenme",
+      "personaje": "Elvira, si sigue presente"
+    },
+    {
+      "tipo": "transicion",
+      "texto": "Puede cerrar la sesión. S10 si deciden informar o contactar, ahora o después; también pueden no hacerlo. No anticipes consecuencias de campaña."
+    },
+    {
+      "tipo": "escena",
+      "texto": "S10 — Informe al Coro y epílogo",
+      "id": "S10",
+      "clase": "Coda opcional"
+    },
+    {
+      "tipo": "activacion",
+      "texto": "Si el grupo decide informar y puede comunicarse; usa el lugar o canal establecido en S00."
+    },
+    {
+      "tipo": "narracion",
+      "texto": "Mara deja que acabéis de hablar. Antes de responder, guarda un momento de silencio."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Empezad por lo que os pareció normal",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Qué pasó justo antes de que cambiara?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Qué visteis vosotros y qué os contaron?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Qué preferís dejar fuera?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "Gracias por contármelo",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Su interés por rupturas y su prioridad por aprender informan la reacción, con indiferencia sutil al coste. Conoce solo lo comunicado; la información no pasa automáticamente a todo el Coro. Recoger cumplía el encargo sin usar el Sillón. No anticipes recursos, represalias ni gancho obligatorio."
+    },
+    {
+      "tipo": "condicion",
+      "texto": "Ante una contradicción:"
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "¿Lo visteis los dos o te lo contaron después?",
+      "personaje": "Mara"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La contradicción da una pregunta, no una certeza. Si callan, no se hace una prueba para obligar a informar."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Informar o callar no exige prueba. La dificultad 30 de S00 no se extiende automáticamente: su uso para un engaño relevante en S10 sigue pendiente y debe acordarse antes de tirar."
+    },
+    {
+      "tipo": "dialogo",
+      "texto": "De acuerdo. Lo dejamos aquí. Si queréis añadir algo más adelante, ya sabéis cómo encontrarme",
+      "personaje": "Mara, solo si el contacto quedó establecido"
+    },
+    {
+      "tipo": "transicion",
+      "texto": "El informe puede ocurrir por partes o nunca. Termina con lo realmente comunicado, sin cambio automático de Metatrama."
+    },
+    {
+      "tipo": "seccion",
+      "texto": "Referencias compartidas",
+      "id": "referencias"
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Progresión independiente y ritmo"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Sin intervención: vigilancia de Elvira y observación de Miguel; llegada y descarga de la caja; llamada y melodía casi simultáneas; sabotaje, bloqueo y toma de posiciones; irrupción si es viable; retoños solo si la flauta los despierta y llegan; intento de robo de Absalón solo si alcanza el objeto y conserva salida. El fuego no pertenece a un reloj automático. Cada fase cambia con la intervención del grupo."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Si falta tiempo: comprime orientación y conversaciones ya resueltas; centra la presión en la prioridad que elijan los protagonistas. Simplifica consecuencias secundarias sin borrar preparativos exitosos ni imponer revelaciones. Reserva cierre para S09; S10 puede ser breve o quedar para después."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Resolución básica y engaño"
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "3d10: m es el menor, C el central y M el mayor. Normalmente C + característica + habilidad; éxito al igualar o superar dificultad. Doble/triple 10: crítico y éxito automático; doble/triple 1: pifia y fracaso automático. Oposición: gana el total mayor; conserva un empate compatible con la acción y, si no cabe, repite. Usa valores de la ficha antes de tirar. Manual PDF 40–41 / pp. 38–39."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Sin incertidumbre relevante no se tira. En P1–P5 el crítico aporta claridad útil dentro del alcance; la pifia causa una complicación ligada al intento, sin reescribir secretos ni forzar conductas. No repitas sin cambiar aproximación, tiempo, medios o posición. Las pistas no bloquean la recogida, retirada o petición de ayuda."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Engaño relevante: C + Intelecto + Subterfugio del que miente contra C + Intelecto + Percepción de quien discierne. Elvira discierne C+5+4 y miente C+5+5; Absalón, C+7+6 en ambos casos. Éxito y fracaso afectan solo a esa afirmación y compromiso. Miguel y huéspedes no tienen resistencia numérica definida: requiere perfil o simplificación acordada antes de tirar. Manual PDF 41 / p. 39; aventura PDF 4 / p. 23."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Combate y atención urgente"
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Iniciativa: C + Iniciativa una vez al entrar a combate; orden descendente, repetir entre empatados. Se sigue el manual, no el orden creciente del resumen de pantalla. Ataque: C + Reflejos + Combate contra Defensa. Desprevenido capaz de defenderse: Defensa −3; indefenso: dificultad 5; dedicarse solo a defender: +3 a Defensa. Manual PDF 48–50 / pp. 46–48."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Al acertar, usa los mismos dados para daño; suma BD y resta RD, sin segunda tirada. Doble 10 duplica el daño y triple 10 lo triplica, además del efecto temporal oficial. Pifia: fallo y aspecto temporal negativo pertinente. Manual PDF 48–50 / pp. 46–48."
+    },
+    {
+      "tipo": "tabla",
+      "texto": "",
+      "columnas": [
+        "Actor",
+        "Iniciativa / ataque / Defensa",
+        "Daño y protección"
+      ],
+      "filas": [
+        [
+          "Caballero",
+          "C+6 / C+5+5 / 15",
+          "Fusil CM+1; cuchillo C+2; RD 8; Aguante 7; Resistencia 21."
+        ],
+        [
+          "Absalón",
+          "C+8 / C+5+4 / 14",
+          "BD distancia +1 y cuerpo +1; sin arma enumerada. Aguante 5; Resistencia 15."
+        ],
+        [
+          "Elvira — pendiente",
+          "C+7 / C+5+3 / 13",
+          "Fuente: pistola mM+1; táser M+1; RD 3; Aguante 3; Resistencia 12. No mezclar con recálculo."
+        ]
+      ]
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Elvira presenta discrepancias: Resistencia impresa 12 frente a 3×Aguante = 9; BD distancia impreso +0 frente a +1 en pistola, mientras Combate 3 daría BD 0. Antes de combatirla, elige explícitamente ficha publicada o recálculo y registra la adaptación. No se ha cerrado esa elección. Aventura PDF 4 / p. 23; manual PDF 49 y 54 / pp. 47 y 52."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Daño masivo: un impacto ≥ Aguante exige C + Aguante contra 12; fallo agota Resistencia. Moribundo: C + Aguante contra 15 cada turno, incluido el primero; fallo muere, crítico estabiliza. Atención médica: C + Intelecto + habilidad médica contra 12; éxito estabiliza y recupera m puntos no consolidados hasta el máximo disponible; si todo estaba consolidado recupera 1 y deja secuela. Fracaso no estabiliza ni pausa las pruebas de la víctima. Manual PDF 54 / p. 52."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Granada como explosión: C + Reflejos + Forma física, dificultad media (15 típica) o superior según cobertura; éxito daño M, fallo CM, crítico evita daño y pifia duplica daño completo. El escenario da mCM+1 como daño de arma. Pendiente elegir tratamiento antes de usarla: no superponer ambos cálculos para la misma explosión. Manual PDF 52 / p. 50; aventura PDF 4 / p. 23."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Flauta y Pasadizo"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Flauta: Canto de Shub-Niggurath 5; despierta y controla retoños a tantos kilómetros como dado m, con el mensaje correcto. La publicación no explicita grado, dificultad, coste ni si cuatro criaturas requieren una o varias pruebas. El uso intermedio de invocar/atar criaturas de Miedo del manual no cierra por sí solo este artefacto. La aplicación sigue pendiente; no supongas éxito automático, sueño al callar ni conocimiento del mensaje al obtenerla. Aventura PDF 4 / p. 23; manual PDF 187 / p. 185."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Pasadizo, uso intermedio: C + Voluntad 6 + Pasadizo 3 contra 15; solo lugares visitados antes en la aproximación al Sillón. Coste ordinario C de Estabilidad Mental, reducido por Degeneración 4; si activa un aspecto, base 2 antes de reducción. Testigos reales: Entereza + C contra 12, pérdida 1/m, reducida por Degeneración. Éxito no concede un destino nuevo ni un objeto no alcanzado. Fracaso no teletransporta, aunque el uso conserva su coste. Fuga con Sillón solo si lo obtuvo y no se lo impiden. Aventura PDF 3 / p. 22; manual PDF 187 y 194 / pp. 185 y 192."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "El Sillón: investigación y uso voluntario"
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La leyenda documentada arranca en 1550 con un estudiante de medicina en Valladolid que atribuye al asiento el conocimiento obtenido tras un pacto. Tras la incautación, el verdadero desapareció y se sustituyó por uno mundano, conservado en el museo de Valladolid. La información del falso es accesible en internet; no prueba el funcionamiento del auténtico. Historia resumida de la aventura, PDF 1 / p. 20; disponible al investigar, no conocimiento automático de los personajes."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Si deciden usarlo: anota valor de Ocultismo deseado v y horas ininterrumpidas h. Al completarlas, C + Voluntad + Degeneración contra v + 5 − h. Fracaso ordinario: daño M×h; éxito: m×h; ignora RD y se sufre unas 12 horas después. Pifia: muerte inmediata; crítico: ningún daño por este efecto. Anota hora, deuda y vencimiento. Aventura PDF 1 / p. 20."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "La fuente permite reducir el daño diferido en la cantidad de daño infligido mediante tortura a otra persona en ese intervalo; es una posibilidad del objeto, nunca una acción prescrita ni exigida. Profesión o Cultura en lugar de Ocultismo son opciones que la publicación deja al DJ, sin concederlas por defecto. El Sillón no siempre dice la verdad."
+    },
+    {
+      "tipo": "mecanica",
+      "texto": "Además, prueba de Estabilidad Mental según el conocimiento revelado: concreta la revelación y usa sus categorías; no hay nivel universal por sentarse. Manual PDF 58–59 / pp. 56–57. No adelantes estos mecanismos como conocimiento de Mara, Elvira o los protagonistas sin descubrimiento previo."
+    },
+    {
+      "tipo": "subtitulo",
+      "texto": "Recursos y consulta de reglas"
+    },
+    {
+      "tipo": "recurso",
+      "texto": "R05 — Mapa de orientación para jugadores: mostrar cuando conozcan los espacios. No es táctico ni métrico y no revela posiciones. R01 — Plano esquemático: consulta privada del DJ, sin escala ni ventanas exactas. Ambos se conservan como archivos separados; el guion funciona sin mostrarlos."
+    },
+    {
+      "tipo": "direccion",
+      "texto": "Reglas: Cultos Innombrables, edición desconocida, modo rol, sin expansiones. Se conservan las aplicaciones y los pendientes de la revisión v2. Manual oficial consultado previamente mediante el motor de reglas en solo lectura; referencias a PDF físico y página impresa junto a cada intervención. La aventura publicada, de Ricardo Dorda en Rol Gratis Volumen 1, ocupa PDF 1–4 / pp. 20–23. Integridad, correspondencia con los originales y notas de revisión se conservan aparte, fuera del texto jugable."
+    }
+  ]
+}

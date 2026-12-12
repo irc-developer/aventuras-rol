@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:39:49+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 19,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Ejemplos de conceptos\nLibrero siniestro.\nGranjera endogámica.\nDiletante aficionado al ocultismo.\nSuma sacerdotisa de Dagon.\nAbogado sin escrúpulos.\nIncrédula asesina a sueldo.\nPadre de familia ejemplar con secretos.\nAlcohólico rehabilitado.\nBuscadora de la Verdad.\nLíder visionario.\nAgente de policía justiciera.\nProfeta de las estrellas.\nCientífica poco ortodoxa.\nVengador dispuesto a todo.\nDescendiente de una bruja de Salem.\nLudópata con demasiadas deudas.\nAsesino en serie.\nJusticiero.\nEcoterrorista.\nInofensiva aficionada a las \nantigüedades.\nPolicía sin nada que perder.\nVeterano de Afganistán.\nYonqui sin suerte.\n«La cazadora».\nHistoriador demasiado curioso.\nMente criminal.\nherramienta: el conocimiento de lo sobrenatural. Y están dis-\npuestos a utilizarla para conseguir sus propios fines, tan loables \ny aceptables (o todo lo contrario) como los de cualquiera: éxito \npersonal o profesional, poder, riqueza, aceptación social, justi-\ncia, conocimiento o la promesa de vida eterna que ofrecen todas \nlas religiones.\nLos cultistas no son necesariamente malos, en el sentido mo-\nral del término. Es el medio elegido para lograr sus metas, ese \ncamino rápido y seductor, lo que los expondrá a peligros ini-\nmaginables y los obligará a hacer cosas inconfesables, pues el \nconocimiento de los Mitos es adictivo a la vez que muy capaz de \ntransformar o destruir a su portador. Así, la vida del cultista será \nuna constante pugna entre su voluntad para conformarse con \nlo que ya ha conseguido y su deseo de más conocimiento pro-\nhibido, lo que implica continuar el camino descendente hacia la \npérdida de la propia humanidad.\nPor otro lado, el término «culto» se utiliza en este contexto, \nde manera laxa, para referirse a grupos de personas organi-\nzadas en torno al conocimiento de los Mitos y que los usan \npara obtener fines comunes. Encontrarás más información so-\nbre los cultos, incluyendo una tipología y reglas para crearlos, \nen el capítulo «Cultos» (página 160). Es más, convendría que \ntodos los jugadores echaran un vistazo a dicho capítulo para \ncrear de manera conjunta, y bajo la supervisión del director \nde juego, el culto al que pertenecen sus personajes. Desde un \npunto de vista práctico, la creación del culto probablemente \ndebería anteceder a la creación de personajes para garantizar \nque estos encajen en el marco correspondiente, pero hemos \npreferido mantener en este manual el orden habitual de los \njuegos de rol y presentar la creación de personajes primero. \nHabitualmente basta con tener una idea general del tipo de \nculto, y los detalles más concretos pueden dejarse para el final. \nDe momento quédate con la idea de que un culto no tiene por \nqué ser un grupo religioso, sino que puede tratarse \nde una organización científica, empresarial, fami-\nliar o de cualquier otro tipo. Una organización, eso \nsí, creada o transformada por su contacto con los \nMitos. Una organización que ve el conocimiento de \nlos Mitos como un instrumento para conseguir sus \nobjetivos, cuando no un fin en sí mismo.\nLa vida de un cultista no siempre está consagrada \npor completo a los Mitos, sobre todo al principio. La \nmayoría comienza su vida compaginando su búsque-\nda de poder y conocimiento sobrenaturales con una \nexistencia personal y profesional normal. El cultista \ntendrá un trabajo, una familia y unos amigos nor-\nmalmente ajenos e ignorantes de sus inclinaciones, \ny habitualmente buscará compaginar ambas vidas \ntodo lo que pueda. No sería el primer padre de familia \nejemplar, trabajador incansable y esposo solícito que \nse reúne algunas tardes con sus extraños compañeros \ny guarda en el sótano de su casa algún misterioso ar-\ntefacto. Por desgracia, la influencia de los Mitos sobre \nla vida personal no tardará en hacerse notar, y para la \nmayoría de los cultistas surgirá pronto la necesidad \nde soltar lastre en su búsqueda del poder. Conforme \nla alienación del cultista avance, lo humano empezará a resul-\ntarle ajeno, poco más que un obstáculo en su camino. Y será \nentonces cuando rompa sus ligaduras.\nEn este sentido, la influencia de los Mitos puede entenderse como \nuna poderosísima droga que, además, permite alcanzar todo lo \nque siempre se había soñado y más. Como cualquier droga, po-\nseerá la voluntad de su consumidor, y destruirá su vida anterior \ny su humanidad. Lo empujará a hacer cosas que jamás se habría \ncreído capaz de hacer y, cuanto más poderoso se sienta, en reali-\ndad más prisionero será de los poderes que cree dominar.\nCreación de personajes\nA continuación se describen los pasos que debes seguir para \ncrear un personaje:\n1. CONCEPTO\nEscoge un concepto para el personaje: una palabra o una frase \nque resuma lo que es el personaje en esencia. Puede ser su ocu-\npación, su vocación, lo que pudo ser y no fue o lo que representa \npara los demás. Sea como sea, el concepto es un elemento nu-\nclear del personaje, es cómo lo describirías si solo pudieras uti-\nlizar dos o tres palabras, o cómo te referirías a él si fuera alguien \nconocido pero sin nombre.\nA todos los efectos, el concepto del personaje actúa como aspec-\nto que puedes invocar siempre que el personaje esté actuando \ndentro de los parámetros del mismo o persiguiendo motivacio-\nnes u objetivos característicos del concepto. Los aspectos y su \nuso se detallan en el capítulo «Reglas» (página 42).\n17",
+    "characters_total": 5330
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

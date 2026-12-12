@@ -499,6 +499,42 @@ def _sheet_section(canvas: Any, title: str, x: float, y: float, width: float,
     canvas.line(x, y - 4.2 * mm, x + width, y - 4.2 * mm)
 
 
+def _strip_pdf_scripts(reader: Any) -> int:
+    """Drop inherited form scripts in memory before cloning the original PDF."""
+    from pypdf.generic import ArrayObject, DictionaryObject, IndirectObject
+
+    seen: set[int] = set()
+    pending = [reader.trailer["/Root"]]
+    removed = 0
+    while pending:
+        obj = pending.pop()
+        if isinstance(obj, IndirectObject):
+            obj = obj.get_object()
+        identity = id(obj)
+        if identity in seen:
+            continue
+        seen.add(identity)
+        if isinstance(obj, DictionaryObject):
+            # /AA contains the publisher's numeric formatting/keystroke JS.
+            # Remove before cloning so unused script objects are not copied.
+            for key in ("/AA", "/OpenAction", "/JavaScript", "/JS", "/CO"):
+                if key in obj:
+                    obj.pop(key)
+                    removed += 1
+            action = obj.get("/A")
+            if isinstance(action, IndirectObject):
+                action = action.get_object()
+            if isinstance(action, DictionaryObject) and action.get("/S") in {
+                "/JavaScript", "/Launch", "/SubmitForm", "/ImportData", "/GoToR",
+            }:
+                obj.pop("/A")
+                removed += 1
+            pending.extend(obj.values())
+        elif isinstance(obj, ArrayObject):
+            pending.extend(obj)
+    return removed
+
+
 def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False) -> dict[str, Any]:
     """Fill the publisher's original PDF while retaining its artwork and widgets."""
     import io
@@ -523,6 +559,7 @@ def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False)
     if output.resolve() == template.resolve():
         raise ValueError("La plantilla oficial es inmutable.")
     reader = PdfReader(template)
+    removed_actions = _strip_pdf_scripts(reader)
     writer = PdfWriter()
     writer.clone_document_from_reader(reader)
     # This original has 226 root widgets, also in /Annots, with stray /Parent
@@ -671,7 +708,7 @@ def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False)
         SimpleDocTemplate(buffer).build(story)
         for page in PdfReader(buffer).pages:
             writer.add_page(page)
-    writer.add_metadata({"/Title": "Ficha de personaje - " + str(narrative.get("name", "")),
+    writer.add_metadata({"/Title": "Ficha de personaje - " + str(narrative.get("name") or "Sin nombre"),
                          "/Subject": "Ficha oficial cumplimentada; borrador pendiente de revisión del DJ"})
     with output.open("wb") as stream:
         writer.write(stream)
@@ -688,6 +725,7 @@ def character_sheet_pdf(data: dict[str, Any], path: Path, replace: bool = False)
     return {"status": "draft_rendered", "path": str(output), "format": "pdf",
             "audience": "player_character_sheet", "layout": "official-acroform", "editable": True, "pages": len(result.pages),
             "template_sha256": template_hash,
+            "template_actions_removed": removed_actions,
             "validation_status": validation["status"], "continuations": len(annex),
             "header_layout": "above-lines",
             "extra_skill_icon_category": extra[0]["category"] if extra else None}

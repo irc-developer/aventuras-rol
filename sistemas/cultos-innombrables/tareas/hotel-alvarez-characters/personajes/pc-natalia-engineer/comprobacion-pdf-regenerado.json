@@ -1,0 +1,13 @@
+{
+  "status": "ok",
+  "source_record": "personaje.json",
+  "pages": 1,
+  "fields": 226,
+  "widgets": 226,
+  "values_match_v2": true,
+  "active_content_findings": [],
+  "template_action_entries_removed": 124,
+  "sha256": "1bca0236e0a00945cc3604f5ad43d0b15b27e710b29d2cf47da2298085831c50",
+  "tests": "21 pruebas del adaptador superadas",
+  "note": "Se ha regenerado la ficha editable sin scripts de formulario. La causa del aviso de la aplicación no se ha podido observar."
+}

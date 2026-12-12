@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "id": "pc-bohdan",
+  "status": "gm_review",
+  "system": {
+    "id": "cultos-innombrables",
+    "edition": "unknown",
+    "mode": "rol",
+    "expansions": []
+  },
+  "concept": {
+    "original": "[14:50, 10/12/2026] +34 679 58 71 82: Vale pues más o menos tengo lo siguiente\\\n[14:50, 10/12/2026] +34 679 58 71 82: Mi personaje se llamará Bohdan, unos 35 años, proviene de Europa del este\\\n[14:50, 10/12/2026] +34 679 58 71 82: Su ocupación es “bibliotecario” y trabaja con textos antiguos ayudando a compañeros de uni\\\n[14:50, 10/12/2026] +34 679 58 71 82: Pero como la idea es jugar cultos y demás es como si fuera su tapadera\\\n[14:50, 10/12/2026] +34 679 58 71 82: Sería un agente rollo de la KGB que lleva muchos años jugando un papel aquí\\\n[14:50, 10/12/2026] +34 679 58 71 82: Con el objetivo de repatriar objetos e informaciones que pueda contribuir a su nación\\\n[14:50, 10/12/2026] +34 679 58 71 82: No sé si encajaría en neutral malo\\\n[14:50, 10/12/2026] +34 679 58 71 82: En su papel de bibliotecario actuaría como patoso y alegre, cometiendo errores o problemas que le acercan a su objetivo real\n",
+    "original_source": {
+      "filename": "concepto-original.md",
+      "sha256": "947d9e31856a162e1c77d8806069ef59371374e7941ccb7b5d362db8ba342d73",
+      "type": "player_statement_relayed_by_ivan",
+      "received_on": "2026-12-10",
+      "edition": "unknown",
+      "locator": "Petición inicial de este chat: ocho mensajes de Pedro, todos con etiqueta 14:50, 10/12/2026.",
+      "extraction": "Transcripción pegada por Iván; sin acceso al dispositivo o a la conversación original.",
+      "preservation": "Texto íntegro de los ocho mensajes en UTF-8; barras de fin de línea conservadas y salto final editorial. No se modifica la redacción.",
+      "problems": [
+        "Todas las etiquetas comparten hora; no se infiere un orden temporal más preciso.",
+        "El teléfono se conserva solo en el original privado y no se reproduce en las vistas."
+      ]
+    },
+    "explicit_requests": [
+      "Iván identifica este personaje como el de Pedro.",
+      "Se llama Bohdan, tiene unos 35 años y procede de Europa del este.",
+      "Trabaja como bibliotecario con textos antiguos, ayudando a compañeros de universidad.",
+      "Esa ocupación es la tapadera de un agente, con la KGB como referencia de estilo, que lleva muchos años interpretando ese papel aquí.",
+      "Su objetivo es repatriar objetos e información que puedan contribuir a su nación.",
+      "Representa a un bibliotecario patoso y alegre; sus errores o problemas lo acercan a su objetivo real.",
+      "Pedro pregunta si encajaría en neutral malo; no lo afirma como una decisión cerrada.",
+      "Iván confirma: Se ha infiltrado en el Coro por su misión.",
+      "Iván identifica a Bohdan como agente de la KGB y pide que sepa disparar y sea otro combatiente del grupo.",
+      "Iván pide añadir un hito relacionado con su familia en Rusia; texto literal en cambio-original-v2.md."
+    ],
+    "interpretations": [
+      "La torpeza es fingida: no presupone Reflejos bajos, incompetencia profesional ni accidentes que siempre lo favorezcan.",
+      "La tapadera puede requerir competencia real de bibliotecario; se propone que sepa hacer el trabajo.",
+      "KGB pasa a ser la denominación de su servicio en la ficción por indicación de Iván. Familia en Rusia confirmada como ámbito del desarrollo; no se deducen ciudad natal, idiomas ni historia familiar concreta.",
+      "Lleva años con la tapadera; no se deduce que lleve esos mismos años dentro del Coro.",
+      "Su finalidad nacional y el término repatriar describen su perspectiva; no prueban propiedad legítima de ningún objeto.",
+      "La infiltración es un secreto personal conocido por Pedro e Iván; no se atribuye ese conocimiento al Coro ni a los demás personajes.",
+      "Espiar y ocultar una lealtad no fija por sí solo sus límites morales. Neutral malo se conserva como duda descriptiva, sin importar una mecánica de alineamiento."
+    ],
+    "new_proposals": [
+      "Segundo combatiente con especialidad en tiro con pistola, conservando el trabajo de archivo y su tapadera alegre y patosa.",
+      "Fortaleza 4, Reflejos 6, Voluntad 5 e Intelecto 5; nueve habilidades por 40 puntos; Drama 5.",
+      "Tiro con pistola 7 sustituye Defensa personal 3 como habilidad básica de Combate; cubre también otros usos de combate, con su aspecto específico al usar pistola.",
+      "Análisis de inteligencia 3 sigue como profesión adicional limitada a contrastar fuentes, evaluar información y preparar informes.",
+      "Ocultismo 1 conserva su estado propuesto y la fuente pendiente; sin habilidades arcanas.",
+      "Hito familiar propuesto: antes de partir prometió a su hermana en Rusia que volvería. Se integra entre los cuatro hitos; no añade trauma ni dependencia económica.",
+      "Revisión de los hitos para recoger formación de tiro, familia, tapadera e infiltración; cita y complicación conservadas como propuestas.",
+      "Pistola corriente como propuesta de equipo para el DJ; modelo y disponibilidad aún sin establecer."
+    ],
+    "clarification_questions": [
+      "Concretar qué entiende por contribuir a su nación, quién valora los hallazgos y los detalles operativos de su servicio.",
+      "Revisar el detalle propuesto de la hermana y la promesa de regreso; nombre, ciudad y conocimiento de su doble vida abiertos.",
+      "Acordar límites morales y el conflicto entre órdenes, tapadera y compañeros; neutral malo sigue sin cerrar.",
+      "Ocultismo 1 y su fuente siguen pendientes; la petición de disparo y familia no los confirma.",
+      "Revisar el reparto v2, Análisis de inteligencia 3, los cuatro hitos, complicación y equipo propuesto.",
+      "Acordar acceso y antigüedad en el Coro, contacto operativo y vías de entrega; no hay una red de apoyo asignada."
+    ],
+    "summary": "Bibliotecario de doble vida"
+  },
+  "narrative": {
+    "name": "Bohdan",
+    "age": 35,
+    "profession": "Bibliotecario",
+    "appearance": "Unos 35 años, procedente de Europa del este y con familia en Rusia. Conserva la sonrisa fácil y los gestos aparatosos de su tapadera; la torpeza es fingida. Aspecto físico y acento por decidir.",
+    "public_background": "Bibliotecario que trabaja con textos antiguos y ayuda a compañeros de universidad. Lleva años asentado aquí; en público se muestra alegre y patoso. La universidad, su cargo exacto y los idiomas que domina siguen sin fijarse.",
+    "motivations": [
+      "Objetivo de Pedro: obtener objetos e información que contribuyan a su nación y repatriarlos.",
+      "Confirmado por Iván: se ha infiltrado en el Coro por esa misión.",
+      "Propuesta: mantener la confianza y el acceso que le da su identidad, incluso cuando sería más fácil mostrar su competencia real.",
+      "Propuesta familiar: volver a ver a su hermana en Rusia y cumplir la promesa que le hizo antes de partir."
+    ],
+    "personality": [
+      "En la tapadera es alegre y patoso, tal como pide Pedro.",
+      "Propuesta: en privado trabaja con paciencia, comprueba los datos y distingue lo observado de lo supuesto.",
+      "La lealtad a su nación no determina si disfruta engañando, siente culpa o ha desarrollado afecto por sus compañeros.",
+      "Propuesta de contraste: al entrar en combate abandona los gestos torpes y actúa con la precisión de su entrenamiento de tiro."
+    ],
+    "relationships": [
+      "El Coro de la Última Escena: infiltración confirmada; el culto no conoce automáticamente su misión.",
+      "Isidora, Alan y Valeria Tuercas son los otros personajes preparados. No se establece todavía una relación anterior con ninguno.",
+      "Una persona de enlace sería coherente como propuesta; identidad, autoridad, contacto y medios pendientes.",
+      "Familia en Rusia por petición de Iván. Desarrollo propuesto: una hermana a la que prometió regresar; nombre, ciudad, edad y conocimiento de su misión sin fijar."
+    ],
+    "fears": [
+      "Propuesta: que para cumplir una orden tenga que destruir una identidad y unas relaciones construidas durante años."
+    ],
+    "roleplay_tips": [
+      "Una equivocación puede darle un motivo para preguntar, volver a una sala o revisar una referencia; Pedro declara qué intenta conseguir.",
+      "Ejemplos propuestos: traer un volumen equivocado para comparar las anotaciones, pedir ayuda para ordenar papeles mientras observa un sello, volver a buscar una libreta para comprobar quién sigue allí.",
+      "El despiste no garantiza acceso ni éxito: otras personas pueden negarse, notar la maniobra o pedir explicaciones.",
+      "Bajo presión, decide entre sostener el personaje patoso o actuar con precisión y arriesgar la tapadera.",
+      "Propuesta de colaboración: protege a quienes le permiten seguir dentro y comparte información útil sin revelar necesariamente para quién trabaja.",
+      "Tiro con pistola 7 permite combatir con armas y sin ellas; el aspecto destaca al usar pistola. El nombre no limita toda la categoría a disparar.",
+      "Puede asumir un papel activo en un enfrentamiento junto a Valeria; Pedro decide cuándo arriesgar la tapadera y cómo intervenir.",
+      "La promesa a su hermana aporta un motivo para regresar, no una orden de huir ni un rehén automático para el DJ."
+    ],
+    "player_equipment": [
+      "Propuesta para revisión: teléfono, libreta de referencias, lápices, carpeta y bolsa de trabajo.",
+      "Credenciales universitarias, acceso a depósitos, medios de copia y permisos concretos por acordar.",
+      "Propuesta para revisión del DJ: una pistola corriente, sin accesorios especiales. Modelo, disponibilidad y daño del arma pendientes; no se asignan documentos falsos, material de espionaje ni financiación."
+    ],
+    "player_text": [
+      "BORRADOR PRIVADO para Pedro e Iván. Contiene el secreto personal de Bohdan; no es una presentación para compartir con el grupo.",
+      "La infiltración está confirmada; Iván pide especialidad de disparo, papel de segundo combatiente y vínculo familiar en Rusia. Las puntuaciones y el detalle de la hermana son desarrollo para revisión.",
+      "Ocultismo 1 propone conocimiento verdadero mínimo: su contenido y procedencia están pendientes. No se le atribuyen poderes ni encuentros sobrenaturales vividos.",
+      "El encargo del hotel no establece que su servicio conozca el Sillón ni que le haya ordenado robarlo.",
+      "Reparto v2: Tiro con pistola 7, Forma física 4 y Reflejos 6. Defensa 18, Iniciativa 8, Resistencia 18 y Estabilidad Mental 21; daño adicional +2 cuerpo a cuerpo y +1 a distancia.",
+      "Hito familiar propuesto: Antes de partir, prometió a su hermana en Rusia que volvería.",
+      "El papel de combatiente describe su capacidad en el grupo; no introduce una clase nueva ni poderes adicionales."
+    ],
+    "gm_only": [
+      "No dar por hecho que Mara, el Coro o los demás PJ conocen su infiltración; tampoco fijar cómo reaccionarán al descubrirla.",
+      "No establecer que el servicio sabe de los Mitos, de las facciones del hotel o del Sillón. Su objetivo general no equivale a una orden operativa concreta.",
+      "KGB es la denominación fijada por Iván para el servicio en esta ficción. Superiores, contacto operativo, rutas de entrega y antigüedad en el Coro siguen abiertos.",
+      "La pertenencia aparente no concede iniciación, rango, arsenal, dinero, transporte, documentos ni éxitos de infiltración fuera del hecho confirmado.",
+      "Análisis de inteligencia no sustituye habilidades de engaño, percepción, combate, informática, cerrajería, idiomas ni magia.",
+      "El conocimiento sobrenatural de Ocultismo 1 es una propuesta material pendiente: si se rechaza, revisar la mecánica; no aprobar una excepción a 0 de forma implícita.",
+      "El vínculo grupal v1 describe solo a Alan, Isidora y Valeria. Se conserva como propuesta histórica; no se inserta retroactivamente a Bohdan en el trabajo del almacén.",
+      "La familia en Rusia es el ámbito solicitado; la hermana y la promesa concreta son propuesta nueva. No presuponer parentesco con agentes, amenazas, cautiverio, deudas o conocimiento de los Mitos.",
+      "El combate alto sigue la petición expresa de Iván; no le otorga conocimiento de los planes del hotel ni elimina el riesgo de enfrentarse a sus amenazas."
+    ],
+    "age_note": "Aproximada, según Pedro.",
+    "origin": "Europa del este; familia en Rusia. Lugar de nacimiento por concretar.",
+    "pressure_notes": [
+      "La torpeza fingida puede ser una táctica; sostenerla cuando alguien necesita ayuda puede convertirse en un coste real.",
+      "Ni la misión ni la complicación obligan automáticamente a traicionar, abandonar o atacar al grupo.",
+      "Propuesta: la precisión de su tiro puede salvar una situación y dejar a sus compañeros preguntándose qué parte del bibliotecario conocen realmente."
+    ]
+  },
+  "mechanics": {
+    "characteristics": {
+      "fortaleza": 4,
+      "reflejos": 6,
+      "voluntad": 5,
+      "intelecto": 5
+    },
+    "characteristic_aspects": {
+      "fortaleza": "Entrenamiento constante",
+      "reflejos": "Pulso firme",
+      "voluntad": "Paciencia para años",
+      "intelecto": "Relaciona indicios"
+    },
+    "milestones": [
+      "Se formó en tiro con pistola como agente de la KGB.",
+      "Antes de partir, prometió a su hermana en Rusia que volvería.",
+      "Se asentó aquí bajo la identidad de un bibliotecario.",
+      "Se infiltró en el Coro por una misión para su nación."
+    ],
+    "hidden_milestones": [],
+    "omitted_basic_categories": [],
+    "skills": [
+      {
+        "name": "Mantenerse en forma",
+        "category": "physical",
+        "score": 4,
+        "narrative_reason": "Acondicionamiento de agente reforzado para el papel de segundo combatiente; no representa torpeza real.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Tiro con pistola",
+        "category": "combat",
+        "score": 7,
+        "narrative_reason": "Especialidad de tiro pedida por Iván. Competencia alta para actuar como segundo combatiente; cubre la categoría general y ofrece el aspecto específico con pistola.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Ganarse la confianza",
+        "category": "interaction",
+        "score": 4,
+        "narrative_reason": "Capacidad social profesional conservada, con un punto reasignado al entrenamiento de combate.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Atento a los detalles",
+        "category": "perception",
+        "score": 5,
+        "narrative_reason": "Observación destacada, con un punto reasignado para reforzar el combate.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Torpeza fingida",
+        "category": "subterfuge",
+        "score": 6,
+        "narrative_reason": "Sostiene una tapadera convincente; un punto pasa al papel de combatiente.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Lector de historia",
+        "category": "culture",
+        "score": 4,
+        "narrative_reason": "Cultura general con aspecto histórico; no implica idiomas antiguos ni conocimientos verdaderos de los Mitos.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions"
+        ]
+      },
+      {
+        "name": "Bibliotecario",
+        "category": "profession",
+        "score": 6,
+        "narrative_reason": "Capacidad real para buscar referencias, manejar archivos y trabajar con fondos antiguos; permisos y lenguas concretos pendientes.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-librarian"
+        ]
+      },
+      {
+        "name": "Lecturas de ocultismo",
+        "category": "occultism",
+        "score": 1,
+        "narrative_reason": "Propuesta de rudimentos auténticos; fuente y contenido por acordar, sin inferirlos del culto o los textos antiguos.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-professions"
+        ]
+      },
+      {
+        "name": "Análisis de inteligencia",
+        "category": "profession",
+        "score": 3,
+        "narrative_reason": "Profesión adicional de alcance acotado: contrastar fuentes, valorar información y redactar informes. Dos puntos pasan a la formación física y de combate.",
+        "rule_refs": [
+          "manual-skills",
+          "manual-skill-categories",
+          "manual-skill-functions",
+          "manual-professions"
+        ]
+      }
+    ],
+    "quote": "Perdón, creo que me he equivocado otra vez.",
+    "drama": 5,
+    "complication": "Atrapado en su propia tapadera.",
+    "derived": {
+      "aguante": 6,
+      "resistencia": 18,
+      "defensa": 18,
+      "iniciativa": 8,
+      "entereza": 7,
+      "estabilidad_mental": 21,
+      "bonificacion_dano_distancia": 1,
+      "bonificacion_dano_cuerpo_a_cuerpo": 2,
+      "degeneracion": 0
+    },
+    "section_refs": {
+      "characteristics": [
+        "manual-characteristics"
+      ],
+      "milestones": [
+        "manual-milestones"
+      ],
+      "skills": [
+        "manual-skills",
+        "manual-skill-categories",
+        "manual-skill-functions",
+        "manual-librarian",
+        "manual-professions"
+      ],
+      "quote_drama": [
+        "manual-quote_drama"
+      ],
+      "derived": [
+        "manual-quote_drama",
+        "manual-derived",
+        "manual-health"
+      ],
+      "equipment": [
+        "manual-equipment"
+      ]
+    },
+    "gm_approvals": []
+  },
+  "rules_references": [
+    {
+      "id": "manual-concept",
+      "rule": "concept",
+      "label": "Concepto y enfoque",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 19,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-characteristics",
+      "rule": "characteristics",
+      "label": "Características y rasgos",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 20,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-milestones",
+      "rule": "milestones",
+      "label": "Hitos",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 21,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skills",
+      "rule": "skills",
+      "label": "Habilidades",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 22,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-quote_drama",
+      "rule": "quote_drama",
+      "label": "Cita y Drama",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 28,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-derived",
+      "rule": "derived",
+      "label": "Puntuaciones derivadas y complicación",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 29,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-health",
+      "rule": "health",
+      "label": "Resistencia",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 54,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-equipment",
+      "rule": "equipment",
+      "label": "Equipo",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 63,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-categories",
+      "rule": "skills",
+      "label": "Categorías básicas de habilidades",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 23,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-skill-functions",
+      "rule": "skills",
+      "label": "Funciones y límites de las categorías",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 25,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-librarian",
+      "rule": "skills",
+      "label": "Bibliotecario: archivos y búsqueda de información",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 26,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    },
+    {
+      "id": "manual-professions",
+      "rule": "skills",
+      "label": "Nuevas profesiones y conocimiento verdadero de Ocultismo",
+      "authority": "oficial",
+      "source_id": "manual-es",
+      "page_pdf": 28,
+      "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+      "source_title": "Cultos Innombrables — manual en castellano",
+      "game": "cultos-innombrables",
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": [],
+      "engine_revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+      "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb"
+    }
+  ],
+  "rules_engine": {
+    "authority": "gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "source_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "source_status": "available_hash_matches",
+    "checked_at": "2026-12-10T18:55:44+00:00"
+  },
+  "cult": {
+    "id": "faction-coro-ultima-escena",
+    "name": "El Coro de la Última Escena",
+    "player_name": "El Coro de la Última Escena",
+    "relationship": "Infiltrado por su misión; confirmado por Iván. No se establece iniciación, rango ni antigüedad.",
+    "campaign_decision": "Se ha infiltrado en el Coro por su misión. Véase decision-infiltracion-v1.md."
+  },
+  "adventure": {
+    "id": "aventura-hotel-alvarez-honesto",
+    "requirements": [],
+    "fit_notes": [
+      "Propuesta de función visible: acompañar la recogida por su capacidad para comprobar referencias, documentación y procedencia, sin autenticar automáticamente un artefacto.",
+      "Motivo privado propuesto: observar qué interesa al Coro y valorar si la información sirve a su misión, manteniendo el acceso.",
+      "No fijar una orden de apropiarse del Sillón ni conocimiento previo de sus propiedades. La lealtad secreta abre decisiones futuras, no impone un desenlace."
+    ]
+  },
+  "party": {
+    "reference_ids": [
+      "pc-alan",
+      "pc-isidora",
+      "pc-natalia-engineer"
+    ],
+    "overlap_notes": [
+      "Bohdan e Isidora comparten profesión bibliotecaria; la deuda de Isidora y la misión de Bohdan dan motores distintos. No exige cambiar los conceptos.",
+      "No se presupone que Bohdan conozca las deudas de Isidora ni los otros secretos personales."
+    ],
+    "complementarity_notes": [
+      "Propuesta: obtener información mediante confianza y engaño sostenido, mientras sus compañeros aportan sus capacidades ya definidas.",
+      "La afinidad profesional con Isidora permite un encuentro anterior opcional; no establece misma universidad, relación jerárquica ni historia compartida.",
+      "Iván pide un segundo combatiente: Bohdan propone Combate 7 con aspecto de pistola; Valeria conserva Combate 7 con aspecto Golpear las articulaciones. Se diferencia su estilo sin cambiar la ficha de Valeria."
+    ]
+  },
+  "decisions": [
+    {
+      "id": "bohdan-concept-v1",
+      "status": "received_player_statement",
+      "source": "concepto-original.md",
+      "decision": "Nombre, edad aproximada, origen amplio, tapadera, misión y actuación proporcionados por Pedro; asignación a Pedro por Iván."
+    },
+    {
+      "id": "bohdan-infiltration-v1",
+      "status": "confirmed_by_ivan",
+      "date": "2026-12-10",
+      "source": "decision-infiltracion-v1.md",
+      "decision": "Infiltración en el Coro por su misión para la partida del hotel; sin extender aprobación a otras propuestas."
+    },
+    {
+      "id": "bohdan-morality-v1",
+      "status": "pending",
+      "source": "concepto-original.md",
+      "decision": "Neutral malo es una pregunta del jugador; límites morales pendientes, sin alineamiento mecánico añadido."
+    },
+    {
+      "id": "bohdan-build-v1",
+      "status": "superseded",
+      "source": "Desarrollo desde el concepto y las referencias del manual leídas",
+      "decision": "Distribución, rasgos, cuatro hitos, cita, complicación, equipo y Análisis de inteligencia pendientes de revisión.",
+      "superseded_by": "bohdan-combat-family-v2"
+    },
+    {
+      "id": "bohdan-occultism-v1",
+      "status": "proposed_pending_answer",
+      "source": "Manual físico p. 28 y ausencia de experiencia sobrenatural en el concepto",
+      "decision": "Ocultismo 1 propone conocimiento verdadero mínimo, no confirmado; sin poderes. Revisar la distribución si no se acepta."
+    },
+    {
+      "id": "bohdan-combat-family-v2",
+      "status": "requested_by_ivan",
+      "date": "2026-12-10",
+      "source": "cambio-original-v2.md",
+      "request": "Agente de la KGB, disparo, otro combatiente y hito familiar en Rusia.",
+      "implementation_status": "draft_for_review",
+      "changes": {
+        "combat": {
+          "from": {
+            "name": "Defensa personal",
+            "score": 3
+          },
+          "to": {
+            "name": "Tiro con pistola",
+            "score": 7
+          }
+        },
+        "characteristics": {
+          "fortaleza": 4,
+          "reflejos": 6,
+          "voluntad": 5,
+          "intelecto": 5
+        },
+        "skill_budget": 40,
+        "milestones": [
+          "Se formó en tiro con pistola como agente de la KGB.",
+          "Antes de partir, prometió a su hermana en Rusia que volvería.",
+          "Se asentó aquí bajo la identidad de un bibliotecario.",
+          "Se infiltró en el Coro por una misión para su nación."
+        ],
+        "milestone_count": 4,
+        "family_detail": "Hermana en Rusia y promesa de regreso: desarrollo propuesto desde la petición de Iván."
+      },
+      "rule_refs": [
+        "manual-characteristics",
+        "manual-milestones",
+        "manual-skills",
+        "manual-skill-categories",
+        "manual-skill-functions",
+        "manual-quote_drama",
+        "manual-derived",
+        "manual-health"
+      ],
+      "predecessor": {
+        "path": "personaje-v1.json",
+        "sha256": "27a050d9ba56da496bc11fc9f0f740dcc8c244e5581646a2b2d5fb25c01db05d"
+      }
+    }
+  ],
+  "document_revisions": [
+    {
+      "revision": 1,
+      "date": "2026-12-10",
+      "status": "gm_review",
+      "audience": "Pedro e Iván; borrador privado con secreto personal",
+      "outputs": [
+        "introduccion-pedro-v1.md",
+        "dossier-dj-v1.md",
+        "revision-v1.md",
+        "validacion-v1.json",
+        "ficha-bohdan-v1.pdf"
+      ],
+      "note": "Vistas derivadas para revisión local. No exportación al grupo, canon, Metamundo ni crónica."
+    },
+    {
+      "revision": 2,
+      "date": "2026-12-10",
+      "status": "gm_review",
+      "predecessor": "personaje-v1.json",
+      "audience": "Pedro e Iván; borrador privado",
+      "outputs": [
+        "introduccion-pedro-v2.md",
+        "dossier-dj-v2.md",
+        "revision-v2.md",
+        "validacion-v2.json",
+        "ficha-bohdan-v2.pdf"
+      ],
+      "note": "Reorientación de combate y familia solicitada por Iván; original y documentos v1 conservados. No confirma Ocultismo ni cambia el canon."
+    }
+  ],
+  "player": {
+    "id": "player-pedro",
+    "name": "Pedro",
+    "assignment_status": "confirmed_by_ivan"
+  },
+  "context": {
+    "date": "2026-12-10",
+    "revision": 2,
+    "audience": "game_master_review",
+    "system_family": "Hitos",
+    "universe_id": null,
+    "campaign_id": null,
+    "branch_id": null,
+    "branch_note": "Misma preparación de la partida del hotel; campaña y rama sin confirmar. No modifica canon ni crónica.",
+    "party_state": "Cuarto concepto recibido: Bohdan (Pedro), junto a Alan, Isidora y Valeria Tuercas.",
+    "approval_state": "Iván pide agente de la KGB, segundo combatiente con disparo y vínculo familiar en Rusia. Distribución y detalles familiares desarrollados para revisión."
+  },
+  "dependencies": [
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/concepto-original.md",
+      "sha256": "947d9e31856a162e1c77d8806069ef59371374e7941ccb7b5d362db8ba342d73"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/decision-infiltracion-v1.md",
+      "sha256": "aaf03ed7244f63662253170b091e0aca2c83cb62a268093e7eb7e34b08f474eb"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/preparar-registro-v1.py",
+      "sha256": "80cd87f04c69ba137669c6e433703756de0ebe2a4465866be54a8d1f4fcc3813"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p19.json",
+      "sha256": "57f55e8e4e043b4c628650416c8c66ef9eca139c7c49bfc109055ed453c54e93"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p20.json",
+      "sha256": "6ee8dbb4312095b783113d3471d5aacce9d4abf96ff74c73bf3a3771d3611a1c"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p21.json",
+      "sha256": "26ee42b17d780720b21c22b99514c6a29db3239dab5808f123ba084f5a2c4154"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p22.json",
+      "sha256": "d613ca44dd85676488d5440859bab6fe3717989097591cfad056e44a1db2c5e7"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p23.json",
+      "sha256": "48ce8fc48a249734b4a6f103c3f006993a357194fa121ad6a008c9591a29547c"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p24.json",
+      "sha256": "06180859ad18f8692e9b034aa12fc2ba407ce2f83f073e6ef81cbf3e64eeeae5"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p25.json",
+      "sha256": "abe1a4669c9f2edce2e9997112b3ce2d0915da7c5e5b6118448f374d00da5f05"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p26.json",
+      "sha256": "42cf36e7d49f21fe0224d09da1e6fa781fc000910194381f1c396e5157bf275c"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p27.json",
+      "sha256": "60369c108911409dfbfc5c60453e7ab4346277a92cdbc49da14e7c6b225c6639"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p28.json",
+      "sha256": "b519398259b4bee8b391e769265005a90c273a51a93e28906d76d3fb1f2d5eff"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p29.json",
+      "sha256": "98b8c1df14824e973b0345a2cf00a70703372e1d492f9cbf9c2817fe423f7785"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p54.json",
+      "sha256": "ea146b31bf9652071bfd1fcb64fe7cce8b8b2bd1267234dec0558b92e4b8d265"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/manual-es-p63.json",
+      "sha256": "4b3147de674a292553840c622ec8b62f6be4661febfcdb4117710c13a785cfb5"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/referencias-vivas-v1.json",
+      "sha256": "324eb03867956cdea5de982c954d884af0b09d891d31af42df340d84a959de7a"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/personaje.json",
+      "sha256": "690415130ba65f6752e4d33372ad602be32a5537218078febbec8b23d148dc2d"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-isidora/personaje.json",
+      "sha256": "cb425ec493b8989002911e4541dd116bf646d55b43c459674ccc6c335393ef9e"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-natalia-engineer/personaje.json",
+      "sha256": "5413bc62dee138e28fdb88ed94e19ed602aa6bca9310f06a6e3fcce0bfe27e41"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/vinculo-grupo-v1.md",
+      "sha256": "73f5d22e9351fc9174ff2fbe2c030ec8361487553b748905eca0e7111465b64e"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
+      "sha256": "b496b32c990951d41b996c9c6ed613f0dbde380c102461c7d7004e57c8ce801c"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/generador-personajes/fuentes/hoja-oficial.pdf",
+      "sha256": "925a7019483956e24b2696ddad64c1a03f1c0259b467e5cd1367d63e69628e26"
+    },
+    {
+      "path": "tools/characters.py",
+      "sha256": "a9c90197bcb6a0bfc3b7f0dac5cbdb6dc0f6bbf84d3a6d37416bd93d36c2b724"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/personaje-v1.json",
+      "sha256": "27a050d9ba56da496bc11fc9f0f740dcc8c244e5581646a2b2d5fb25c01db05d"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/cambio-original-v2.md",
+      "sha256": "40f39f0cb7687fa6afaf4271de7dead9c09f8bb713cd9f100d9e62d72616e8c0"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/actualizar-registro-v2.py",
+      "sha256": "e2b0fe6f761af127037c3a77b050cc088666947adaef142ff4e91e041fb146da"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/evidencia/referencias-vivas-v2.json",
+      "sha256": "7b5de0cc02138d8c4c609d3b9c42ee1acb42f616cb6012f84db69a90b59de1fa"
+    }
+  ],
+  "source_review": {
+    "primary": "Extracción oficial manual-es, páginas físicas completas en evidencia/; integridad y ámbito verificados antes del cálculo.",
+    "original_pdf_sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9",
+    "problems": [
+      "El PDF del manual no está disponible para cotejo visual; se conserva su hash declarado.",
+      "La extracción pierde glifos de categorías: se usan sus funciones textuales y categorías explícitas.",
+      "Bibliotecario está identificado expresamente en p. 26; Análisis de inteligencia es una profesión nueva sometida al DJ según p. 28.",
+      "KGB se registra según la indicación de Iván para la ficción; no se ha hecho una investigación histórica ni se introducen datos sobre una organización real."
+    ]
+  }
+}

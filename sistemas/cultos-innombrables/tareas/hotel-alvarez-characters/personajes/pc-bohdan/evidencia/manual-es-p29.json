@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:40:20+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 29,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "Iniciativa: Tu Iniciativa es igual a tus Reflejos más la mitad de \ntu Intelecto.\n\tBonificaciones al daño: Para ataques a distancia, la boni-\nficación al daño es tu habilidad de combate entre 4 (redon-\ndeando hacia abajo). Para ataques cuerpo a cuerpo, \nañade tu Fortaleza a tu habilidad de combate y \ndivide el total entre 4 (nuevamente redondeando \nhacia abajo).\n\tEntereza: Tu Entereza es igual a tu Voluntad más la \nmitad de tu Intelecto.\n\tEstabilidad Mental: El total de tus puntos de Esta-\nbilidad Mental es tu Entereza por 3.\n\tDegeneración: Los personajes que comienzan el \njuego con conocimientos esotéricos (habilidad de \nocultismo), con conjuros, poderes o capacidades es-\npeciales (habilidades arcanas) ya han perdido parte \nde su humanidad en el proceso. Esto se traducirá en \nmutaciones físicas y mentales que alejan al personaje de \nlo que entenderíamos por un ser humano. Esta corrup-\nción avanzará como consecuencia de la exposición a la \ninfluencia de los Mitos. Si llegara a un valor demasiado \nalto, la transformación del personaje sería tal que ya no \npodría considerarse humano, por lo que dejaría de ser un \npersonaje jugador para convertirse en una criatura con-\ntrolada por el director de juego. Un personaje comienza \ncon 1 punto de Degeneración por cada 5 puntos (comple-\ntos) que tenga invertidos en total en habilidades arcanas y \nhabilidades de ocultismo. Consulta la página 224 para más \ninformación sobre la Degeneración.\n8. COMPLICACIONES:  \nCOMIENZAS CON UNA\nLas buenas historias se encuentran llenas de complicaciones \npersonales y puede ser divertido que los jugadores inventen \nalgunas para sus propios personajes. El jugador determina una \ncomplicación para su personaje, que es una situación que lo co-\nlocará en desventaja o le causarán problemas en determinados \nmomentos. Así, cuando una complicación causa un revés im-\nportante a un personaje, entonces este merece una compensa-\nción en forma de un punto dramático. Hay que tener en cuenta \nque a una complicación demasiado específica le será difícil en-\ntrar en juego. Esto puede parecer algo positivo, pero dado que \nproporciona puntos de Drama, en realidad puede ser una opor-\ntunidad perdida. El director de juego tiene la última palabra a la \nhora de considerar si una complicación es excesiva (o irrelevante) \nen su historia, y por tanto si la permite o no.\nEl personaje recibe un punto dramático por cada escena en la \nque una complicación entre en juego o por cada acción en la \nque la complicación afecte a una tirada al ser activada como as-\npecto (ver página 42). El director de juego decide cuándo surge \nuna complicación determinada, aunque el jugador puede ofre-\ncer algunas sugerencias cuando se presenten las oportunidades \nadecuadas.\nEn realidad, una complicación es como un aspecto, solo que \nel personaje difícilmente podrá invocarlo a su favor. A pesar \nde esto, si la situación lo permite y la imaginación del ju-\ngador lo propicia, el director de juego debería permitir que \nlas complicaciones puedan ser invocadas por el jugador para \nfavorecer a su personaje.\nEjemplos de complicaciones\nPadre soltero.\nJuramento de lealtad.\nCódigo de honor: ni mujeres ni niños.\nBuscado por la ley.\nPerseguido por un asesino.\nFama de maleante.\nRacista.\nFanático.\nDespistado.\nRepulsivo.\nSádico.\nCobarde.\nTemerario.\nAdicción (elige una sustancia a la que sea adicto).\nEnfermo (una enfermedad crónica, molesta o ligeramente in-\ncapacitante, pero no demasiado: tiene que poder jugarse con \nel personaje. Por ejemplo: asma, diabetes, migrañas, narco-\nlepsia, hemofilia, etc.).\nAfección mental (paranoico, psicópata, bipolar, etc.).\nGrandes remordimientos.\nExtremadamente gafe.\nAntepone su profesión a cualquier otra cosa.\nMúltiples enemigos.\nTartamudo.\nObsesionado con una idea.\nSiempre tiene que tener la última palabra.\nProblemas con la autoridad.\nDebe mantener a sus gatos.\nCrédulo.\nNo sabe mentir.\nCasado.\nHermano propenso a meterse en líos.\nExperiencia traumática en su pasado (especificar cuál).\nExtremadamente ambicioso.\nMaldito (especificar en qué consiste la maldición).\n27",
+    "characters_total": 4074
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

@@ -1,0 +1,37 @@
+{
+  "revision": 1,
+  "date": "2026-12-10",
+  "status": "draft_pending_review",
+  "audience": "Pedro e Iván; privado",
+  "not_player_export": true,
+  "files": [
+    {
+      "path": "personaje.json",
+      "sha256": "27a050d9ba56da496bc11fc9f0f740dcc8c244e5581646a2b2d5fb25c01db05d"
+    },
+    {
+      "path": "introduccion-pedro-v1.md",
+      "sha256": "f535176deb4036e472a91cbea9325fec68258e89fb1f97e268c229a71f4a66d4"
+    },
+    {
+      "path": "dossier-dj-v1.md",
+      "sha256": "46f08673736168059085ee40fde1190962bf87d4edd571245649b72bce436766"
+    },
+    {
+      "path": "revision-v1.md",
+      "sha256": "83831cd5dc532f6373dbe62f7058cec631022787ebd79acd41fe98a630201d05"
+    },
+    {
+      "path": "validacion-v1.json",
+      "sha256": "3cb71e911d098c41e23cf63b1c176f574e72abe79edac65016d658454068b314"
+    },
+    {
+      "path": "ficha-bohdan-v1.pdf",
+      "sha256": "6d77a7de670544050ee6c5d6d88d25c3790c17a01b384b5302609c8a1163edc1"
+    },
+    {
+      "path": "comprobacion-pdf-v1.json",
+      "sha256": "552a1cb9d5f5edf7b0ebf887fab9e61d42290288e2b4ee582142f85b0e511bee"
+    }
+  ]
+}

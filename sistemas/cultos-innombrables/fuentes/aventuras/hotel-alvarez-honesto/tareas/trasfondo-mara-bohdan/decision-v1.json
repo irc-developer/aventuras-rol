@@ -1,0 +1,34 @@
+{
+  "id": "hotel-mara-bohdan-background-v1",
+  "tipo": "trasfondo-aprobado-para-la-aventura",
+  "fecha": "2026-12-10",
+  "aventura": "aventura-hotel-alvarez-honesto",
+  "visibilidad": "dj",
+  "estado": "aprobado-por-instruccion-expresa-de-ivan",
+  "sujeto": "npc-mara-vesper",
+  "personaje_observado": "pc-bohdan",
+  "fuente": {
+    "tipo": "instruccion-de-ivan-en-este-chat",
+    "texto_original": "Añade en la trama que Mara tiene la certeza que Bohdan no es quien dice ser, entiende de lenguaje no verbal y ha visto que se mueve más como un asesino que como un bibliotecario. Es solo de trasfondo, no tendrá relevancia en esta historia ya que asumo que no traicionarán a Mara."
+  },
+  "perspectiva": "Certeza de Mara basada en su lectura del lenguaje no verbal de Bohdan.",
+  "texto_guion": "Mara tiene la certeza de que Bohdan no es quien dice ser. Entiende de lenguaje no verbal y ha observado que se mueve más como un asesino que como un bibliotecario. Conserva esa certeza como trasfondo privado; no la verbaliza ni cambia por ella el encargo o su trato con el grupo en esta aventura.",
+  "limites_de_conocimiento": [
+    "No atribuye a Mara conocimiento de la identidad real, el servicio, los contactos o la misión de Bohdan.",
+    "No convierte la lectura de Mara en prueba de que Bohdan haya cometido un asesinato.",
+    "La certeza pertenece a Mara; no se extiende automáticamente al Coro ni a los otros protagonistas."
+  ],
+  "efecto_en_esta_historia": "Solo trasfondo: sin confrontación, revelación, tirada, castigo, nueva rama ni cambio del encargo por este motivo.",
+  "expectativa_de_preparacion": "Iván espera que el grupo no traicione a Mara. Es una expectativa de preparación, no una acción futura confirmada ni una decisión impuesta a los personajes.",
+  "continuidad": [
+    {
+      "ruta_desde_raiz_repositorio": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/personaje.json",
+      "localizador": "Identificador pc-bohdan; tapadera bibliotecaria e infiltración confirmada. Consulta de solo lectura."
+    },
+    {
+      "ruta_desde_raiz_repositorio": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-bohdan/dossier-dj-v2.md",
+      "localizador": "Secretos y material reservado: cautela previa sobre el descubrimiento de la infiltración. Esta nueva decisión concreta solo la certeza de Mara dentro de la aventura."
+    }
+  ],
+  "alcance_de_escritura": "Nota privada del guion derivado y trazabilidad local de esta aventura; no altera el registro canónico de entidades, la ficha mecánica, el dossier del jugador ni la crónica."
+}

@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-09T09:45:48+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 49,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "considerar las posibilidades que ofrece la situación y los detalles \nde la acción que estaba realizándose.\nEn la página anterior sugerimos algunas ideas para resulta-\ndos de pifias junto con el posible aspecto temporal que po-\ndría acarrear.\nDAÑO EN COMBATE\nEl daño de un ataque se calcula a partir de la propia prueba de \nataque y no requiere de una nueva. El daño es la suma de uno o \nvarios resultados de los dados de la tirada de ataque, según la ca-\ntegoría de arma utilizada, tal como se indica en la tabla de la par-\nte inferior de esta página. Se puede activar un aspecto adecuado \npara afectar al daño de un ataque. Usa el tipo de daño una fila \nmás arriba o abajo de lo que le correspondería en la tabla de aba-\njo, según si el aspecto se ha activado para beneficiar o perjudicar \nal atacante o a la víctima. Por ejemplo, se puede activar un aspec-\nto implícito del arma que estés utilizando como «Filo mellado», \n«Gran calibre» o «Fuego automático»; un aspecto del personaje \natacante como «Letal con las manos desnudas», «No le gusta \nmancharse las manos de sangre», «Colmillos monstruosos»; o \nun aspecto del personaje objetivo «Difícil de matar», «Protegido \npor la sombra del Rey Amarillo» o «Debilidad al fuego».\nEl daño de base mínimo de un ataque exitoso siempre será 1. Por \nejemplo, como vimos en la explicación de la activación de aspec-\ntos para afectar una tirada negativamente (página 43), el resultado \nde una tirada puede ser un valor negativo si se ha utilizado un \naspecto para perjudicar esa tirada. Ese valor negativo sustituirá al \ndado m a la hora de calcular el daño, por lo que puede suceder \nque, tras añadir la bonificación al daño, el resultado sea también \nun valor negativo. Pero no tiene sentido que se aplique un daño \nnegativo (un cuchillo o una bala de pistola nunca «curarán» a la \nvíctima), por eso, considera que el daño que inflige ese ataque es \n1 ya que, al fin y al cabo, el atacante ha conseguido impactar. A \npartir de ahí, si el objetivo lleva algún tipo de protección, puede \naplicar la reducción de daño. En este punto, el daño sí podrá ser 0.\nEjemplo: Mike el Oso está bebiendo en un bar cuando ve que \nunos pandilleros borrachos están acosando a un estudiante \nen la entrada de los baños. Sin mediar palabra, el Oso decide \nenzarzarse a puños con ellos. El jugador que lo interpreta \nhace una prueba: Reflejos 5 y \n «Pistolero impaciente» 5 \na dificultad 7 (la Defensa del pandillero al que va a golpear \nes 10, pero como está desprevenido, baja a 7). Tira los dados \ny saca 4, 6 y 7, pero el director de juego da un punto dra-\nmático al jugador para activar el aspecto implícito del Oso, \n«Lleva un buen rato bebiendo», y le hace tirar de nuevo los \ndados C (6) y M (7). Los nuevos resultados son dos 3, que, \ncomo el aspecto se ha activado para afectar negativamente a \nla tirada, convierten el valor m en un –3. Los nuevos valores \nde la tirada son –3, 3 y 4, así que el resultado de la prueba \nes 5 + 5 – 3 = 7. El Oso consigue propinar un golpe al pandi-\nllero. Un ataque sin armas hace un daño m (–3) más la bo-\nnificación al daño (+2 en el caso del Oso), que hace un total \nde –1, pero como no puede hacerse daño negativo, provoca 1 \npunto de daño. El pandillero no lleva ningún tipo de protec-\nción, así que el director de juego marca una barra diagonal \nen el medidor de puntos de Resistencia del pandillero.\nEsto no significa que no haya fuentes de daño aún más peligro-\nsas: explosiones, incendios, inmersiones en ácido o las fauces de \nun primigenio hambriento. Exponerse a daños tan graves pue-\nde suponer la muerte directa del desafortunado personaje, pero \nlos directores de juego que deseen menor arbitrariedad pueden \ndeterminar que el personaje sufre un daño mCM de una tirada \nnormal más tantos dados adicionales de daño directo como les \nparezca apropiado. Esto también puede ser importante de cara a \ncriaturas que resistan mucho más daño que un humano, o a per-\nsonajes bajo los efectos de algún tipo de hechizo o habilidad mís-\ntica de protección.\nEjemplo: Un grupo de cultistas hace explotar una gasoline-\nra con la intención de destruir a un shoggoth que los persi-\ngue. El director de juego determina que el daño de la explo-\nsión será mCM + 4d10. Dado que el shoggoth puede llegar \na soportar una cantidad enorme de daño, es posible que la \nexplosión no acabe con él.\nBonificación al daño\nAdemás del daño según la categoría del arma, cada personaje \nsuma una cantidad extra de daño al total que depende de la \nhabilidad de combate que esté usando. La bonificación al daño \n(BD) es igual a la puntuación de la habilidad de \n (más la For-\ntaleza en el caso de ataques cuerpo a cuerpo) dividida entre 4. El \nredondeo, como siempre, hazlo hacia abajo.\nEjemplo: Ryan McAllan, policía de Baltimore, trata de de-\njar fuera de combate a un atracador con el que se ha enzar-\nzado en una pelea cuerpo a cuerpo. Ryan golpea al atraca-\ndor utilizando su habilidad \n «Defensa personal» 4 y sus \nReflejos 3. Su BD es (5 + 4) ∕4 = 2, ya que redondeamos hacia \nabajo. Por tanto, Ryan causará al atracador un daño m por \ngolpear con sus manos desnudas más 2 puntos adicionales \npor su BD.\nTipo de daño\t\nNivel de daño\nAnimales pequeños o enjambres de alimañas.\t\nUn punto de daño (1).\nAtaque sin armas.\t\nEl resultado del dado menor (m).\nArmas cuerpo a cuerpo ligeras (cuchillos, nudilleras).\t\nEl resultado del dado central (C).\nArmas cuerpo a cuerpo (espadas, hachas, bate de béisbol, porra antidisturbios).\t\nEl resultado del dado mayor (M).\nArmas de fuego pequeñas (pistolas).\t\nLa suma del dado menor y el mayor (mM).\nArmas de fuego medias (fusiles, subfusiles y escopetas).\t\nLa suma del dado central y el mayor (CM).\nArmas de fuego grandes (lanzacohetes, ametralladoras, granadas).\t\nLa suma de los tres dados (mCM).\n47",
+    "characters_total": 5785
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

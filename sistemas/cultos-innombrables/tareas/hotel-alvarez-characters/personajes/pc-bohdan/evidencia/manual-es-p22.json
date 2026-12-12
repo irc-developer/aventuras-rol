@@ -1,0 +1,58 @@
+{
+  "status": "evidence_retrieved",
+  "system": "cultos-innombrables",
+  "edition": "unknown",
+  "mode": "rol",
+  "engine": {
+    "root": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine",
+    "revision": "19da680577965fb9f61a50b0169446d28b691d1f",
+    "manifest_sha256": "73871c9d785f86a6e6211723cccd6d1d60539ecac4fe17b376909d184a73dfbb",
+    "captured_at": "2026-12-10T18:39:58+00:00"
+  },
+  "engine_status": "ok",
+  "evidence": {
+    "status": "ok",
+    "game_id": "cultos-innombrables",
+    "source_id": "manual-es",
+    "source_title": "Cultos Innombrables — manual en castellano",
+    "authority": "oficial",
+    "language": "es",
+    "version": null,
+    "locator": {
+      "page_pdf": 22,
+      "offset": 0,
+      "next_offset": null
+    },
+    "path": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\gameboard-rules-engine\\knowledge\\games\\rol\\cultos-innombrables\\extracciones\\manual-es.json",
+    "sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "manifest_sha256": "0d0c9aeed93122bd755110c1e7dd0d60461f0b641b79e6f44376b6f6cc0bd519",
+    "original_pdf": {
+      "path": "fuentes/CultosInnombrablesEbook.pdf",
+      "sha256": "0ca069db72c486921327b78adcee3b55fa9aae509f43ca8a27cc695cdc96edc9"
+    },
+    "citation_verified": true,
+    "applicability": [
+      {
+        "title": "Manual completo: reglas, ambientación, cultos, magia y aventuras",
+        "pages": [
+          1,
+          292
+        ],
+        "modes": [
+          "rol"
+        ],
+        "expansions": []
+      }
+    ],
+    "requested_context": {
+      "edition": "unknown",
+      "mode": "rol",
+      "expansions": []
+    },
+    "text_scope": "full_source_or_page; use applicability metadata to interpret mixed-context text",
+    "text": "4. HABILIDADES:  \nREPARTE CUARENTA PUNTOS \nLas habilidades representan las cosas que tu personaje sabe ha-\ncer y los conocimientos adquiridos: representan aquello que tu \npersonaje ha aprendido a lo largo de su vida. Puedes repartir \nlos puntos entre tantas habilidades como quieras, pero procura \nescoger entre siete y doce habilidades. Siete debería ser el mí-\nnimo de cosas que un personaje sabe hacer, mientras que doce \n(catorce a lo sumo) representa un nutrido grupo de capacidades \npara el personaje. Recuerda que el número máximo de puntos \nque puedes poner en la misma habilidad es 10, mientras que el \nmínimo es 1, salvo que el director de juego permita que una ha-\nbilidad esté a 0 por circunstancias del trasfondo.\nValores de las habilidades\n 1 \t Conoce los rudimentos. No haría el ridículo en una con-\nvención profesional sobre el tema.\n 2 \t Tiene nociones y suele practicarlo de vez en cuando.\n 3\t Se le da bastante bien, casi podría dedicarse a ello.\n 4\t El valor medio de un profesional.\n 5\t Un profesional destacado. Probablemente no tendrá pro-\nblemas para encontrar trabajo.\n 6\t Un profesional muy cualificado. Las empresas se lo rifan.\n 7\t De los mejores en su círculo. Cualquiera que esté en el \nmundillo habrá oído hablar de él.\n 8\t De los mejores en su país. Si es una actividad deportiva, \nseguramente sea conocido a nivel internacional.\n 9\t Seguramente el mejor de su país, y uno de los mejores del \nmundo.\n10\t No solo es el mejor del mundo, sino que es también de los \nmejores de la historia. Nikola Tesla tendría un 10 en «Ge-\nnio de la física» y Mozart lo tendría en «Tocar el piano».\nEl sistema Hitos propone una lista de ocho habilidades básicas \nque todo personaje debería tener, cada una identificada con un \nicono. Ahora bien, el nombre que se le da a cada una de esas \nhabilidades depende del propio jugador (con la aprobación del \ndirector de juego), ya que su nombre será un aspecto del per-\nsonaje. De este modo, la habilidad básica de \n de un perso-\nnaje deja de ser simplemente «Combate» para convertirse en \n«Luchar sucio», «Pistolero» o «Matar con las manos desnudas». \nEsto no significa que esa habilidad, al tener cualquiera de esos \nnombres, solo pueda utilizarse de la manera que indica su des-\ncripción. Todas son habilidades de combate y podrán utilizarse \nsiempre que el personaje pelee, con o sin armas, pero cuando \nesté combatiendo conforme a lo indicado por el nombre de su \nhabilidad podrá activarla como un aspecto y marcar la diferen-\ncia (ver página 42).\nEl personaje con «Pistolero» utilizará su habilidad cuando esté \narmado con una pistola, pero también cuando use un cuchillo \no cuando luche con las manos desnudas. Al fin y al cabo, un \npistolero seguro que sabe hacer todas esas cosas. Ahora bien, \nel nombre de la habilidad es, como hemos dicho, un aspecto, \ny solo podrá activarse en las condiciones adecuadas: armado \ncon un cuchillo no podremos usar nuestro aspecto «Pistole-\nro», mientras que con una Desert Eagle en la manos será otra \nhistoria muy distinta. Esto significa que las posibilidades de \n20\n20",
+    "characters_total": 3073
+  },
+  "interpretation": "pending_game_master_review",
+  "notice": "Integridad de cita no demuestra pertinencia; interpretar pasaje y límites."
+}

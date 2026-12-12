@@ -59,6 +59,13 @@ doc.styles['Condición'].paragraph_format.keep_with_next=True
 doc.styles['Recurso'].paragraph_format.space_before=Pt(2)
 doc.styles['Índice'].paragraph_format.space_after=Pt(2)
 doc.styles['Tabla compacta'].paragraph_format.space_after=Pt(3)
+cast_style=doc.styles.add_style('Ficha de personaje', WD_STYLE_TYPE.PARAGRAPH)
+cast_style.base_style=normal
+font(cast_style,11)
+cast_style.paragraph_format.line_spacing=1.05
+cast_style.paragraph_format.space_after=Pt(4)
+cast_style.paragraph_format.keep_together=True
+cast_style.paragraph_format.widow_control=True
 
 def plain(text):
     text=re.sub(r'\[([^\]]+)\]\([^)]+\)',r'\1',text)
@@ -127,6 +134,13 @@ for b in BLOCKS:
         p=doc.add_paragraph(style='Heading 1'); rich(p,text); bookmark(p,b['id'])
         if b.get('id') in ('S00','referencias'): p.paragraph_format.page_break_before=True
     elif kind=='subtitulo': rich(doc.add_paragraph(style='Heading 2'),text)
+    elif kind=='reparto':
+        p=doc.add_paragraph(style='Heading 1'); rich(p,text); bookmark(p,b['id'])
+        p.paragraph_format.page_break_before=True
+        for entry in b['entradas']:
+            p=doc.add_paragraph(style='Ficha de personaje')
+            p.add_run(entry['nombre']+'. ').bold=True
+            rich(p,entry['descripcion']+' **Conducta:** '+entry['comportamiento']+' **Objetivo:** '+entry['objetivo'])
     elif kind=='indice':
         p=doc.add_paragraph('Índice de escenas',style='Heading 2'); bookmark(p,'indice')
         table=doc.add_table(rows=1,cols=3)
@@ -141,6 +155,9 @@ for b in BLOCKS:
         for p in table.rows[0].cells:
             for r in p.paragraphs[0].runs: r.bold=True
         p=doc.add_paragraph('Los enlaces permiten saltar a las escenas. Word debe actualizar los campos para mostrar sus páginas (Ctrl+A, F9).',style='Recurso')
+        p=doc.add_paragraph(style='Índice')
+        link(p,'personajes','Personajes: guía de interpretación')
+        p.add_run(' — página '); field(p,'PAGEREF personajes \\h')
     elif kind=='tabla':
         table=doc.add_table(rows=1,cols=len(b['columnas']))
         for c,t in zip(table.rows[0].cells,b['columnas']): c.text=t
@@ -180,7 +197,8 @@ props.subject='Edición editorial de revisión para el Director de Juego'
 props.author=''; props.last_modified_by=''; props.keywords='Director de Juego, revisión, Cultos Innombrables'
 props.comments='Documento derivado editable. Fuentes preservadas en la aventura.'
 props.language='es-ES'
-props.created=props.modified=datetime(2026,12,5,12,0,0)
+props.created=datetime(2026,12,5,12,0,0)
+props.modified=datetime(2026,12,10,12,0,0)
 doc.save(OUTPUT)
 
 with zipfile.ZipFile(OUTPUT) as z:
@@ -196,12 +214,13 @@ with zipfile.ZipFile(OUTPUT) as z:
     assert '�' not in text
     assert not root.xpath('//w:documentProtection',namespaces=ns)
     assert not root.xpath('//w:shd[@w:fill!="auto" and @w:fill!="FFFFFF"]',namespaces=ns)
-    assert len(root.xpath('//w:instrText[contains(.,"PAGEREF")]',namespaces=ns))==12
-    assert len(root.xpath('//w:hyperlink[@w:anchor]',namespaces=ns))==12
+    assert len(root.xpath('//w:instrText[contains(.,"PAGEREF")]',namespaces=ns))==13
+    assert len(root.xpath('//w:hyperlink[@w:anchor]',namespaces=ns))==13
     for table in root.xpath('//w:tbl',namespaces=ns):
         widths=[int(v) for v in table.xpath('./w:tblGrid/w:gridCol/@w:w',namespaces=ns)]
         assert sum(widths)<=9866, widths
-    result={'escenas':len(scene_titles),'orden':scene_titles,'palabras_cuerpo_e_indice':len(re.findall(r'\b[\w]+(?:[’−-][\w]+)*\b',text)), 'criterio_recuento':'Palabras del cuerpo, índice y tablas OOXML; excluye encabezado y pie. Puede diferir del contador de Word.', 'paginas_verificadas':None,'campos_pagina':'12 PAGEREF, PAGE en pie y STYLEREF en encabezado; requieren actualización en Word','enlaces_internos':12,'imagenes_incrustadas':0,'tablas':len(doc.tables),'integridad_zip':True,'reapertura_python_docx':True,'sha256_docx':hashlib.sha256(OUTPUT.read_bytes()).hexdigest()}
+    result={'revision':2,'escenas':len(scene_titles),'orden':scene_titles,'palabras_cuerpo_e_indice':len(re.findall(r'\b[\w]+(?:[’−-][\w]+)*\b',text)), 'criterio_recuento':'Palabras del cuerpo, índice y tablas OOXML; excluye encabezado y pie. Puede diferir del contador de Word.', 'paginas_verificadas':None,'campos_pagina':'13 PAGEREF (12 escenas y reparto), PAGE en pie y STYLEREF en encabezado; requieren actualización en Word','enlaces_internos':13,'fichas_reparto':len(cast['entradas']) if (cast:=next((b for b in BLOCKS if b['tipo']=='reparto'),None)) else 0,'imagenes_incrustadas':0,'tablas':len(doc.tables),'integridad_zip':True,'reapertura_python_docx':True,'sha256_docx':hashlib.sha256(OUTPUT.read_bytes()).hexdigest()}
+    result['revision']=DATA['version']
     Document(OUTPUT)
     (BASE/'comprobaciones.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps(result,ensure_ascii=False,indent=2))

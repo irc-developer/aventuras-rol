@@ -1,0 +1,45 @@
+{
+  "id": "hotel-party-background-v1-dependencies",
+  "status": "proposal",
+  "created": "2026-12-09",
+  "artifact": {
+    "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/vinculo-grupo-v1.md",
+    "sha256": "73f5d22e9351fc9174ff2fbe2c030ec8361487553b748905eca0e7111465b64e"
+  },
+  "dependencies": [
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-alan/introduccion-jugador-v4.md",
+      "sha256": "1baddd982f1fdb175b7609f7df243c4ecb8bbf7f92a64ef55dc0ea5276e239e4"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-isidora/introduccion-jugador-v2.md",
+      "sha256": "231244f53c849b8e2343dd7524f5e8c62fd9583a3ff465a2ceadd5fea4d2735c"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/hotel-alvarez-characters/personajes/pc-natalia-engineer/introduccion-jugador-v3.md",
+      "sha256": "25a75e59a4595d41abddef0c1ca154dcc76e5f54801812ed8c26c47690781feb"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/guion-direccion-v2.md",
+      "sha256": "b496b32c990951d41b996c9c6ed613f0dbde380c102461c7d7004e57c8ce801c"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/tareas/descomposicion-escenas/S00-encargo-mara/decisiones-y-fuentes-v2.md",
+      "sha256": "deca2957529bbb06bf49dad99079860a456624cc99629f96244879929f5e80ce"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/integracion-encargo-sillon/integracion-narrativa.md",
+      "sha256": "2d108288af41cf783d2782c3b847a649cf8c71aeacfce8e96f908c79c4b5fdee"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/tareas/recuperacion-culto-empresa-influencers/archivo/rol-markdown/modules/coro-ultima-escena/factions/coro-ultima-escena.md",
+      "sha256": "9830573d311ea23448f2e72dd6ad783d9e33fe02c64d830f664e7b0fb56212e0"
+    },
+    {
+      "path": "sistemas/cultos-innombrables/fuentes/aventuras/hotel-alvarez-honesto/aventura.md",
+      "sha256": "0c996a60ed75e429cfbd6171d6ab7d46e1403c4a5ba7b793bf0eb1cca1fa7758"
+    }
+  ],
+  "source_verification": "Existing adventure registration consulted; no new PDF extraction or visual inspection.",
+  "scope": "Preparation only; no canon, player export, character sheet or scene rewrite."
+}

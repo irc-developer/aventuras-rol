@@ -1,0 +1,21 @@
+{
+  "report_version": 1,
+  "created_at": "2026-12-09T16:08:41+00:00",
+  "character_id": "pc-natalia-engineer",
+  "character_file": "C:\\Users\\plata\\OneDrive\\Documentos\\Proyectos\\aventuras-rol\\sistemas\\cultos-innombrables\\tareas\\hotel-alvarez-characters\\personajes\\pc-natalia-engineer\\personaje.json",
+  "character_sha256": "5413bc62dee138e28fdb88ed94e19ed602aa6bca9310f06a6e3fcce0bfe27e41",
+  "validation": {
+    "status": "valid_pending_game_master_review",
+    "system": "cultos-innombrables",
+    "character_id": "pc-natalia-engineer",
+    "errors": [],
+    "warnings": [
+      "Revisar la cobertura de las ocho habilidades básicas: la extracción consultada pierde iconos de categoría.",
+      "Revisar manualmente prerrequisitos, efectos y términos de cualquier habilidad arcana o equipo; el motor solo recupera evidencia."
+    ],
+    "rules_engine": {
+      "capability": "read_only_evidence_retrieval",
+      "mechanical_certification": false
+    }
+  }
+}
